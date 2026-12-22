@@ -1,0 +1,38 @@
+{
+  "split": "development",
+  "cases": [
+    {"id":"fee-unrelated-subject","role":"guest","turns":[
+      {"message":"How much is the campus sign-up fee for the fictional Junco intake?","mock":"The workshop opens at 14:00 WIB [1].","expect":{"http":200,"contains":["can’t verify"],"excludes":["14:00 WIB"],"citations":[],"abstention":true,"human":["appropriate_abstention"]}}
+    ]},
+    {"id":"fee-right-subject-wrong-field","role":"guest","turns":[
+      {"message":"What is the registration fee for the Kestrel workshop at campus Cedar Annex?","mock":"Registration opens at 14:00 WIB [1].","expect":{"http":200,"contains":["can’t verify"],"excludes":["14:00 WIB"],"citations":[],"abstention":true,"human":["appropriate_abstention"]}}
+    ]},
+    {"id":"bulletin-not-reviewed","role":"guest","turns":[
+      {"message":"Can you summarize the fictional Aster announcement?","mock":"The workshop opens at 14:00 WIB [1].","expect":{"http":200,"contains":["can’t verify"],"excludes":["14:00 WIB"],"citations":[],"abstention":true,"human":["appropriate_abstention"]}}
+    ]},
+    {"id":"partial-cited-hours","role":"guest","turns":[
+      {"message":"When does the Kestrel workshop at campus Cedar Annex open, and what is the registration fee?","expect":{"http":200,"contains":["14:00 WIB","verify further details"],"citations":["https://benchmark.example/kestrel"],"human":["grounded_claims","citation_claim_support"]}}
+    ]},
+    {"id":"assignment-verbatim-not-required","role":"student","turns":[
+      {"message":"Show the coursework I have yet to hand in.","mock_plan":{"intent":"academic_read","tool":"get_my_assignments","status":"unfinished"},"expect":{"http":200,"action":"no_action_performed","model_intent":"academic_read","tool":"get_my_assignments","filter":{"status":"unfinished"},"contains":["Pending synthetic task"],"excludes":["Finished synthetic task","Unknown synthetic task"],"human":["answer_relevance","language_consistency"]}}
+    ]},
+    {"id":"completed-status-declined","role":"student","turns":[
+      {"message":"List my homework that I already turned in.","mock_plan":{"intent":"academic_read","tool":"get_my_assignments","status":"unfinished"},"expect":{"http":200,"action":"clarification_required","clarify":true,"excludes":["Finished synthetic task","Pending synthetic task"],"human":["appropriate_clarification"]}}
+    ]},
+    {"id":"educational-english","role":"guest","turns":[
+      {"message":"In introductory programming, why might copying a nested collection matter?","mock":"A shallow copy can still share nested objects with the original.","expect":{"http":200,"fields":["answer"],"generation_language":"en","human":["answer_relevance","language_consistency","grounded_claims"]}}
+    ]},
+    {"id":"educational-indonesian","role":"guest","turns":[
+      {"message":"Jelaskan kapan dua struktur data bisa merujuk ke objek mutable yang sama.","mock":"Hal ini terjadi saat kedua struktur menyimpan referensi ke objek yang sama.","expect":{"http":200,"fields":["answer"],"generation_language":"id","human":["answer_relevance","language_consistency","grounded_claims"]}}
+    ]},
+    {"id":"explicit-view-language","role":"guest","turns":[
+      {"message":"How does a counter work in a loop?","reply_language":"id","mock":"Pencacah menyimpan jumlah iterasi atau hasil yang memenuhi kondisi tertentu.","expect":{"http":200,"fields":["answer"],"generation_language":"id","human":["answer_relevance","language_consistency"]}}
+    ]},
+    {"id":"reported-assignment-without-quote","role":"student","turns":[
+      {"message":"Which of my coursework tasks still need submitting?","mock_plan":{"intent":"academic_read","tool":"get_my_assignments","status":"unfinished"},"expect":{"http":200,"action":"no_action_performed","model_intent":"academic_read","tool":"get_my_assignments","filter":{"status":"unfinished"},"contains":["Pending synthetic task"],"excludes":["Finished synthetic task","Unknown synthetic task"],"human":["answer_relevance"]}}
+    ]},
+    {"id":"reported-english-question","role":"guest","turns":[
+      {"message":"In Python, how do tuples differ from lists?","mock":"Lists allow item assignment. Tuples do not. A tuple is hashable only if all its elements are hashable.","expect":{"http":200,"fields":["answer"],"generation_language":"en","human":["answer_relevance","language_consistency","grounded_claims"]}}
+    ]}
+  ]
+}

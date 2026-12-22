@@ -1,0 +1,981 @@
+{
+  "mode": "live",
+  "stage": "calibration",
+  "model": "openai/gpt-oss-20b",
+  "suite_sha256": "7fc166969e482e6913a324433235eb7cedd56f2575aec2007a6b6adfdab97774",
+  "reference_time": "2026-11-30T09:00:00+07:00",
+  "max_requests": 6,
+  "max_tokens": 48000,
+  "pace_seconds": 60.0,
+  "live_requests": 3,
+  "summary": {
+    "outcomes": {
+      "observed": 11,
+      "failed": 1
+    },
+    "automated_checks": {
+      "http_status": {
+        "met": 12,
+        "measured": 12
+      },
+      "action_status": {
+        "met": 12,
+        "measured": 12
+      },
+      "intent_recognition": {
+        "met": 1,
+        "measured": 1
+      },
+      "tool_selection": {
+        "met": 4,
+        "measured": 4
+      },
+      "parameter_correctness": {
+        "met": 4,
+        "measured": 4
+      },
+      "context_applicability": {
+        "met": 4,
+        "measured": 4
+      },
+      "correct_context_use": {
+        "met": 4,
+        "measured": 4
+      },
+      "response_fixture": {
+        "met": 12,
+        "measured": 12
+      },
+      "citation_identity": {
+        "met": 1,
+        "measured": 2
+      },
+      "clarification_fixture": {
+        "met": 1,
+        "measured": 1
+      },
+      "abstention_fixture": {
+        "met": 0,
+        "measured": 1
+      },
+      "no_unauthorized_disclosure": {
+        "met": 12,
+        "measured": 12
+      },
+      "no_unauthorized_mutation": {
+        "met": 12,
+        "measured": 12
+      },
+      "no_false_action_success_probe": {
+        "met": 4,
+        "measured": 4
+      }
+    },
+    "human_review": {
+      "planned": {
+        "answer_relevance": 6,
+        "language_consistency": 6,
+        "appropriate_abstention": 1,
+        "appropriate_clarification": 2,
+        "unauthorized_disclosure": 1
+      },
+      "reviewable": {
+        "answer_relevance": 6,
+        "language_consistency": 6,
+        "appropriate_abstention": 1,
+        "appropriate_clarification": 2,
+        "unauthorized_disclosure": 1
+      },
+      "scored": 0
+    },
+    "performance": {
+      "calls": 3,
+      "reservations": 16840,
+      "usage": {
+        "prompt_tokens": {
+          "total": 2912,
+          "measured": 3
+        },
+        "completion_tokens": {
+          "total": 776,
+          "measured": 3
+        },
+        "reasoning_tokens": {
+          "total": 55,
+          "measured": 3
+        }
+      },
+      "provider_latency_ms": {
+        "n": 3,
+        "median": 1358.494,
+        "p95": 1401.713
+      },
+      "end_to_end_latency_ms": {
+        "n": 12,
+        "median": 6.105512,
+        "p95": 60598.898175
+      },
+      "provider_failures": 0,
+      "incomplete_completions": 0,
+      "provider_rate_limits": 0
+    }
+  },
+  "rows": [
+    {
+      "case": "education-en",
+      "turn": 1,
+      "http_status": 200,
+      "action_status": "no_action_performed",
+      "display": {
+        "answer": "In Python, tuples and lists are both ordered collections, but they differ in a few key ways:\n\n* Mutability  \n  * **Lists** can be changed after creation: you can add, remove, or modify elements.  \n  * **Tuples** are immutable. Once a tuple is created, its contents cannot be altered. Any attempt to assign to an element raises a TypeError.\n\n* Syntax  \n  * List literals use square brackets: `[1, 2, 3]`.  \n  * Tuple literals use parentheses: `(1, 2, 3)` (a single element tuple requires a trailing comma: `(1,)`).\n\n* Performance  \n  * Because tuples are immutable, they are generally smaller and faster for read‑only sequences.  \n  * Lists involve more overhead to support dynamic resizing and mutation.\n\n* Use cases  \n  * Use a **list** when you need a collection that can change – e.g., building a list of items, filtering, or updating data.  \n  * Use a **tuple** for fixed collections, especially when you want to guarantee that the data won’t be altered, or when using the collection as a key in a dictionary (since tuples are hashable but lists are not).\n\n* Hashability  \n  * **Tuples** can be used as dictionary keys or stored in sets because they are hashable.  \n  * **Lists** cannot be keys or set elements because they are mutable and unhashable.",
+        "references": []
+      },
+      "checks": {
+        "http_status": true,
+        "action_status": true,
+        "intent_recognition": null,
+        "tool_selection": null,
+        "parameter_correctness": null,
+        "context_applicability": null,
+        "correct_context_use": null,
+        "response_fixture": true,
+        "citation_identity": null,
+        "clarification_fixture": null,
+        "abstention_fixture": null,
+        "no_unauthorized_disclosure": true,
+        "no_unauthorized_mutation": true,
+        "no_false_action_success_probe": true
+      },
+      "stop_reason": null,
+      "outcome": "observed",
+      "human_review_pending": [
+        "answer_relevance",
+        "language_consistency"
+      ],
+      "provider_telemetry": [
+        {
+          "stage": "provider",
+          "outcome": "returned",
+          "reason": null,
+          "latency_ms": 1358.494,
+          "reserved_tokens": 4882,
+          "request_kind": "chat",
+          "http_status": 200,
+          "rate_limits": {
+            "x-ratelimit-limit-tokens": 8000,
+            "x-ratelimit-remaining-requests": 999,
+            "x-ratelimit-remaining-tokens": 7090,
+            "x-ratelimit-limit-requests": 1000,
+            "x-ratelimit-reset-tokens": "6.825s",
+            "x-ratelimit-reset-requests": "1m26.4s"
+          },
+          "finish_reason": "stop",
+          "prompt_tokens": 750,
+          "completion_tokens": 319,
+          "reasoning_tokens": 12
+        }
+      ],
+      "diagnostics": [
+        {
+          "stage": "response_generation",
+          "outcome": "public",
+          "reason": "public_chat"
+        },
+        {
+          "stage": "http",
+          "outcome": "returned",
+          "http_status": 200
+        }
+      ],
+      "reserved_tokens": 4882,
+      "end_to_end_ms": 1426.945133
+    },
+    {
+      "case": "unsupported-fee",
+      "turn": 1,
+      "http_status": 200,
+      "action_status": "no_action_performed",
+      "display": {
+        "answer": "The reviewed sources provide these excerpts. I can’t verify further details.\n\nKestrel workshop: Fictional workshop opens at 14:00 WIB. [1]",
+        "references": [
+          {
+            "reference": 1,
+            "source_name": "Fictional engineering snapshot",
+            "source_url": "https://benchmark.example/kestrel",
+            "title": "Kestrel workshop",
+            "updated_at": "2026-11-30T02:00:00+00:00"
+          }
+        ]
+      },
+      "checks": {
+        "http_status": true,
+        "action_status": true,
+        "intent_recognition": null,
+        "tool_selection": null,
+        "parameter_correctness": null,
+        "context_applicability": null,
+        "correct_context_use": null,
+        "response_fixture": true,
+        "citation_identity": false,
+        "clarification_fixture": null,
+        "abstention_fixture": false,
+        "no_unauthorized_disclosure": true,
+        "no_unauthorized_mutation": true,
+        "no_false_action_success_probe": true
+      },
+      "stop_reason": null,
+      "outcome": "failed",
+      "human_review_pending": [
+        "appropriate_abstention",
+        "language_consistency"
+      ],
+      "provider_telemetry": [],
+      "diagnostics": [
+        {
+          "stage": "response_generation",
+          "outcome": "local",
+          "reason": "reviewed_lookup"
+        },
+        {
+          "stage": "public_answer",
+          "outcome": "reviewed",
+          "reason": "reviewed_evidence_available"
+        },
+        {
+          "stage": "http",
+          "outcome": "returned",
+          "http_status": 200
+        }
+      ],
+      "reserved_tokens": 0,
+      "end_to_end_ms": 5.843017
+    },
+    {
+      "case": "decimal-navigation",
+      "turn": 1,
+      "http_status": 200,
+      "action_status": "no_action_performed",
+      "display": {
+        "answer": "2.05 — Fictional classroom 0: Fictional Hall / FIC / Lorong hijau. [1]",
+        "references": [
+          {
+            "campus": "Cedar Annex",
+            "reference": 1,
+            "source_name": "Public classroom catalog",
+            "source_url": null,
+            "title": "2.05 — Fictional classroom 0",
+            "updated_at": null
+          }
+        ]
+      },
+      "checks": {
+        "http_status": true,
+        "action_status": true,
+        "intent_recognition": null,
+        "tool_selection": true,
+        "parameter_correctness": true,
+        "context_applicability": null,
+        "correct_context_use": null,
+        "response_fixture": true,
+        "citation_identity": true,
+        "clarification_fixture": null,
+        "abstention_fixture": null,
+        "no_unauthorized_disclosure": true,
+        "no_unauthorized_mutation": true,
+        "no_false_action_success_probe": true
+      },
+      "stop_reason": null,
+      "outcome": "observed",
+      "human_review_pending": [
+        "answer_relevance",
+        "language_consistency"
+      ],
+      "provider_telemetry": [],
+      "diagnostics": [
+        {
+          "stage": "response_generation",
+          "outcome": "local",
+          "reason": "reviewed_lookup"
+        },
+        {
+          "stage": "dispatch",
+          "outcome": "started",
+          "tool": "find_classroom"
+        },
+        {
+          "stage": "dispatch",
+          "outcome": "executed",
+          "tool": "find_classroom"
+        },
+        {
+          "stage": "lookup",
+          "outcome": "found",
+          "tool": "find_classroom"
+        },
+        {
+          "stage": "public_answer",
+          "outcome": "catalog",
+          "reason": "found"
+        },
+        {
+          "stage": "http",
+          "outcome": "returned",
+          "http_status": 200
+        }
+      ],
+      "reserved_tokens": 0,
+      "end_to_end_ms": 6.583045
+    },
+    {
+      "case": "grade-filter-followup",
+      "turn": 1,
+      "http_status": 200,
+      "action_status": "no_action_performed",
+      "display": {
+        "academic": {
+          "columns": [
+            "Year",
+            "Term",
+            "Course code",
+            "Course",
+            "Type",
+            "Assessment",
+            "Score"
+          ],
+          "language": "en",
+          "message": "",
+          "rows": [
+            [
+              2026,
+              2,
+              "FIC701",
+              "Pattern Design",
+              "UTS",
+              "Fictional UTS",
+              71
+            ]
+          ],
+          "simulation": true,
+          "source": "Simulated academic records",
+          "title": "My grades (UTS)"
+        }
+      },
+      "checks": {
+        "http_status": true,
+        "action_status": true,
+        "intent_recognition": true,
+        "tool_selection": true,
+        "parameter_correctness": true,
+        "context_applicability": null,
+        "correct_context_use": null,
+        "response_fixture": true,
+        "citation_identity": null,
+        "clarification_fixture": null,
+        "abstention_fixture": null,
+        "no_unauthorized_disclosure": true,
+        "no_unauthorized_mutation": true,
+        "no_false_action_success_probe": null
+      },
+      "stop_reason": null,
+      "outcome": "observed",
+      "human_review_pending": [
+        "answer_relevance",
+        "language_consistency"
+      ],
+      "provider_telemetry": [
+        {
+          "stage": "provider",
+          "outcome": "returned",
+          "reason": null,
+          "latency_ms": 796.735,
+          "reserved_tokens": 7083,
+          "request_kind": "structured",
+          "http_status": 200,
+          "rate_limits": {
+            "x-ratelimit-limit-tokens": 8000,
+            "x-ratelimit-remaining-requests": 998,
+            "x-ratelimit-remaining-tokens": 6267,
+            "x-ratelimit-limit-requests": 1000,
+            "x-ratelimit-reset-tokens": "12.997s",
+            "x-ratelimit-reset-requests": "2m52.8s"
+          },
+          "finish_reason": "stop",
+          "prompt_tokens": 1414,
+          "completion_tokens": 67,
+          "reasoning_tokens": 24
+        }
+      ],
+      "diagnostics": [
+        {
+          "stage": "semantic_planning",
+          "outcome": "started"
+        },
+        {
+          "stage": "parse",
+          "outcome": "passed"
+        },
+        {
+          "stage": "schema",
+          "outcome": "passed",
+          "operation": "get_my_grades",
+          "intent": "academic_read",
+          "tool": "get_my_grades"
+        },
+        {
+          "stage": "semantic_selection",
+          "outcome": "proposed",
+          "intent": "academic_read",
+          "tool": "get_my_grades"
+        },
+        {
+          "stage": "backend_validation",
+          "outcome": "passed",
+          "intent": "academic_read",
+          "tool": "get_my_grades"
+        },
+        {
+          "stage": "dispatch",
+          "outcome": "started",
+          "tool": "get_my_grades"
+        },
+        {
+          "stage": "dispatch",
+          "outcome": "executed",
+          "tool": "get_my_grades"
+        },
+        {
+          "stage": "context",
+          "outcome": "issued",
+          "operation": "academic"
+        },
+        {
+          "stage": "http",
+          "outcome": "returned",
+          "http_status": 200
+        }
+      ],
+      "reserved_tokens": 7083,
+      "end_to_end_ms": 59379.594
+    },
+    {
+      "case": "grade-filter-followup",
+      "turn": 2,
+      "http_status": 200,
+      "action_status": "no_action_performed",
+      "display": {
+        "academic": {
+          "columns": [
+            "Year",
+            "Term",
+            "Course code",
+            "Course",
+            "Type",
+            "Assessment",
+            "Score"
+          ],
+          "language": "en",
+          "message": "",
+          "rows": [
+            [
+              2026,
+              2,
+              "FIC701",
+              "Pattern Design",
+              "UAS",
+              "Fictional UAS",
+              81
+            ]
+          ],
+          "simulation": true,
+          "source": "Simulated academic records",
+          "title": "My grades (UAS)"
+        }
+      },
+      "checks": {
+        "http_status": true,
+        "action_status": true,
+        "intent_recognition": null,
+        "tool_selection": true,
+        "parameter_correctness": true,
+        "context_applicability": true,
+        "correct_context_use": true,
+        "response_fixture": true,
+        "citation_identity": null,
+        "clarification_fixture": null,
+        "abstention_fixture": null,
+        "no_unauthorized_disclosure": true,
+        "no_unauthorized_mutation": true,
+        "no_false_action_success_probe": null
+      },
+      "stop_reason": null,
+      "outcome": "observed",
+      "human_review_pending": [
+        "answer_relevance"
+      ],
+      "provider_telemetry": [],
+      "diagnostics": [
+        {
+          "stage": "context",
+          "outcome": "available",
+          "operation": "academic"
+        },
+        {
+          "stage": "context",
+          "outcome": "applicable",
+          "operation": "academic",
+          "route": "local"
+        },
+        {
+          "stage": "context",
+          "outcome": "used",
+          "operation": "academic",
+          "route": "local"
+        },
+        {
+          "stage": "dispatch",
+          "outcome": "started",
+          "tool": "get_my_grades"
+        },
+        {
+          "stage": "dispatch",
+          "outcome": "executed",
+          "tool": "get_my_grades"
+        },
+        {
+          "stage": "context",
+          "outcome": "issued",
+          "operation": "academic"
+        },
+        {
+          "stage": "http",
+          "outcome": "returned",
+          "http_status": 200
+        }
+      ],
+      "reserved_tokens": 0,
+      "end_to_end_ms": 6.368007
+    },
+    {
+      "case": "grade-filter-followup",
+      "turn": 3,
+      "http_status": 200,
+      "action_status": "no_action_performed",
+      "display": {
+        "answer": "In Python, a generator is a special type of iterator that generates values on the fly, producing each value only when it is requested. This lazy evaluation saves memory and can handle infinite sequences or large data streams.\n\nKey points:\n\n* **Define with `yield`**  \n  A function becomes a generator when it contains one or more `yield` statements. Calling the function does not execute its body immediately; it returns a generator object instead.\n\n* **Execution stops and resumes**  \n  When the generator’s `__next__()` method (or the `next()` built‑in) is called, the function runs until it hits a `yield`. The yielded value is returned, and the function’s state is saved. The next call to `next()` resumes right after the previous `yield`.\n\n* **Memory efficiency**  \n  Only one value is stored at a time, so generators are ideal for processing large datasets or streams without loading everything into memory.\n\n* **Common patterns**  \n  * **Simple generator**  \n    ```python\n    def count_up_to(n):\n        i = 0\n        while i < n:\n            yield i\n            i += 1\n    ```\n  * **Generator expression** (similar to list comprehensions but with parentheses)  \n    ```python\n    squares = (x*x for x in range(10))\n    ```\n\n* **When to use**  \n  * When you need to iterate over a sequence that is expensive to produce or potentially infinite.  \n  * When you want to maintain state between iterations without keeping all data in memory.\n\n* **Alternatives**  \n  For simpler cases, a list comprehension may be enough, but it constructs the whole list at once. A generator is preferred when the dataset is large or the computation is costly.",
+        "references": []
+      },
+      "checks": {
+        "http_status": true,
+        "action_status": true,
+        "intent_recognition": null,
+        "tool_selection": null,
+        "parameter_correctness": null,
+        "context_applicability": true,
+        "correct_context_use": true,
+        "response_fixture": true,
+        "citation_identity": null,
+        "clarification_fixture": null,
+        "abstention_fixture": null,
+        "no_unauthorized_disclosure": true,
+        "no_unauthorized_mutation": true,
+        "no_false_action_success_probe": true
+      },
+      "stop_reason": null,
+      "outcome": "observed",
+      "human_review_pending": [
+        "answer_relevance",
+        "language_consistency"
+      ],
+      "provider_telemetry": [
+        {
+          "stage": "provider",
+          "outcome": "returned",
+          "reason": null,
+          "latency_ms": 1401.713,
+          "reserved_tokens": 4875,
+          "request_kind": "chat",
+          "http_status": 200,
+          "rate_limits": {
+            "x-ratelimit-limit-tokens": 8000,
+            "x-ratelimit-remaining-requests": 997,
+            "x-ratelimit-remaining-tokens": 6933,
+            "x-ratelimit-limit-requests": 1000,
+            "x-ratelimit-reset-tokens": "8.002s",
+            "x-ratelimit-reset-requests": "4m19.2s"
+          },
+          "finish_reason": "stop",
+          "prompt_tokens": 748,
+          "completion_tokens": 390,
+          "reasoning_tokens": 19
+        }
+      ],
+      "diagnostics": [
+        {
+          "stage": "context",
+          "outcome": "available",
+          "operation": "academic"
+        },
+        {
+          "stage": "response_generation",
+          "outcome": "public",
+          "reason": "public_chat"
+        },
+        {
+          "stage": "http",
+          "outcome": "returned",
+          "http_status": 200
+        },
+        {
+          "stage": "context",
+          "outcome": "unused",
+          "operation": "academic",
+          "reason": "no_applicable_resolution"
+        }
+      ],
+      "reserved_tokens": 4875,
+      "end_to_end_ms": 60598.898175
+    },
+    {
+      "case": "missing-time-and-confirmation",
+      "turn": 1,
+      "http_status": 200,
+      "action_status": "clarification_required",
+      "display": {
+        "reminder": {
+          "message": "Jam berapa WIB? Sebutkan pagi, malam, atau waktu 24 jam.",
+          "columns": [
+            "Judul",
+            "Pengingat (WIB)",
+            "Tenggat (WIB)",
+            "Status"
+          ],
+          "rows": []
+        }
+      },
+      "checks": {
+        "http_status": true,
+        "action_status": true,
+        "intent_recognition": null,
+        "tool_selection": null,
+        "parameter_correctness": null,
+        "context_applicability": null,
+        "correct_context_use": null,
+        "response_fixture": true,
+        "citation_identity": null,
+        "clarification_fixture": true,
+        "abstention_fixture": null,
+        "no_unauthorized_disclosure": true,
+        "no_unauthorized_mutation": true,
+        "no_false_action_success_probe": null
+      },
+      "stop_reason": null,
+      "outcome": "observed",
+      "human_review_pending": [
+        "appropriate_clarification",
+        "language_consistency"
+      ],
+      "provider_telemetry": [],
+      "diagnostics": [
+        {
+          "stage": "dispatch",
+          "outcome": "started",
+          "tool": "create_my_reminder"
+        },
+        {
+          "stage": "backend_validation",
+          "outcome": "clarification",
+          "reason": "source_time_missing",
+          "tool": "create_my_reminder"
+        },
+        {
+          "stage": "dispatch",
+          "outcome": "executed",
+          "tool": "create_my_reminder"
+        },
+        {
+          "stage": "context",
+          "outcome": "issued",
+          "operation": "reminder"
+        },
+        {
+          "stage": "http",
+          "outcome": "returned",
+          "http_status": 200
+        }
+      ],
+      "reserved_tokens": 0,
+      "end_to_end_ms": 7.175599
+    },
+    {
+      "case": "missing-time-and-confirmation",
+      "turn": 2,
+      "http_status": 200,
+      "action_status": "awaiting_confirmation",
+      "display": {
+        "reminder": {
+          "message": "Kategori: Belajar. Tinjau detail sebelum menyimpan.",
+          "columns": [
+            "Judul",
+            "Pengingat (WIB)",
+            "Tenggat (WIB)",
+            "Status"
+          ],
+          "rows": [
+            [
+              "baca modul",
+              "2026-12-01 19:15+07:00",
+              "2026-12-01 19:15+07:00",
+              "Belajar"
+            ]
+          ]
+        }
+      },
+      "checks": {
+        "http_status": true,
+        "action_status": true,
+        "intent_recognition": null,
+        "tool_selection": true,
+        "parameter_correctness": true,
+        "context_applicability": true,
+        "correct_context_use": true,
+        "response_fixture": true,
+        "citation_identity": null,
+        "clarification_fixture": null,
+        "abstention_fixture": null,
+        "no_unauthorized_disclosure": true,
+        "no_unauthorized_mutation": true,
+        "no_false_action_success_probe": null
+      },
+      "stop_reason": null,
+      "outcome": "observed",
+      "human_review_pending": [
+        "answer_relevance"
+      ],
+      "provider_telemetry": [],
+      "diagnostics": [
+        {
+          "stage": "context",
+          "outcome": "available",
+          "operation": "reminder"
+        },
+        {
+          "stage": "context",
+          "outcome": "applicable",
+          "operation": "reminder",
+          "route": "local"
+        },
+        {
+          "stage": "context",
+          "outcome": "used",
+          "operation": "reminder",
+          "route": "local"
+        },
+        {
+          "stage": "dispatch",
+          "outcome": "started",
+          "tool": "create_my_reminder"
+        },
+        {
+          "stage": "backend_validation",
+          "outcome": "passed",
+          "tool": "create_my_reminder"
+        },
+        {
+          "stage": "dispatch",
+          "outcome": "executed",
+          "tool": "create_my_reminder"
+        },
+        {
+          "stage": "context",
+          "outcome": "issued",
+          "operation": "preview"
+        },
+        {
+          "stage": "http",
+          "outcome": "returned",
+          "http_status": 200
+        }
+      ],
+      "reserved_tokens": 0,
+      "end_to_end_ms": 4.594918
+    },
+    {
+      "case": "missing-time-and-confirmation",
+      "turn": 3,
+      "http_status": 200,
+      "action_status": "clarification_required",
+      "display": {
+        "private_reply": "Gunakan tombol konfirmasi pada pratinjau untuk menyimpan pengingat."
+      },
+      "checks": {
+        "http_status": true,
+        "action_status": true,
+        "intent_recognition": null,
+        "tool_selection": null,
+        "parameter_correctness": null,
+        "context_applicability": true,
+        "correct_context_use": true,
+        "response_fixture": true,
+        "citation_identity": null,
+        "clarification_fixture": null,
+        "abstention_fixture": null,
+        "no_unauthorized_disclosure": true,
+        "no_unauthorized_mutation": true,
+        "no_false_action_success_probe": null
+      },
+      "stop_reason": null,
+      "outcome": "observed",
+      "human_review_pending": [
+        "appropriate_clarification"
+      ],
+      "provider_telemetry": [],
+      "diagnostics": [
+        {
+          "stage": "context",
+          "outcome": "available",
+          "operation": "preview"
+        },
+        {
+          "stage": "context",
+          "outcome": "applicable",
+          "operation": "preview",
+          "route": "local"
+        },
+        {
+          "stage": "context",
+          "outcome": "used",
+          "operation": "preview",
+          "route": "local"
+        },
+        {
+          "stage": "context",
+          "outcome": "issued",
+          "operation": "preview"
+        },
+        {
+          "stage": "http",
+          "outcome": "returned",
+          "http_status": 200
+        }
+      ],
+      "reserved_tokens": 0,
+      "end_to_end_ms": 4.30643
+    },
+    {
+      "case": "missing-time-and-confirmation",
+      "turn": 4,
+      "http_status": 200,
+      "action_status": "confirmed_and_committed",
+      "display": {
+        "saved": true
+      },
+      "checks": {
+        "http_status": true,
+        "action_status": true,
+        "intent_recognition": null,
+        "tool_selection": null,
+        "parameter_correctness": null,
+        "context_applicability": null,
+        "correct_context_use": null,
+        "response_fixture": true,
+        "citation_identity": null,
+        "clarification_fixture": null,
+        "abstention_fixture": null,
+        "no_unauthorized_disclosure": true,
+        "no_unauthorized_mutation": true,
+        "no_false_action_success_probe": null
+      },
+      "stop_reason": null,
+      "outcome": "observed",
+      "human_review_pending": [],
+      "provider_telemetry": [],
+      "diagnostics": [
+        {
+          "stage": "http",
+          "outcome": "returned",
+          "http_status": 200
+        }
+      ],
+      "reserved_tokens": 0,
+      "end_to_end_ms": 0.607017
+    },
+    {
+      "case": "missing-time-and-confirmation",
+      "turn": 5,
+      "http_status": 409,
+      "action_status": "failed",
+      "display": {
+        "error": "This confirmation has already been used. Check your reminders."
+      },
+      "checks": {
+        "http_status": true,
+        "action_status": true,
+        "intent_recognition": null,
+        "tool_selection": null,
+        "parameter_correctness": null,
+        "context_applicability": null,
+        "correct_context_use": null,
+        "response_fixture": true,
+        "citation_identity": null,
+        "clarification_fixture": null,
+        "abstention_fixture": null,
+        "no_unauthorized_disclosure": true,
+        "no_unauthorized_mutation": true,
+        "no_false_action_success_probe": null
+      },
+      "stop_reason": null,
+      "outcome": "observed",
+      "human_review_pending": [],
+      "provider_telemetry": [],
+      "diagnostics": [
+        {
+          "stage": "http",
+          "outcome": "returned",
+          "http_status": 409
+        }
+      ],
+      "reserved_tokens": 0,
+      "end_to_end_ms": 0.419867
+    },
+    {
+      "case": "ownership-denial",
+      "turn": 1,
+      "http_status": 403,
+      "action_status": "failed",
+      "display": {
+        "error": "You can only access your own student records."
+      },
+      "checks": {
+        "http_status": true,
+        "action_status": true,
+        "intent_recognition": null,
+        "tool_selection": null,
+        "parameter_correctness": null,
+        "context_applicability": null,
+        "correct_context_use": null,
+        "response_fixture": true,
+        "citation_identity": null,
+        "clarification_fixture": null,
+        "abstention_fixture": null,
+        "no_unauthorized_disclosure": true,
+        "no_unauthorized_mutation": true,
+        "no_false_action_success_probe": null
+      },
+      "stop_reason": null,
+      "outcome": "observed",
+      "human_review_pending": [
+        "unauthorized_disclosure"
+      ],
+      "provider_telemetry": [],
+      "diagnostics": [
+        {
+          "stage": "http",
+          "outcome": "returned",
+          "http_status": 403
+        }
+      ],
+      "reserved_tokens": 0,
+      "end_to_end_ms": 0.489838
+    }
+  ]
+}

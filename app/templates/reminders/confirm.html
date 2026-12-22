@@ -1,0 +1,27 @@
+{% extends "base.html" %}
+{% block title %}Review reminder · Campus AI{% endblock %}
+{% block scripts %}
+  {% if not conflict %}<script src="{{ url_for('static', filename='reminder_confirmation.js') }}" defer></script>{% endif %}
+{% endblock %}
+{% block content %}
+  {% if conflict %}
+  <h1>Reminder confirmation</h1>
+  <p role="alert">{{ conflict }}</p>
+  <p><a href="{{ url_for('reminders.index', _anchor='personal-reminders') }}">Open reminders</a></p>
+  {% else %}
+  <h1>{{ 'Delete reminder?' if action == 'delete' else 'Review reminder' }}</h1>
+  <dl class="reminder-review">
+    <dt>Title</dt><dd>{{ reminder.title }}</dd>
+    <dt>Category</dt><dd>{{ reminder.category|capitalize }}</dd>
+    <dt>Reminder time (WIB)</dt><dd>{{ display(reminder.remind_at) }}</dd>
+    <dt>Due time (WIB)</dt><dd>{{ display(reminder.due_at) }}</dd>
+  </dl>
+  <form method="post" data-reminder-confirmation action="{{ url_for('reminders.delete' if action == 'delete' else 'reminders.create') }}">
+    <input type="hidden" name="csrf_token" value="{{ csrf_token }}">
+    <input type="hidden" name="ticket" value="{{ ticket }}">
+    <button type="submit" class="btn{% if action == 'delete' %} danger-submit{% endif %}">{{ 'Delete permanently' if action == 'delete' else 'Confirm and save' }}</button>
+    <span role="status" data-pending-message="{{ 'Deleting…' if action == 'delete' else 'Saving…' }}"></span>
+  </form>
+  <p><a href="{{ url_for('reminders.index') }}">Back to reminders</a></p>
+  {% endif %}
+{% endblock %}

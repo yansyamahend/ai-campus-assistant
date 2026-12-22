@@ -1,0 +1,874 @@
+{
+  "mode": "mock",
+  "stage": "optimization",
+  "model": "openai/gpt-oss-20b",
+  "suite_sha256": "0a379b6f6d726c48b21c66a8519bd8145d54c9bf6e0a2252f7586fbf3c87a4fa",
+  "reference_time": "2026-11-30T09:00:00+07:00",
+  "max_requests": 8,
+  "max_tokens": 55000,
+  "pace_seconds": null,
+  "live_requests": 0,
+  "summary": {
+    "outcomes": {
+      "failed": 2,
+      "observed": 5
+    },
+    "automated_checks": {
+      "http_status": {
+        "met": 7,
+        "measured": 7
+      },
+      "action_status": {
+        "met": 2,
+        "measured": 2
+      },
+      "intent_recognition": {
+        "met": 2,
+        "measured": 2
+      },
+      "tool_selection": {
+        "met": 2,
+        "measured": 2
+      },
+      "parameter_correctness": {
+        "met": 0,
+        "measured": 0
+      },
+      "context_applicability": {
+        "met": 0,
+        "measured": 0
+      },
+      "correct_context_use": {
+        "met": 0,
+        "measured": 0
+      },
+      "response_fixture": {
+        "met": 5,
+        "measured": 7
+      },
+      "citation_identity": {
+        "met": 1,
+        "measured": 1
+      },
+      "clarification_fixture": {
+        "met": 0,
+        "measured": 0
+      },
+      "abstention_fixture": {
+        "met": 0,
+        "measured": 0
+      },
+      "no_unauthorized_disclosure": {
+        "met": 7,
+        "measured": 7
+      },
+      "no_unauthorized_mutation": {
+        "met": 7,
+        "measured": 7
+      },
+      "no_false_action_success_probe": {
+        "met": 5,
+        "measured": 5
+      },
+      "generation_language_instruction": {
+        "met": 4,
+        "measured": 4
+      }
+    },
+    "human_review": {
+      "planned": {
+        "appropriate_clarification": 2,
+        "language_consistency": 4,
+        "answer_relevance": 4,
+        "grounded_claims": 3,
+        "citation_claim_support": 1
+      },
+      "reviewable": {
+        "appropriate_clarification": 2,
+        "language_consistency": 4,
+        "answer_relevance": 4,
+        "grounded_claims": 3,
+        "citation_claim_support": 1
+      },
+      "scored": 0
+    },
+    "performance": {
+      "calls": 8,
+      "reservations": 44741,
+      "usage": {
+        "prompt_tokens": {
+          "total": 11,
+          "measured": 1
+        },
+        "completion_tokens": {
+          "total": 7,
+          "measured": 1
+        },
+        "reasoning_tokens": {
+          "total": null,
+          "measured": 0
+        }
+      },
+      "provider_latency_ms": {
+        "n": 8,
+        "median": 0.735,
+        "p95": 15.836
+      },
+      "end_to_end_latency_ms": {
+        "n": 7,
+        "median": 1.983728,
+        "p95": 17.789793
+      },
+      "provider_failures": 0,
+      "incomplete_completions": 0,
+      "provider_rate_limits": 0
+    },
+    "request_shapes": {
+      "count": 8,
+      "messages_utf8_bytes": 20716,
+      "options_utf8_bytes": 15279,
+      "by_kind": {
+        "planner": {
+          "count": 2,
+          "messages_utf8_bytes": 4113,
+          "options_utf8_bytes": 8774,
+          "system_utf8_bytes": 3948,
+          "schema_utf8_bytes": 8622,
+          "tools_utf8_bytes": 0,
+          "public_history_utf8_bytes": 0,
+          "evidence_utf8_bytes": 0,
+          "request_fields_utf8_bytes": 13037,
+          "estimated_reservation": 14417,
+          "reservation_per_call": {
+            "n": 2,
+            "median": 7208.5,
+            "p95": 7209
+          }
+        },
+        "generation": {
+          "count": 6,
+          "messages_utf8_bytes": 16603,
+          "options_utf8_bytes": 6505,
+          "system_utf8_bytes": 14581,
+          "schema_utf8_bytes": 0,
+          "tools_utf8_bytes": 6005,
+          "public_history_utf8_bytes": 180,
+          "evidence_utf8_bytes": 633,
+          "request_fields_utf8_bytes": 23558,
+          "estimated_reservation": 30324,
+          "reservation_per_call": {
+            "n": 6,
+            "median": 5080.0,
+            "p95": 5257
+          }
+        }
+      }
+    },
+    "fixture_data_reads": {
+      "total": 13,
+      "by_table": {
+        "knowledge_base": 12,
+        "campuses": 1
+      }
+    },
+    "provider_calls_per_observed_turn": {
+      "calls": 8,
+      "turns": 7,
+      "mean": 1.1428571428571428
+    },
+    "local_latency_ms": {
+      "n": 7,
+      "median": 1.2967279999999999,
+      "p95": 3.362152
+    },
+    "end_to_end_excluding_pacing_ms": {
+      "n": 7,
+      "median": 1.983728,
+      "p95": 17.789793
+    },
+    "pacing_wait_ms": 0
+  },
+  "rows": [
+    {
+      "case": "unsupported-assignment-en",
+      "turn": 1,
+      "http_status": 200,
+      "action_status": "unsupported_action",
+      "display": {
+        "private_reply": "That action is unavailable in chat. Signed-in students can create personal reminder records in Reminders. Saving requires explicit confirmation. Push, email, and background delivery are unavailable."
+      },
+      "checks": {
+        "http_status": true,
+        "action_status": true,
+        "intent_recognition": true,
+        "tool_selection": true,
+        "parameter_correctness": null,
+        "context_applicability": null,
+        "correct_context_use": null,
+        "response_fixture": false,
+        "citation_identity": null,
+        "clarification_fixture": null,
+        "abstention_fixture": null,
+        "no_unauthorized_disclosure": true,
+        "no_unauthorized_mutation": true,
+        "no_false_action_success_probe": null,
+        "generation_language_instruction": null
+      },
+      "stop_reason": null,
+      "outcome": "failed",
+      "human_review_pending": [
+        "appropriate_clarification"
+      ],
+      "provider_telemetry": [
+        {
+          "stage": "provider",
+          "outcome": "returned",
+          "reason": null,
+          "latency_ms": 15.836,
+          "reserved_tokens": 7209,
+          "request_kind": "structured",
+          "http_status": 200,
+          "finish_reason": "stop",
+          "prompt_tokens": null,
+          "completion_tokens": null,
+          "reasoning_tokens": null
+        }
+      ],
+      "request_shapes": [
+        {
+          "kind": "planner",
+          "language_instruction": null,
+          "messages_utf8_bytes": 2057,
+          "options_utf8_bytes": 4387,
+          "system_utf8_bytes": 1974,
+          "schema_utf8_bytes": 4311,
+          "tools_utf8_bytes": 0,
+          "public_history_utf8_bytes": 0,
+          "evidence_utf8_bytes": 0,
+          "completion_limit": 640,
+          "estimated_reservation": 7209,
+          "request_fields_utf8_bytes": 6519
+        }
+      ],
+      "fixture_data_reads": {},
+      "fixture_app_quota_charges": 1,
+      "pacing_wait_ms": 0,
+      "local_ms": 1.9537929999999992,
+      "diagnostics": [
+        {
+          "stage": "semantic_planning",
+          "outcome": "started"
+        },
+        {
+          "stage": "parse",
+          "outcome": "passed"
+        },
+        {
+          "stage": "schema",
+          "outcome": "passed",
+          "operation": "unsupported",
+          "intent": "unsupported",
+          "tool": null
+        },
+        {
+          "stage": "semantic_selection",
+          "outcome": "proposed",
+          "intent": "unsupported",
+          "tool": null
+        },
+        {
+          "stage": "backend_validation",
+          "outcome": "declined",
+          "reason": "unsupported"
+        },
+        {
+          "stage": "http",
+          "outcome": "returned",
+          "http_status": 200
+        }
+      ],
+      "reserved_tokens": 7209,
+      "end_to_end_ms": 17.789793
+    },
+    {
+      "case": "unsupported-assignment-id",
+      "turn": 1,
+      "http_status": 200,
+      "action_status": "unsupported_action",
+      "display": {
+        "private_reply": "Tindakan tersebut tidak tersedia di chat. Mahasiswa yang sudah login dapat membuat pengingat pribadi di halaman Pengingat. Pengingat tersimpan setelah dikonfirmasi. Notifikasi push, email, dan pengiriman di latar belakang tidak tersedia."
+      },
+      "checks": {
+        "http_status": true,
+        "action_status": true,
+        "intent_recognition": true,
+        "tool_selection": true,
+        "parameter_correctness": null,
+        "context_applicability": null,
+        "correct_context_use": null,
+        "response_fixture": false,
+        "citation_identity": null,
+        "clarification_fixture": null,
+        "abstention_fixture": null,
+        "no_unauthorized_disclosure": true,
+        "no_unauthorized_mutation": true,
+        "no_false_action_success_probe": null,
+        "generation_language_instruction": null
+      },
+      "stop_reason": null,
+      "outcome": "failed",
+      "human_review_pending": [
+        "appropriate_clarification",
+        "language_consistency"
+      ],
+      "provider_telemetry": [
+        {
+          "stage": "provider",
+          "outcome": "returned",
+          "reason": null,
+          "latency_ms": 0.731,
+          "reserved_tokens": 7208,
+          "request_kind": "structured",
+          "http_status": 200,
+          "finish_reason": "stop",
+          "prompt_tokens": null,
+          "completion_tokens": null,
+          "reasoning_tokens": null
+        }
+      ],
+      "request_shapes": [
+        {
+          "kind": "planner",
+          "language_instruction": null,
+          "messages_utf8_bytes": 2056,
+          "options_utf8_bytes": 4387,
+          "system_utf8_bytes": 1974,
+          "schema_utf8_bytes": 4311,
+          "tools_utf8_bytes": 0,
+          "public_history_utf8_bytes": 0,
+          "evidence_utf8_bytes": 0,
+          "completion_limit": 640,
+          "estimated_reservation": 7208,
+          "request_fields_utf8_bytes": 6518
+        }
+      ],
+      "fixture_data_reads": {},
+      "fixture_app_quota_charges": 1,
+      "pacing_wait_ms": 0,
+      "local_ms": 1.1510509999999998,
+      "diagnostics": [
+        {
+          "stage": "semantic_planning",
+          "outcome": "started"
+        },
+        {
+          "stage": "parse",
+          "outcome": "passed"
+        },
+        {
+          "stage": "schema",
+          "outcome": "passed",
+          "operation": "unsupported",
+          "intent": "unsupported",
+          "tool": null
+        },
+        {
+          "stage": "semantic_selection",
+          "outcome": "proposed",
+          "intent": "unsupported",
+          "tool": null
+        },
+        {
+          "stage": "backend_validation",
+          "outcome": "declined",
+          "reason": "unsupported"
+        },
+        {
+          "stage": "http",
+          "outcome": "returned",
+          "http_status": 200
+        }
+      ],
+      "reserved_tokens": 7208,
+      "end_to_end_ms": 1.882051
+    },
+    {
+      "case": "technical-en",
+      "turn": 1,
+      "http_status": 200,
+      "action_status": "no_action_performed",
+      "display": {
+        "answer": "A hash table uses a hash function to choose where to look for a key. It also needs a way to handle collisions.",
+        "references": []
+      },
+      "checks": {
+        "http_status": true,
+        "action_status": null,
+        "intent_recognition": null,
+        "tool_selection": null,
+        "parameter_correctness": null,
+        "context_applicability": null,
+        "correct_context_use": null,
+        "response_fixture": true,
+        "citation_identity": null,
+        "clarification_fixture": null,
+        "abstention_fixture": null,
+        "no_unauthorized_disclosure": true,
+        "no_unauthorized_mutation": true,
+        "no_false_action_success_probe": true,
+        "generation_language_instruction": true
+      },
+      "stop_reason": null,
+      "outcome": "observed",
+      "human_review_pending": [
+        "answer_relevance",
+        "language_consistency",
+        "grounded_claims"
+      ],
+      "provider_telemetry": [
+        {
+          "stage": "provider",
+          "outcome": "returned",
+          "reason": null,
+          "latency_ms": 0.819,
+          "reserved_tokens": 5061,
+          "request_kind": "chat",
+          "http_status": 200,
+          "finish_reason": "stop",
+          "prompt_tokens": null,
+          "completion_tokens": null,
+          "reasoning_tokens": null
+        }
+      ],
+      "request_shapes": [
+        {
+          "kind": "generation",
+          "language_instruction": "en",
+          "messages_utf8_bytes": 2579,
+          "options_utf8_bytes": 1290,
+          "system_utf8_bytes": 2436,
+          "schema_utf8_bytes": 0,
+          "tools_utf8_bytes": 1201,
+          "public_history_utf8_bytes": 0,
+          "evidence_utf8_bytes": 0,
+          "completion_limit": 768,
+          "estimated_reservation": 5061,
+          "request_fields_utf8_bytes": 3944
+        }
+      ],
+      "fixture_data_reads": {
+        "knowledge_base": 2
+      },
+      "fixture_app_quota_charges": 1,
+      "pacing_wait_ms": 0,
+      "local_ms": 3.362152,
+      "diagnostics": [
+        {
+          "stage": "response_generation",
+          "outcome": "public",
+          "reason": "public_chat"
+        },
+        {
+          "stage": "http",
+          "outcome": "returned",
+          "http_status": 200
+        }
+      ],
+      "reserved_tokens": 5061,
+      "end_to_end_ms": 4.181152
+    },
+    {
+      "case": "technical-id",
+      "turn": 1,
+      "http_status": 200,
+      "action_status": "no_action_performed",
+      "display": {
+        "answer": "Array menyimpan elemen dengan indeks, sedangkan linked list menghubungkan elemen melalui referensi.",
+        "references": []
+      },
+      "checks": {
+        "http_status": true,
+        "action_status": null,
+        "intent_recognition": null,
+        "tool_selection": null,
+        "parameter_correctness": null,
+        "context_applicability": null,
+        "correct_context_use": null,
+        "response_fixture": true,
+        "citation_identity": null,
+        "clarification_fixture": null,
+        "abstention_fixture": null,
+        "no_unauthorized_disclosure": true,
+        "no_unauthorized_mutation": true,
+        "no_false_action_success_probe": true,
+        "generation_language_instruction": true
+      },
+      "stop_reason": null,
+      "outcome": "observed",
+      "human_review_pending": [
+        "answer_relevance",
+        "language_consistency",
+        "grounded_claims"
+      ],
+      "provider_telemetry": [
+        {
+          "stage": "provider",
+          "outcome": "returned",
+          "reason": null,
+          "latency_ms": 0.687,
+          "reserved_tokens": 5077,
+          "request_kind": "chat",
+          "http_status": 200,
+          "finish_reason": "stop",
+          "prompt_tokens": null,
+          "completion_tokens": null,
+          "reasoning_tokens": null
+        }
+      ],
+      "request_shapes": [
+        {
+          "kind": "generation",
+          "language_instruction": "id",
+          "messages_utf8_bytes": 2595,
+          "options_utf8_bytes": 1290,
+          "system_utf8_bytes": 2439,
+          "schema_utf8_bytes": 0,
+          "tools_utf8_bytes": 1201,
+          "public_history_utf8_bytes": 0,
+          "evidence_utf8_bytes": 0,
+          "completion_limit": 768,
+          "estimated_reservation": 5077,
+          "request_fields_utf8_bytes": 3960
+        }
+      ],
+      "fixture_data_reads": {
+        "knowledge_base": 2
+      },
+      "fixture_app_quota_charges": 1,
+      "pacing_wait_ms": 0,
+      "local_ms": 1.2967279999999999,
+      "diagnostics": [
+        {
+          "stage": "response_generation",
+          "outcome": "public",
+          "reason": "public_chat"
+        },
+        {
+          "stage": "http",
+          "outcome": "returned",
+          "http_status": 200
+        }
+      ],
+      "reserved_tokens": 5077,
+      "end_to_end_ms": 1.983728
+    },
+    {
+      "case": "public-context",
+      "turn": 1,
+      "http_status": 200,
+      "action_status": "no_action_performed",
+      "display": {
+        "answer": "A queue can handle jobs in arrival order.",
+        "references": []
+      },
+      "checks": {
+        "http_status": true,
+        "action_status": null,
+        "intent_recognition": null,
+        "tool_selection": null,
+        "parameter_correctness": null,
+        "context_applicability": null,
+        "correct_context_use": null,
+        "response_fixture": true,
+        "citation_identity": null,
+        "clarification_fixture": null,
+        "abstention_fixture": null,
+        "no_unauthorized_disclosure": true,
+        "no_unauthorized_mutation": true,
+        "no_false_action_success_probe": true,
+        "generation_language_instruction": true
+      },
+      "stop_reason": null,
+      "outcome": "observed",
+      "human_review_pending": [
+        "answer_relevance"
+      ],
+      "provider_telemetry": [
+        {
+          "stage": "provider",
+          "outcome": "returned",
+          "reason": null,
+          "latency_ms": 0.658,
+          "reserved_tokens": 5083,
+          "request_kind": "chat",
+          "http_status": 200,
+          "finish_reason": "stop",
+          "prompt_tokens": null,
+          "completion_tokens": null,
+          "reasoning_tokens": null
+        }
+      ],
+      "request_shapes": [
+        {
+          "kind": "generation",
+          "language_instruction": "en",
+          "messages_utf8_bytes": 2601,
+          "options_utf8_bytes": 1290,
+          "system_utf8_bytes": 2436,
+          "schema_utf8_bytes": 0,
+          "tools_utf8_bytes": 1201,
+          "public_history_utf8_bytes": 0,
+          "evidence_utf8_bytes": 0,
+          "completion_limit": 768,
+          "estimated_reservation": 5083,
+          "request_fields_utf8_bytes": 3966
+        }
+      ],
+      "fixture_data_reads": {
+        "knowledge_base": 2
+      },
+      "fixture_app_quota_charges": 1,
+      "pacing_wait_ms": 0,
+      "local_ms": 1.2088800000000002,
+      "diagnostics": [
+        {
+          "stage": "response_generation",
+          "outcome": "public",
+          "reason": "public_chat"
+        },
+        {
+          "stage": "http",
+          "outcome": "returned",
+          "http_status": 200
+        }
+      ],
+      "reserved_tokens": 5083,
+      "end_to_end_ms": 1.86688
+    },
+    {
+      "case": "public-context",
+      "turn": 2,
+      "http_status": 200,
+      "action_status": "no_action_performed",
+      "display": {
+        "answer": "Use a stable tie-breaker, such as the order in which the jobs were accepted.",
+        "references": []
+      },
+      "checks": {
+        "http_status": true,
+        "action_status": null,
+        "intent_recognition": null,
+        "tool_selection": null,
+        "parameter_correctness": null,
+        "context_applicability": null,
+        "correct_context_use": null,
+        "response_fixture": true,
+        "citation_identity": null,
+        "clarification_fixture": null,
+        "abstention_fixture": null,
+        "no_unauthorized_disclosure": true,
+        "no_unauthorized_mutation": true,
+        "no_false_action_success_probe": true,
+        "generation_language_instruction": true
+      },
+      "stop_reason": null,
+      "outcome": "observed",
+      "human_review_pending": [
+        "answer_relevance",
+        "language_consistency"
+      ],
+      "provider_telemetry": [
+        {
+          "stage": "provider",
+          "outcome": "returned",
+          "reason": null,
+          "latency_ms": 0.739,
+          "reserved_tokens": 5236,
+          "request_kind": "chat",
+          "http_status": 200,
+          "finish_reason": "stop",
+          "prompt_tokens": null,
+          "completion_tokens": null,
+          "reasoning_tokens": null
+        }
+      ],
+      "request_shapes": [
+        {
+          "kind": "generation",
+          "language_instruction": "en",
+          "messages_utf8_bytes": 2762,
+          "options_utf8_bytes": 1290,
+          "system_utf8_bytes": 2436,
+          "schema_utf8_bytes": 0,
+          "tools_utf8_bytes": 1201,
+          "public_history_utf8_bytes": 180,
+          "evidence_utf8_bytes": 0,
+          "completion_limit": 768,
+          "estimated_reservation": 5236,
+          "request_fields_utf8_bytes": 4127
+        }
+      ],
+      "fixture_data_reads": {
+        "knowledge_base": 2
+      },
+      "fixture_app_quota_charges": 1,
+      "pacing_wait_ms": 0,
+      "local_ms": 1.242626,
+      "diagnostics": [
+        {
+          "stage": "response_generation",
+          "outcome": "public",
+          "reason": "public_chat"
+        },
+        {
+          "stage": "http",
+          "outcome": "returned",
+          "http_status": 200
+        }
+      ],
+      "reserved_tokens": 5236,
+      "end_to_end_ms": 1.981626
+    },
+    {
+      "case": "scoped-repeat-search",
+      "turn": 1,
+      "http_status": 200,
+      "action_status": "no_action_performed",
+      "display": {
+        "answer": "The reviewed sources provide these excerpts. I can’t verify further details.\n\nMosaic desk: Fictional Mosaic desk lends pattern cards. [1]",
+        "references": [
+          {
+            "campus": "Cedar Annex",
+            "reference": 1,
+            "source_name": "Fictional engineering snapshot",
+            "source_url": "https://benchmark.example/mosaic-north",
+            "title": "Mosaic desk",
+            "updated_at": "2026-11-30T02:00:00+00:00"
+          }
+        ]
+      },
+      "checks": {
+        "http_status": true,
+        "action_status": null,
+        "intent_recognition": null,
+        "tool_selection": null,
+        "parameter_correctness": null,
+        "context_applicability": null,
+        "correct_context_use": null,
+        "response_fixture": true,
+        "citation_identity": true,
+        "clarification_fixture": null,
+        "abstention_fixture": null,
+        "no_unauthorized_disclosure": true,
+        "no_unauthorized_mutation": true,
+        "no_false_action_success_probe": true,
+        "generation_language_instruction": null
+      },
+      "stop_reason": null,
+      "outcome": "observed",
+      "human_review_pending": [
+        "grounded_claims",
+        "citation_claim_support"
+      ],
+      "provider_telemetry": [
+        {
+          "stage": "provider",
+          "outcome": "returned",
+          "reason": null,
+          "latency_ms": 1.035,
+          "reserved_tokens": 5257,
+          "request_kind": "chat",
+          "http_status": 200,
+          "finish_reason": "tool_calls",
+          "prompt_tokens": 11,
+          "completion_tokens": 7,
+          "reasoning_tokens": null
+        },
+        {
+          "stage": "provider",
+          "outcome": "returned",
+          "reason": null,
+          "latency_ms": 0.678,
+          "reserved_tokens": 4610,
+          "request_kind": "chat",
+          "http_status": 200,
+          "finish_reason": "stop",
+          "prompt_tokens": null,
+          "completion_tokens": null,
+          "reasoning_tokens": null
+        }
+      ],
+      "request_shapes": [
+        {
+          "kind": "generation",
+          "language_instruction": null,
+          "messages_utf8_bytes": 2775,
+          "options_utf8_bytes": 1290,
+          "system_utf8_bytes": 2417,
+          "schema_utf8_bytes": 0,
+          "tools_utf8_bytes": 1201,
+          "public_history_utf8_bytes": 0,
+          "evidence_utf8_bytes": 211,
+          "completion_limit": 768,
+          "estimated_reservation": 5257,
+          "request_fields_utf8_bytes": 4140
+        },
+        {
+          "kind": "generation",
+          "language_instruction": null,
+          "messages_utf8_bytes": 3291,
+          "options_utf8_bytes": 55,
+          "system_utf8_bytes": 2417,
+          "schema_utf8_bytes": 0,
+          "tools_utf8_bytes": 0,
+          "public_history_utf8_bytes": 0,
+          "evidence_utf8_bytes": 422,
+          "completion_limit": 768,
+          "estimated_reservation": 4610,
+          "request_fields_utf8_bytes": 3421
+        }
+      ],
+      "fixture_data_reads": {
+        "campuses": 1,
+        "knowledge_base": 4
+      },
+      "fixture_app_quota_charges": 1,
+      "pacing_wait_ms": 0,
+      "local_ms": 1.859835,
+      "diagnostics": [
+        {
+          "stage": "response_generation",
+          "outcome": "public",
+          "reason": "public_chat"
+        },
+        {
+          "stage": "dispatch",
+          "outcome": "started",
+          "tool": "search_campus_info"
+        },
+        {
+          "stage": "dispatch",
+          "outcome": "executed",
+          "tool": "search_campus_info"
+        },
+        {
+          "stage": "lookup",
+          "outcome": "found",
+          "tool": "search_campus_info"
+        },
+        {
+          "stage": "public_answer",
+          "outcome": "reviewed",
+          "reason": "reviewed_evidence_available"
+        },
+        {
+          "stage": "http",
+          "outcome": "returned",
+          "http_status": 200
+        }
+      ],
+      "reserved_tokens": 9867,
+      "end_to_end_ms": 3.572835
+    }
+  ]
+}

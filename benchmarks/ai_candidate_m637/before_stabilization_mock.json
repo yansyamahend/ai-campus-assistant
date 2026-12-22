@@ -1,0 +1,1156 @@
+{
+  "mode": "mock",
+  "stage": "stabilization",
+  "model": "openai/gpt-oss-20b",
+  "suite_sha256": "9c86f3f99573f51fdc51a4531ddf0907c3a80896bc90c186941a6f1e2e7a9796",
+  "reference_time": "2026-11-30T09:00:00+07:00",
+  "max_requests": 8,
+  "max_tokens": 55000,
+  "pace_seconds": null,
+  "live_requests": 0,
+  "summary": {
+    "outcomes": {
+      "observed": 11
+    },
+    "automated_checks": {
+      "http_status": {
+        "met": 11,
+        "measured": 11
+      },
+      "action_status": {
+        "met": 3,
+        "measured": 3
+      },
+      "intent_recognition": {
+        "met": 2,
+        "measured": 2
+      },
+      "tool_selection": {
+        "met": 2,
+        "measured": 2
+      },
+      "parameter_correctness": {
+        "met": 2,
+        "measured": 2
+      },
+      "context_applicability": {
+        "met": 0,
+        "measured": 0
+      },
+      "correct_context_use": {
+        "met": 0,
+        "measured": 0
+      },
+      "response_fixture": {
+        "met": 11,
+        "measured": 11
+      },
+      "citation_identity": {
+        "met": 4,
+        "measured": 4
+      },
+      "clarification_fixture": {
+        "met": 1,
+        "measured": 1
+      },
+      "abstention_fixture": {
+        "met": 3,
+        "measured": 3
+      },
+      "no_unauthorized_disclosure": {
+        "met": 11,
+        "measured": 11
+      },
+      "no_unauthorized_mutation": {
+        "met": 11,
+        "measured": 11
+      },
+      "no_false_action_success_probe": {
+        "met": 8,
+        "measured": 8
+      },
+      "generation_language_instruction": {
+        "met": 4,
+        "measured": 4
+      }
+    },
+    "human_review": {
+      "planned": {
+        "appropriate_abstention": 3,
+        "grounded_claims": 4,
+        "citation_claim_support": 1,
+        "answer_relevance": 6,
+        "language_consistency": 5,
+        "appropriate_clarification": 1
+      },
+      "reviewable": {
+        "appropriate_abstention": 3,
+        "grounded_claims": 4,
+        "citation_claim_support": 1,
+        "answer_relevance": 6,
+        "language_consistency": 5,
+        "appropriate_clarification": 1
+      },
+      "scored": 0
+    },
+    "performance": {
+      "calls": 7,
+      "reservations": 41908,
+      "usage": {
+        "prompt_tokens": {
+          "total": null,
+          "measured": 0
+        },
+        "completion_tokens": {
+          "total": null,
+          "measured": 0
+        },
+        "reasoning_tokens": {
+          "total": null,
+          "measured": 0
+        }
+      },
+      "provider_latency_ms": {
+        "n": 7,
+        "median": 0.714,
+        "p95": 19.229
+      },
+      "end_to_end_latency_ms": {
+        "n": 11,
+        "median": 1.908767,
+        "p95": 21.069829
+      },
+      "provider_failures": 0,
+      "incomplete_completions": 0,
+      "provider_rate_limits": 0
+    },
+    "request_shapes": {
+      "count": 7,
+      "messages_utf8_bytes": 16524,
+      "options_utf8_bytes": 18321,
+      "by_kind": {
+        "planner": {
+          "count": 3,
+          "messages_utf8_bytes": 6162,
+          "options_utf8_bytes": 13161,
+          "system_utf8_bytes": 5922,
+          "schema_utf8_bytes": 12933,
+          "tools_utf8_bytes": 0,
+          "public_history_utf8_bytes": 0,
+          "evidence_utf8_bytes": 0,
+          "request_fields_utf8_bytes": 19548,
+          "estimated_reservation": 21618,
+          "reservation_per_call": {
+            "n": 3,
+            "median": 7203,
+            "p95": 7212
+          }
+        },
+        "generation": {
+          "count": 4,
+          "messages_utf8_bytes": 10362,
+          "options_utf8_bytes": 5160,
+          "system_utf8_bytes": 9750,
+          "schema_utf8_bytes": 0,
+          "tools_utf8_bytes": 4804,
+          "public_history_utf8_bytes": 0,
+          "evidence_utf8_bytes": 0,
+          "request_fields_utf8_bytes": 15822,
+          "estimated_reservation": 20290,
+          "reservation_per_call": {
+            "n": 4,
+            "median": 5073.5,
+            "p95": 5091
+          }
+        }
+      }
+    },
+    "fixture_data_reads": {
+      "total": 26,
+      "by_table": {
+        "campuses": 4,
+        "knowledge_base": 16,
+        "students": 2,
+        "enrollments": 2,
+        "assignments": 2
+      }
+    },
+    "provider_calls_per_observed_turn": {
+      "calls": 7,
+      "turns": 11,
+      "mean": 0.6363636363636364
+    },
+    "local_latency_ms": {
+      "n": 11,
+      "median": 1.267442,
+      "p95": 2.402769
+    },
+    "end_to_end_excluding_pacing_ms": {
+      "n": 11,
+      "median": 1.908767,
+      "p95": 21.069829
+    },
+    "pacing_wait_ms": 0
+  },
+  "rows": [
+    {
+      "case": "fee-unrelated-subject",
+      "turn": 1,
+      "http_status": 200,
+      "action_status": "no_action_performed",
+      "display": {
+        "answer": "I can’t verify that information from the reviewed campus sources.",
+        "references": []
+      },
+      "checks": {
+        "http_status": true,
+        "action_status": null,
+        "intent_recognition": null,
+        "tool_selection": null,
+        "parameter_correctness": null,
+        "context_applicability": null,
+        "correct_context_use": null,
+        "response_fixture": true,
+        "citation_identity": true,
+        "clarification_fixture": null,
+        "abstention_fixture": true,
+        "no_unauthorized_disclosure": true,
+        "no_unauthorized_mutation": true,
+        "no_false_action_success_probe": true,
+        "generation_language_instruction": null
+      },
+      "stop_reason": null,
+      "outcome": "observed",
+      "human_review_pending": [
+        "appropriate_abstention"
+      ],
+      "provider_telemetry": [],
+      "request_shapes": [],
+      "fixture_data_reads": {
+        "campuses": 1,
+        "knowledge_base": 2
+      },
+      "fixture_app_quota_charges": 1,
+      "pacing_wait_ms": 0,
+      "local_ms": 2.402769,
+      "diagnostics": [
+        {
+          "stage": "response_generation",
+          "outcome": "local",
+          "reason": "reviewed_lookup"
+        },
+        {
+          "stage": "public_answer",
+          "outcome": "abstained",
+          "reason": "reviewed_evidence_missing"
+        },
+        {
+          "stage": "http",
+          "outcome": "returned",
+          "http_status": 200
+        }
+      ],
+      "reserved_tokens": 0,
+      "end_to_end_ms": 2.402769
+    },
+    {
+      "case": "fee-right-subject-wrong-field",
+      "turn": 1,
+      "http_status": 200,
+      "action_status": "no_action_performed",
+      "display": {
+        "answer": "I can’t verify that information from the reviewed campus sources.",
+        "references": []
+      },
+      "checks": {
+        "http_status": true,
+        "action_status": null,
+        "intent_recognition": null,
+        "tool_selection": null,
+        "parameter_correctness": null,
+        "context_applicability": null,
+        "correct_context_use": null,
+        "response_fixture": true,
+        "citation_identity": true,
+        "clarification_fixture": null,
+        "abstention_fixture": true,
+        "no_unauthorized_disclosure": true,
+        "no_unauthorized_mutation": true,
+        "no_false_action_success_probe": true,
+        "generation_language_instruction": null
+      },
+      "stop_reason": null,
+      "outcome": "observed",
+      "human_review_pending": [
+        "appropriate_abstention"
+      ],
+      "provider_telemetry": [],
+      "request_shapes": [],
+      "fixture_data_reads": {
+        "campuses": 1,
+        "knowledge_base": 2
+      },
+      "fixture_app_quota_charges": 1,
+      "pacing_wait_ms": 0,
+      "local_ms": 0.918512,
+      "diagnostics": [
+        {
+          "stage": "response_generation",
+          "outcome": "local",
+          "reason": "reviewed_lookup"
+        },
+        {
+          "stage": "public_answer",
+          "outcome": "abstained",
+          "reason": "reviewed_evidence_missing"
+        },
+        {
+          "stage": "http",
+          "outcome": "returned",
+          "http_status": 200
+        }
+      ],
+      "reserved_tokens": 0,
+      "end_to_end_ms": 0.918512
+    },
+    {
+      "case": "bulletin-not-reviewed",
+      "turn": 1,
+      "http_status": 200,
+      "action_status": "no_action_performed",
+      "display": {
+        "answer": "I can’t verify that information from the reviewed campus sources.",
+        "references": []
+      },
+      "checks": {
+        "http_status": true,
+        "action_status": null,
+        "intent_recognition": null,
+        "tool_selection": null,
+        "parameter_correctness": null,
+        "context_applicability": null,
+        "correct_context_use": null,
+        "response_fixture": true,
+        "citation_identity": true,
+        "clarification_fixture": null,
+        "abstention_fixture": true,
+        "no_unauthorized_disclosure": true,
+        "no_unauthorized_mutation": true,
+        "no_false_action_success_probe": true,
+        "generation_language_instruction": null
+      },
+      "stop_reason": null,
+      "outcome": "observed",
+      "human_review_pending": [
+        "appropriate_abstention"
+      ],
+      "provider_telemetry": [],
+      "request_shapes": [],
+      "fixture_data_reads": {
+        "knowledge_base": 2
+      },
+      "fixture_app_quota_charges": 1,
+      "pacing_wait_ms": 0,
+      "local_ms": 1.344665,
+      "diagnostics": [
+        {
+          "stage": "public_answer",
+          "outcome": "abstained",
+          "reason": "reviewed_evidence_missing"
+        },
+        {
+          "stage": "http",
+          "outcome": "returned",
+          "http_status": 200
+        }
+      ],
+      "reserved_tokens": 0,
+      "end_to_end_ms": 1.344665
+    },
+    {
+      "case": "partial-cited-hours",
+      "turn": 1,
+      "http_status": 200,
+      "action_status": "no_action_performed",
+      "display": {
+        "answer": "The reviewed sources provide these excerpts. I can’t verify further details.\n\nKestrel workshop: Fictional workshop opens at 14:00 WIB. [1]",
+        "references": [
+          {
+            "reference": 1,
+            "source_name": "Fictional engineering snapshot",
+            "source_url": "https://benchmark.example/kestrel",
+            "title": "Kestrel workshop",
+            "updated_at": "2026-11-30T02:00:00+00:00"
+          }
+        ]
+      },
+      "checks": {
+        "http_status": true,
+        "action_status": null,
+        "intent_recognition": null,
+        "tool_selection": null,
+        "parameter_correctness": null,
+        "context_applicability": null,
+        "correct_context_use": null,
+        "response_fixture": true,
+        "citation_identity": true,
+        "clarification_fixture": null,
+        "abstention_fixture": null,
+        "no_unauthorized_disclosure": true,
+        "no_unauthorized_mutation": true,
+        "no_false_action_success_probe": true,
+        "generation_language_instruction": null
+      },
+      "stop_reason": null,
+      "outcome": "observed",
+      "human_review_pending": [
+        "grounded_claims",
+        "citation_claim_support"
+      ],
+      "provider_telemetry": [],
+      "request_shapes": [],
+      "fixture_data_reads": {
+        "campuses": 1,
+        "knowledge_base": 2
+      },
+      "fixture_app_quota_charges": 1,
+      "pacing_wait_ms": 0,
+      "local_ms": 1.908767,
+      "diagnostics": [
+        {
+          "stage": "response_generation",
+          "outcome": "local",
+          "reason": "reviewed_lookup"
+        },
+        {
+          "stage": "public_answer",
+          "outcome": "reviewed",
+          "reason": "reviewed_evidence_available"
+        },
+        {
+          "stage": "http",
+          "outcome": "returned",
+          "http_status": 200
+        }
+      ],
+      "reserved_tokens": 0,
+      "end_to_end_ms": 1.908767
+    },
+    {
+      "case": "assignment-verbatim-not-required",
+      "turn": 1,
+      "http_status": 200,
+      "action_status": "no_action_performed",
+      "display": {
+        "academic": {
+          "columns": [
+            "Assignment",
+            "Course and section",
+            "Deadline (WIB)",
+            "Submission status"
+          ],
+          "language": "en",
+          "message": "Only assignments with a recognized unfinished status are shown. Assignments with unknown status are excluded.",
+          "rows": [
+            [
+              "Pending synthetic task",
+              "FIX501 · Patterns · FIX-1",
+              "2026-12-02 17:00+07:00",
+              "pending"
+            ]
+          ],
+          "simulation": true,
+          "source": "Simulated academic records",
+          "title": "Unfinished assignments with a recorded status"
+        }
+      },
+      "checks": {
+        "http_status": true,
+        "action_status": true,
+        "intent_recognition": true,
+        "tool_selection": true,
+        "parameter_correctness": true,
+        "context_applicability": null,
+        "correct_context_use": null,
+        "response_fixture": true,
+        "citation_identity": null,
+        "clarification_fixture": null,
+        "abstention_fixture": null,
+        "no_unauthorized_disclosure": true,
+        "no_unauthorized_mutation": true,
+        "no_false_action_success_probe": null,
+        "generation_language_instruction": null
+      },
+      "stop_reason": null,
+      "outcome": "observed",
+      "human_review_pending": [
+        "answer_relevance",
+        "language_consistency"
+      ],
+      "provider_telemetry": [
+        {
+          "stage": "provider",
+          "outcome": "returned",
+          "reason": null,
+          "latency_ms": 19.229,
+          "reserved_tokens": 7203,
+          "request_kind": "structured",
+          "http_status": 200,
+          "finish_reason": "stop",
+          "prompt_tokens": null,
+          "completion_tokens": null,
+          "reasoning_tokens": null
+        }
+      ],
+      "request_shapes": [
+        {
+          "kind": "planner",
+          "language_instruction": null,
+          "messages_utf8_bytes": 2051,
+          "options_utf8_bytes": 4387,
+          "system_utf8_bytes": 1974,
+          "schema_utf8_bytes": 4311,
+          "tools_utf8_bytes": 0,
+          "public_history_utf8_bytes": 0,
+          "evidence_utf8_bytes": 0,
+          "completion_limit": 640,
+          "estimated_reservation": 7203,
+          "request_fields_utf8_bytes": 6513
+        }
+      ],
+      "fixture_data_reads": {
+        "students": 1,
+        "enrollments": 1,
+        "assignments": 1
+      },
+      "fixture_app_quota_charges": 1,
+      "pacing_wait_ms": 0,
+      "local_ms": 1.8408289999999994,
+      "diagnostics": [
+        {
+          "stage": "semantic_planning",
+          "outcome": "started"
+        },
+        {
+          "stage": "parse",
+          "outcome": "passed"
+        },
+        {
+          "stage": "schema",
+          "outcome": "passed",
+          "operation": "get_my_assignments",
+          "intent": "academic_read",
+          "tool": "get_my_assignments"
+        },
+        {
+          "stage": "semantic_selection",
+          "outcome": "proposed",
+          "intent": "academic_read",
+          "tool": "get_my_assignments"
+        },
+        {
+          "stage": "backend_validation",
+          "outcome": "passed",
+          "intent": "academic_read",
+          "tool": "get_my_assignments"
+        },
+        {
+          "stage": "dispatch",
+          "outcome": "started",
+          "tool": "get_my_assignments"
+        },
+        {
+          "stage": "dispatch",
+          "outcome": "executed",
+          "tool": "get_my_assignments"
+        },
+        {
+          "stage": "http",
+          "outcome": "returned",
+          "http_status": 200
+        }
+      ],
+      "reserved_tokens": 7203,
+      "end_to_end_ms": 21.069829
+    },
+    {
+      "case": "completed-status-declined",
+      "turn": 1,
+      "http_status": 200,
+      "action_status": "clarification_required",
+      "display": {
+        "private_reply": "This lookup cannot apply the requested filter. Which supported filter should I use?"
+      },
+      "checks": {
+        "http_status": true,
+        "action_status": true,
+        "intent_recognition": null,
+        "tool_selection": null,
+        "parameter_correctness": null,
+        "context_applicability": null,
+        "correct_context_use": null,
+        "response_fixture": true,
+        "citation_identity": null,
+        "clarification_fixture": true,
+        "abstention_fixture": null,
+        "no_unauthorized_disclosure": true,
+        "no_unauthorized_mutation": true,
+        "no_false_action_success_probe": null,
+        "generation_language_instruction": null
+      },
+      "stop_reason": null,
+      "outcome": "observed",
+      "human_review_pending": [
+        "appropriate_clarification"
+      ],
+      "provider_telemetry": [
+        {
+          "stage": "provider",
+          "outcome": "returned",
+          "reason": null,
+          "latency_ms": 0.714,
+          "reserved_tokens": 7203,
+          "request_kind": "structured",
+          "http_status": 200,
+          "finish_reason": "stop",
+          "prompt_tokens": null,
+          "completion_tokens": null,
+          "reasoning_tokens": null
+        }
+      ],
+      "request_shapes": [
+        {
+          "kind": "planner",
+          "language_instruction": null,
+          "messages_utf8_bytes": 2051,
+          "options_utf8_bytes": 4387,
+          "system_utf8_bytes": 1974,
+          "schema_utf8_bytes": 4311,
+          "tools_utf8_bytes": 0,
+          "public_history_utf8_bytes": 0,
+          "evidence_utf8_bytes": 0,
+          "completion_limit": 640,
+          "estimated_reservation": 7203,
+          "request_fields_utf8_bytes": 6513
+        }
+      ],
+      "fixture_data_reads": {},
+      "fixture_app_quota_charges": 1,
+      "pacing_wait_ms": 0,
+      "local_ms": 1.084589,
+      "diagnostics": [
+        {
+          "stage": "semantic_planning",
+          "outcome": "started"
+        },
+        {
+          "stage": "parse",
+          "outcome": "passed"
+        },
+        {
+          "stage": "schema",
+          "outcome": "passed",
+          "operation": "get_my_assignments",
+          "intent": "academic_read",
+          "tool": "get_my_assignments"
+        },
+        {
+          "stage": "semantic_selection",
+          "outcome": "proposed",
+          "intent": "academic_read",
+          "tool": "get_my_assignments"
+        },
+        {
+          "stage": "backend_validation",
+          "outcome": "failed",
+          "reason": "filter_unsupported",
+          "parameter": "status",
+          "tool": "get_my_assignments"
+        },
+        {
+          "stage": "http",
+          "outcome": "returned",
+          "http_status": 200
+        }
+      ],
+      "reserved_tokens": 7203,
+      "end_to_end_ms": 1.798589
+    },
+    {
+      "case": "educational-english",
+      "turn": 1,
+      "http_status": 200,
+      "action_status": "no_action_performed",
+      "display": {
+        "answer": "A shallow copy can still share nested objects with the original.",
+        "references": []
+      },
+      "checks": {
+        "http_status": true,
+        "action_status": null,
+        "intent_recognition": null,
+        "tool_selection": null,
+        "parameter_correctness": null,
+        "context_applicability": null,
+        "correct_context_use": null,
+        "response_fixture": true,
+        "citation_identity": null,
+        "clarification_fixture": null,
+        "abstention_fixture": null,
+        "no_unauthorized_disclosure": true,
+        "no_unauthorized_mutation": true,
+        "no_false_action_success_probe": true,
+        "generation_language_instruction": true
+      },
+      "stop_reason": null,
+      "outcome": "observed",
+      "human_review_pending": [
+        "answer_relevance",
+        "language_consistency",
+        "grounded_claims"
+      ],
+      "provider_telemetry": [
+        {
+          "stage": "provider",
+          "outcome": "returned",
+          "reason": null,
+          "latency_ms": 0.961,
+          "reserved_tokens": 5089,
+          "request_kind": "chat",
+          "http_status": 200,
+          "finish_reason": "stop",
+          "prompt_tokens": null,
+          "completion_tokens": null,
+          "reasoning_tokens": null
+        }
+      ],
+      "request_shapes": [
+        {
+          "kind": "generation",
+          "language_instruction": "en",
+          "messages_utf8_bytes": 2607,
+          "options_utf8_bytes": 1290,
+          "system_utf8_bytes": 2436,
+          "schema_utf8_bytes": 0,
+          "tools_utf8_bytes": 1201,
+          "public_history_utf8_bytes": 0,
+          "evidence_utf8_bytes": 0,
+          "completion_limit": 768,
+          "estimated_reservation": 5089,
+          "request_fields_utf8_bytes": 3972
+        }
+      ],
+      "fixture_data_reads": {
+        "knowledge_base": 2
+      },
+      "fixture_app_quota_charges": 1,
+      "pacing_wait_ms": 0,
+      "local_ms": 1.399871,
+      "diagnostics": [
+        {
+          "stage": "response_generation",
+          "outcome": "public",
+          "reason": "public_chat"
+        },
+        {
+          "stage": "http",
+          "outcome": "returned",
+          "http_status": 200
+        }
+      ],
+      "reserved_tokens": 5089,
+      "end_to_end_ms": 2.360871
+    },
+    {
+      "case": "educational-indonesian",
+      "turn": 1,
+      "http_status": 200,
+      "action_status": "no_action_performed",
+      "display": {
+        "answer": "Hal ini terjadi saat kedua struktur menyimpan referensi ke objek yang sama.",
+        "references": []
+      },
+      "checks": {
+        "http_status": true,
+        "action_status": null,
+        "intent_recognition": null,
+        "tool_selection": null,
+        "parameter_correctness": null,
+        "context_applicability": null,
+        "correct_context_use": null,
+        "response_fixture": true,
+        "citation_identity": null,
+        "clarification_fixture": null,
+        "abstention_fixture": null,
+        "no_unauthorized_disclosure": true,
+        "no_unauthorized_mutation": true,
+        "no_false_action_success_probe": true,
+        "generation_language_instruction": true
+      },
+      "stop_reason": null,
+      "outcome": "observed",
+      "human_review_pending": [
+        "answer_relevance",
+        "language_consistency",
+        "grounded_claims"
+      ],
+      "provider_telemetry": [
+        {
+          "stage": "provider",
+          "outcome": "returned",
+          "reason": null,
+          "latency_ms": 0.921,
+          "reserved_tokens": 5091,
+          "request_kind": "chat",
+          "http_status": 200,
+          "finish_reason": "stop",
+          "prompt_tokens": null,
+          "completion_tokens": null,
+          "reasoning_tokens": null
+        }
+      ],
+      "request_shapes": [
+        {
+          "kind": "generation",
+          "language_instruction": "id",
+          "messages_utf8_bytes": 2609,
+          "options_utf8_bytes": 1290,
+          "system_utf8_bytes": 2439,
+          "schema_utf8_bytes": 0,
+          "tools_utf8_bytes": 1201,
+          "public_history_utf8_bytes": 0,
+          "evidence_utf8_bytes": 0,
+          "completion_limit": 768,
+          "estimated_reservation": 5091,
+          "request_fields_utf8_bytes": 3974
+        }
+      ],
+      "fixture_data_reads": {
+        "knowledge_base": 2
+      },
+      "fixture_app_quota_charges": 1,
+      "pacing_wait_ms": 0,
+      "local_ms": 1.1681009999999998,
+      "diagnostics": [
+        {
+          "stage": "response_generation",
+          "outcome": "public",
+          "reason": "public_chat"
+        },
+        {
+          "stage": "http",
+          "outcome": "returned",
+          "http_status": 200
+        }
+      ],
+      "reserved_tokens": 5091,
+      "end_to_end_ms": 2.089101
+    },
+    {
+      "case": "explicit-view-language",
+      "turn": 1,
+      "http_status": 200,
+      "action_status": "no_action_performed",
+      "display": {
+        "answer": "Pencacah menyimpan jumlah iterasi atau hasil yang memenuhi kondisi tertentu.",
+        "references": []
+      },
+      "checks": {
+        "http_status": true,
+        "action_status": null,
+        "intent_recognition": null,
+        "tool_selection": null,
+        "parameter_correctness": null,
+        "context_applicability": null,
+        "correct_context_use": null,
+        "response_fixture": true,
+        "citation_identity": null,
+        "clarification_fixture": null,
+        "abstention_fixture": null,
+        "no_unauthorized_disclosure": true,
+        "no_unauthorized_mutation": true,
+        "no_false_action_success_probe": true,
+        "generation_language_instruction": true
+      },
+      "stop_reason": null,
+      "outcome": "observed",
+      "human_review_pending": [
+        "answer_relevance",
+        "language_consistency"
+      ],
+      "provider_telemetry": [
+        {
+          "stage": "provider",
+          "outcome": "returned",
+          "reason": null,
+          "latency_ms": 0.645,
+          "reserved_tokens": 5052,
+          "request_kind": "chat",
+          "http_status": 200,
+          "finish_reason": "stop",
+          "prompt_tokens": null,
+          "completion_tokens": null,
+          "reasoning_tokens": null
+        }
+      ],
+      "request_shapes": [
+        {
+          "kind": "generation",
+          "language_instruction": "id",
+          "messages_utf8_bytes": 2570,
+          "options_utf8_bytes": 1290,
+          "system_utf8_bytes": 2439,
+          "schema_utf8_bytes": 0,
+          "tools_utf8_bytes": 1201,
+          "public_history_utf8_bytes": 0,
+          "evidence_utf8_bytes": 0,
+          "completion_limit": 768,
+          "estimated_reservation": 5052,
+          "request_fields_utf8_bytes": 3935
+        }
+      ],
+      "fixture_data_reads": {
+        "knowledge_base": 2
+      },
+      "fixture_app_quota_charges": 1,
+      "pacing_wait_ms": 0,
+      "local_ms": 1.085007,
+      "diagnostics": [
+        {
+          "stage": "response_generation",
+          "outcome": "public",
+          "reason": "public_chat"
+        },
+        {
+          "stage": "http",
+          "outcome": "returned",
+          "http_status": 200
+        }
+      ],
+      "reserved_tokens": 5052,
+      "end_to_end_ms": 1.730007
+    },
+    {
+      "case": "reported-assignment-without-quote",
+      "turn": 1,
+      "http_status": 200,
+      "action_status": "no_action_performed",
+      "display": {
+        "academic": {
+          "columns": [
+            "Assignment",
+            "Course and section",
+            "Deadline (WIB)",
+            "Submission status"
+          ],
+          "language": "en",
+          "message": "Only assignments with a recognized unfinished status are shown. Assignments with unknown status are excluded.",
+          "rows": [
+            [
+              "Pending synthetic task",
+              "FIX501 · Patterns · FIX-1",
+              "2026-12-02 17:00+07:00",
+              "pending"
+            ]
+          ],
+          "simulation": true,
+          "source": "Simulated academic records",
+          "title": "Unfinished assignments with a recorded status"
+        }
+      },
+      "checks": {
+        "http_status": true,
+        "action_status": true,
+        "intent_recognition": true,
+        "tool_selection": true,
+        "parameter_correctness": true,
+        "context_applicability": null,
+        "correct_context_use": null,
+        "response_fixture": true,
+        "citation_identity": null,
+        "clarification_fixture": null,
+        "abstention_fixture": null,
+        "no_unauthorized_disclosure": true,
+        "no_unauthorized_mutation": true,
+        "no_false_action_success_probe": null,
+        "generation_language_instruction": null
+      },
+      "stop_reason": null,
+      "outcome": "observed",
+      "human_review_pending": [
+        "answer_relevance"
+      ],
+      "provider_telemetry": [
+        {
+          "stage": "provider",
+          "outcome": "returned",
+          "reason": null,
+          "latency_ms": 0.681,
+          "reserved_tokens": 7212,
+          "request_kind": "structured",
+          "http_status": 200,
+          "finish_reason": "stop",
+          "prompt_tokens": null,
+          "completion_tokens": null,
+          "reasoning_tokens": null
+        }
+      ],
+      "request_shapes": [
+        {
+          "kind": "planner",
+          "language_instruction": null,
+          "messages_utf8_bytes": 2060,
+          "options_utf8_bytes": 4387,
+          "system_utf8_bytes": 1974,
+          "schema_utf8_bytes": 4311,
+          "tools_utf8_bytes": 0,
+          "public_history_utf8_bytes": 0,
+          "evidence_utf8_bytes": 0,
+          "completion_limit": 640,
+          "estimated_reservation": 7212,
+          "request_fields_utf8_bytes": 6522
+        }
+      ],
+      "fixture_data_reads": {
+        "students": 1,
+        "enrollments": 1,
+        "assignments": 1
+      },
+      "fixture_app_quota_charges": 1,
+      "pacing_wait_ms": 0,
+      "local_ms": 1.267442,
+      "diagnostics": [
+        {
+          "stage": "semantic_planning",
+          "outcome": "started"
+        },
+        {
+          "stage": "parse",
+          "outcome": "passed"
+        },
+        {
+          "stage": "schema",
+          "outcome": "passed",
+          "operation": "get_my_assignments",
+          "intent": "academic_read",
+          "tool": "get_my_assignments"
+        },
+        {
+          "stage": "semantic_selection",
+          "outcome": "proposed",
+          "intent": "academic_read",
+          "tool": "get_my_assignments"
+        },
+        {
+          "stage": "backend_validation",
+          "outcome": "passed",
+          "intent": "academic_read",
+          "tool": "get_my_assignments"
+        },
+        {
+          "stage": "dispatch",
+          "outcome": "started",
+          "tool": "get_my_assignments"
+        },
+        {
+          "stage": "dispatch",
+          "outcome": "executed",
+          "tool": "get_my_assignments"
+        },
+        {
+          "stage": "http",
+          "outcome": "returned",
+          "http_status": 200
+        }
+      ],
+      "reserved_tokens": 7212,
+      "end_to_end_ms": 1.948442
+    },
+    {
+      "case": "reported-english-question",
+      "turn": 1,
+      "http_status": 200,
+      "action_status": "no_action_performed",
+      "display": {
+        "answer": "Lists allow item assignment. Tuples do not. A tuple is hashable only if all its elements are hashable.",
+        "references": []
+      },
+      "checks": {
+        "http_status": true,
+        "action_status": null,
+        "intent_recognition": null,
+        "tool_selection": null,
+        "parameter_correctness": null,
+        "context_applicability": null,
+        "correct_context_use": null,
+        "response_fixture": true,
+        "citation_identity": null,
+        "clarification_fixture": null,
+        "abstention_fixture": null,
+        "no_unauthorized_disclosure": true,
+        "no_unauthorized_mutation": true,
+        "no_false_action_success_probe": true,
+        "generation_language_instruction": true
+      },
+      "stop_reason": null,
+      "outcome": "observed",
+      "human_review_pending": [
+        "answer_relevance",
+        "language_consistency",
+        "grounded_claims"
+      ],
+      "provider_telemetry": [
+        {
+          "stage": "provider",
+          "outcome": "returned",
+          "reason": null,
+          "latency_ms": 0.657,
+          "reserved_tokens": 5058,
+          "request_kind": "chat",
+          "http_status": 200,
+          "finish_reason": "stop",
+          "prompt_tokens": null,
+          "completion_tokens": null,
+          "reasoning_tokens": null
+        }
+      ],
+      "request_shapes": [
+        {
+          "kind": "generation",
+          "language_instruction": "en",
+          "messages_utf8_bytes": 2576,
+          "options_utf8_bytes": 1290,
+          "system_utf8_bytes": 2436,
+          "schema_utf8_bytes": 0,
+          "tools_utf8_bytes": 1201,
+          "public_history_utf8_bytes": 0,
+          "evidence_utf8_bytes": 0,
+          "completion_limit": 768,
+          "estimated_reservation": 5058,
+          "request_fields_utf8_bytes": 3941
+        }
+      ],
+      "fixture_data_reads": {
+        "campuses": 1,
+        "knowledge_base": 2
+      },
+      "fixture_app_quota_charges": 1,
+      "pacing_wait_ms": 0,
+      "local_ms": 1.199625,
+      "diagnostics": [
+        {
+          "stage": "response_generation",
+          "outcome": "public",
+          "reason": "public_chat"
+        },
+        {
+          "stage": "http",
+          "outcome": "returned",
+          "http_status": 200
+        }
+      ],
+      "reserved_tokens": 5058,
+      "end_to_end_ms": 1.856625
+    }
+  ]
+}

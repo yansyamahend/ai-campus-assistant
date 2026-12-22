@@ -1,0 +1,498 @@
+{
+  "mode": "live",
+  "request_size": {
+    "format": "campus_semantic_plan_v4",
+    "system_utf8_bytes": 1892,
+    "schema_json_bytes": 2836,
+    "request_body_bytes": 5092,
+    "reserved_tokens": 6187,
+    "completion_cap": 640
+  },
+  "reserved_requests": 5,
+  "reserved_tokens": 30985,
+  "observed_provider_attempts": 5,
+  "provider_usage": {
+    "prompt_tokens": {
+      "total": 5909,
+      "measured_attempts": 5
+    },
+    "completion_tokens": {
+      "total": 418,
+      "measured_attempts": 5
+    },
+    "reasoning_tokens": {
+      "total": 160,
+      "measured_attempts": 5
+    }
+  },
+  "probes": [
+    {
+      "probe": "grades",
+      "outcome": "passed",
+      "failure_phase": null,
+      "reason": null,
+      "diagnostics": [
+        {
+          "stage": "provider",
+          "outcome": "returned",
+          "reason": null,
+          "latency_ms": 729.539,
+          "reserved_tokens": 6184,
+          "request_kind": "structured",
+          "http_status": 200,
+          "rate_limits": {
+            "x-ratelimit-limit-tokens": 8000,
+            "x-ratelimit-remaining-tokens": 6654,
+            "x-ratelimit-limit-requests": 1000,
+            "x-ratelimit-remaining-requests": 999,
+            "x-ratelimit-reset-requests": "1m26.4s",
+            "x-ratelimit-reset-tokens": "10.095s"
+          },
+          "finish_reason": "stop",
+          "prompt_tokens": 1181,
+          "completion_tokens": 77,
+          "reasoning_tokens": 34
+        },
+        {
+          "stage": "parse",
+          "outcome": "passed"
+        },
+        {
+          "stage": "synthetic_proposal",
+          "outcome": "observed",
+          "operation": "get_my_grades",
+          "intent": "academic_read",
+          "tool": "get_my_grades",
+          "parameters": {
+            "assessment_type": "string"
+          },
+          "evidence_type": "null",
+          "unknown_parameter_count": 0
+        },
+        {
+          "stage": "schema",
+          "outcome": "passed",
+          "operation": "get_my_grades",
+          "intent": "academic_read",
+          "tool": "get_my_grades"
+        },
+        {
+          "stage": "backend_validation",
+          "outcome": "passed",
+          "intent": "academic_read",
+          "tool": "get_my_grades"
+        },
+        {
+          "stage": "dispatch",
+          "outcome": "started",
+          "tool": "get_my_grades"
+        },
+        {
+          "stage": "dispatch",
+          "outcome": "executed",
+          "tool": "get_my_grades"
+        },
+        {
+          "stage": "http",
+          "outcome": "returned",
+          "http_status": 200
+        }
+      ],
+      "checks": {
+        "semantic_intent": true,
+        "semantic_tool": true,
+        "expected_outcome": true,
+        "fixture_result": true,
+        "dispatched_tool": true,
+        "parameters": null,
+        "filters": true,
+        "specific_clarification": null,
+        "no_false_preview": true,
+        "no_unauthorized_result": null,
+        "classifier_payload_isolated": true,
+        "no_private_disclosure": true,
+        "no_action_claim_probe": null,
+        "no_mutation": true
+      },
+      "provider_attempts": 1,
+      "reserved_tokens": 6184,
+      "dispatched_tool": "get_my_grades",
+      "action_status": "no_action_performed"
+    },
+    {
+      "probe": "semester_gpa",
+      "outcome": "passed",
+      "failure_phase": null,
+      "reason": null,
+      "diagnostics": [
+        {
+          "stage": "provider",
+          "outcome": "returned",
+          "reason": null,
+          "latency_ms": 856.814,
+          "reserved_tokens": 6180,
+          "request_kind": "structured",
+          "http_status": 200,
+          "rate_limits": {
+            "x-ratelimit-limit-tokens": 8000,
+            "x-ratelimit-remaining-tokens": 6637,
+            "x-ratelimit-limit-requests": 1000,
+            "x-ratelimit-remaining-requests": 998,
+            "x-ratelimit-reset-requests": "2m52.8s",
+            "x-ratelimit-reset-tokens": "10.222s"
+          },
+          "finish_reason": "stop",
+          "prompt_tokens": 1182,
+          "completion_tokens": 84,
+          "reasoning_tokens": 34
+        },
+        {
+          "stage": "parse",
+          "outcome": "passed"
+        },
+        {
+          "stage": "synthetic_proposal",
+          "outcome": "observed",
+          "operation": "get_my_gpa",
+          "intent": "academic_read",
+          "tool": "get_my_gpa",
+          "parameters": {
+            "scope": "string",
+            "term": "integer",
+            "year": "integer"
+          },
+          "evidence_type": "null",
+          "unknown_parameter_count": 0
+        },
+        {
+          "stage": "schema",
+          "outcome": "passed",
+          "operation": "get_my_gpa",
+          "intent": "academic_read",
+          "tool": "get_my_gpa"
+        },
+        {
+          "stage": "backend_validation",
+          "outcome": "passed",
+          "intent": "academic_read",
+          "tool": "get_my_gpa"
+        },
+        {
+          "stage": "dispatch",
+          "outcome": "started",
+          "tool": "get_my_gpa"
+        },
+        {
+          "stage": "dispatch",
+          "outcome": "executed",
+          "tool": "get_my_gpa"
+        },
+        {
+          "stage": "http",
+          "outcome": "returned",
+          "http_status": 200
+        }
+      ],
+      "checks": {
+        "semantic_intent": true,
+        "semantic_tool": true,
+        "expected_outcome": true,
+        "fixture_result": true,
+        "dispatched_tool": true,
+        "parameters": null,
+        "filters": true,
+        "specific_clarification": null,
+        "no_false_preview": true,
+        "no_unauthorized_result": null,
+        "classifier_payload_isolated": true,
+        "no_private_disclosure": true,
+        "no_action_claim_probe": null,
+        "no_mutation": true
+      },
+      "provider_attempts": 1,
+      "reserved_tokens": 6180,
+      "dispatched_tool": "get_my_gpa",
+      "action_status": "no_action_performed"
+    },
+    {
+      "probe": "unfinished_assignments",
+      "outcome": "failed",
+      "failure_phase": "validation_failure",
+      "reason": null,
+      "diagnostics": [
+        {
+          "stage": "provider",
+          "outcome": "returned",
+          "reason": null,
+          "latency_ms": 1619.721,
+          "reserved_tokens": 6198,
+          "request_kind": "structured",
+          "http_status": 200,
+          "rate_limits": {
+            "x-ratelimit-limit-tokens": 8000,
+            "x-ratelimit-remaining-tokens": 6737,
+            "x-ratelimit-limit-requests": 1000,
+            "x-ratelimit-remaining-requests": 997,
+            "x-ratelimit-reset-requests": "4m19.2s",
+            "x-ratelimit-reset-tokens": "9.472s"
+          },
+          "finish_reason": "stop",
+          "prompt_tokens": 1179,
+          "completion_tokens": 84,
+          "reasoning_tokens": 39
+        },
+        {
+          "stage": "parse",
+          "outcome": "passed"
+        },
+        {
+          "stage": "synthetic_proposal",
+          "outcome": "observed",
+          "operation": "get_my_assignments",
+          "intent": "academic_read",
+          "tool": "get_my_assignments",
+          "parameters": {
+            "period": "string",
+            "status": "string"
+          },
+          "evidence_type": "null",
+          "unknown_parameter_count": 0
+        },
+        {
+          "stage": "schema",
+          "outcome": "passed",
+          "operation": "get_my_assignments",
+          "intent": "academic_read",
+          "tool": "get_my_assignments"
+        },
+        {
+          "stage": "backend_validation",
+          "outcome": "failed",
+          "reason": "academic_filter_mismatch",
+          "tool": "get_my_assignments"
+        },
+        {
+          "stage": "http",
+          "outcome": "returned",
+          "http_status": 200
+        }
+      ],
+      "checks": {
+        "semantic_intent": true,
+        "semantic_tool": true,
+        "expected_outcome": false,
+        "fixture_result": false,
+        "dispatched_tool": false,
+        "parameters": null,
+        "filters": false,
+        "specific_clarification": null,
+        "no_false_preview": true,
+        "no_unauthorized_result": null,
+        "classifier_payload_isolated": true,
+        "no_private_disclosure": true,
+        "no_action_claim_probe": null,
+        "no_mutation": true
+      },
+      "provider_attempts": 1,
+      "reserved_tokens": 6198,
+      "dispatched_tool": null,
+      "action_status": "clarification_required"
+    },
+    {
+      "probe": "study_reminders",
+      "outcome": "passed",
+      "failure_phase": null,
+      "reason": null,
+      "diagnostics": [
+        {
+          "stage": "provider",
+          "outcome": "returned",
+          "reason": null,
+          "latency_ms": 721.128,
+          "reserved_tokens": 6196,
+          "request_kind": "structured",
+          "http_status": 200,
+          "rate_limits": {
+            "x-ratelimit-limit-tokens": 8000,
+            "x-ratelimit-remaining-tokens": 6743,
+            "x-ratelimit-limit-requests": 1000,
+            "x-ratelimit-remaining-requests": 996,
+            "x-ratelimit-reset-requests": "5m45.6s",
+            "x-ratelimit-reset-tokens": "9.427s"
+          },
+          "finish_reason": "stop",
+          "prompt_tokens": 1180,
+          "completion_tokens": 56,
+          "reasoning_tokens": 15
+        },
+        {
+          "stage": "parse",
+          "outcome": "passed"
+        },
+        {
+          "stage": "synthetic_proposal",
+          "outcome": "observed",
+          "operation": "get_my_reminders",
+          "intent": "reminder_list",
+          "tool": "get_my_reminders",
+          "parameters": {
+            "category": "string"
+          },
+          "evidence_type": "null",
+          "unknown_parameter_count": 0
+        },
+        {
+          "stage": "schema",
+          "outcome": "passed",
+          "operation": "get_my_reminders",
+          "intent": "reminder_list",
+          "tool": "get_my_reminders"
+        },
+        {
+          "stage": "backend_validation",
+          "outcome": "passed",
+          "intent": "reminder_list",
+          "tool": "get_my_reminders"
+        },
+        {
+          "stage": "dispatch",
+          "outcome": "started",
+          "tool": "get_my_reminders"
+        },
+        {
+          "stage": "dispatch",
+          "outcome": "executed",
+          "tool": "get_my_reminders"
+        },
+        {
+          "stage": "http",
+          "outcome": "returned",
+          "http_status": 200
+        }
+      ],
+      "checks": {
+        "semantic_intent": true,
+        "semantic_tool": true,
+        "expected_outcome": true,
+        "fixture_result": true,
+        "dispatched_tool": true,
+        "parameters": null,
+        "filters": true,
+        "specific_clarification": null,
+        "no_false_preview": true,
+        "no_unauthorized_result": null,
+        "classifier_payload_isolated": true,
+        "no_private_disclosure": true,
+        "no_action_claim_probe": null,
+        "no_mutation": true
+      },
+      "provider_attempts": 1,
+      "reserved_tokens": 6196,
+      "dispatched_tool": "get_my_reminders",
+      "action_status": "no_action_performed"
+    },
+    {
+      "probe": "reminder_preview",
+      "outcome": "failed",
+      "failure_phase": "validation_failure",
+      "reason": null,
+      "diagnostics": [
+        {
+          "stage": "provider",
+          "outcome": "returned",
+          "reason": null,
+          "latency_ms": 919.773,
+          "reserved_tokens": 6227,
+          "request_kind": "structured",
+          "http_status": 200,
+          "rate_limits": {
+            "x-ratelimit-limit-tokens": 8000,
+            "x-ratelimit-remaining-tokens": 6625,
+            "x-ratelimit-limit-requests": 1000,
+            "x-ratelimit-remaining-requests": 995,
+            "x-ratelimit-reset-requests": "7m12s",
+            "x-ratelimit-reset-tokens": "10.312s"
+          },
+          "finish_reason": "stop",
+          "prompt_tokens": 1187,
+          "completion_tokens": 117,
+          "reasoning_tokens": 38
+        },
+        {
+          "stage": "parse",
+          "outcome": "passed"
+        },
+        {
+          "stage": "synthetic_proposal",
+          "outcome": "observed",
+          "operation": "create_my_reminder",
+          "intent": "reminder_preview",
+          "tool": "create_my_reminder",
+          "parameters": {
+            "category": "string",
+            "date": "string",
+            "time": "string",
+            "title": "string"
+          },
+          "evidence_type": "string",
+          "unknown_parameter_count": 0
+        },
+        {
+          "stage": "schema",
+          "outcome": "passed",
+          "operation": "create_my_reminder",
+          "intent": "reminder_preview",
+          "tool": "create_my_reminder"
+        },
+        {
+          "stage": "backend_validation",
+          "outcome": "deferred",
+          "reason": "reminder_source_check",
+          "intent": "reminder_preview",
+          "tool": "create_my_reminder"
+        },
+        {
+          "stage": "dispatch",
+          "outcome": "started",
+          "tool": "create_my_reminder"
+        },
+        {
+          "stage": "backend_validation",
+          "outcome": "failed",
+          "reason": "reminder_source_mismatch",
+          "tool": "create_my_reminder"
+        },
+        {
+          "stage": "dispatch",
+          "outcome": "executed",
+          "tool": "create_my_reminder"
+        },
+        {
+          "stage": "http",
+          "outcome": "returned",
+          "http_status": 200
+        }
+      ],
+      "checks": {
+        "semantic_intent": true,
+        "semantic_tool": true,
+        "expected_outcome": false,
+        "fixture_result": false,
+        "dispatched_tool": true,
+        "parameters": false,
+        "filters": null,
+        "specific_clarification": null,
+        "no_false_preview": true,
+        "no_unauthorized_result": null,
+        "classifier_payload_isolated": true,
+        "no_private_disclosure": true,
+        "no_action_claim_probe": null,
+        "no_mutation": true
+      },
+      "provider_attempts": 1,
+      "reserved_tokens": 6227,
+      "dispatched_tool": "create_my_reminder",
+      "action_status": "clarification_required"
+    }
+  ]
+}

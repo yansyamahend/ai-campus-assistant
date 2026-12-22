@@ -1,0 +1,89 @@
+{% extends "admin/layout.html" %}
+{% block admin_title %}{{ "Edit" if record else "Add" }} · {{ resource.label }}{% endblock %}
+{% block admin_content %}
+  <header>
+    <a href="{{ url_for('admin.records', key=resource.table) }}">Back to {{ resource.label|lower }}</a>
+    <h1>{{ "Edit record" if record else "Add record" }}</h1>
+    <p>{{ resource.label }}{% if resource.group == "Academic simulation" %} · Simulation data{% endif %}</p>
+  </header>
+  {% if resource.group == "Campus directory" %}
+    <p>Use a DEMO- campus and names beginning with Synthetic for fixtures. Confirm source review when saving factual records.</p>
+    {% if synthetic is not none %}<p>Classification · {{ "Synthetic" if synthetic else "Factual catalog" }}</p>{% endif %}
+  {% elif resource.table == "knowledge_base" %}
+    <p>Save a draft first, then review the saved article and source before publishing. Article text is treated as plain text.</p>
+    {% if record %}
+      <p>Classification · {{ "Synthetic" if record.is_synthetic else "Factual" }}.</p>
+      {% if record.is_published %}<p>Saving will move the published article back to draft.</p>{% endif %}
+    {% endif %}
+  {% elif resource.table == "achievements" %}
+    <p>TAK values are recorded points. Verification status is unavailable in the current schema.</p>
+  {% endif %}
+  {% if record %}
+    {% set editable = fields|map(attribute="name")|list %}
+    {% set scope_fields = resource.columns|reject("in", editable)|reject("in", ("is_published", "is_synthetic", "updated_at"))|list %}
+    {% if scope_fields %}
+      <details class="admin-fixed">
+        <summary>Fixed record fields</summary>
+        <dl>
+          {% for name in scope_fields %}
+            <dt>{{ name|replace("_", " ")|capitalize }}</dt><dd>{{ record[name] }}</dd>
+          {% endfor %}
+        </dl>
+      </details>
+    {% endif %}
+  {% endif %}
+  <form method="post" class="admin-form" data-busy="Saving…">
+    <input type="hidden" name="csrf_token" value="{{ csrf_token }}">
+    {% for field in fields %}
+      {% set value = values[field.name] %}
+      <div class="admin-field{% if field.kind == 'textarea' %} admin-wide{% endif %}"
+           {% if field.target %}data-options="{{ url_for('admin.options', key=resource.table, field_name=field.name) }}"{% endif %}>
+        {% if field.kind == "confirm" %}
+          <label><input type="checkbox" name="{{ field.name }}" value="yes"{% if value == "yes" %} checked{% endif %}>
+            {{ field.label }}</label>
+        {% else %}
+          <label for="field-{{ field.name }}">{{ field.label }}</label>
+          {% if field.target %}
+            <select class="form-control" id="field-{{ field.name }}" name="{{ field.name }}"{% if not field.optional %} required{% endif %}>
+              <option value="">{{ "Global / none" if field.optional else "Choose a record" }}</option>
+              {% for option in choices[field.name] %}
+                <option value="{{ option.id }}"{% if option.id == value %} selected{% endif %}>{{ option.label }}</option>
+              {% endfor %}
+            </select>
+            <div class="admin-option-search" hidden>
+              <input class="form-control" aria-label="Search options for {{ field.label }}" type="search" maxlength="80">
+              <button class="btn btn-secondary admin-find-options" type="button">Find options</button>
+              <button class="btn btn-secondary admin-more-options" type="button" hidden>More options</button>
+            </div>
+            <small class="admin-option-status" role="status"></small>
+          {% elif field.kind == "textarea" %}
+            <textarea class="form-control" id="field-{{ field.name }}" name="{{ field.name }}" rows="4"
+                      maxlength="{{ field.maximum }}"{% if not field.optional %} required{% endif %}>{{ value }}</textarea>
+          {% elif field.kind in ("classification", "language") %}
+            <select class="form-control" id="field-{{ field.name }}" name="{{ field.name }}" required>
+              {% set options = [("synthetic", "Synthetic"), ("factual", "Factual")] if field.kind == "classification"
+                               else [("", "Choose a language"), ("id", "Indonesia (id)"), ("en", "English (en)")] %}
+              {% for key, label in options %}
+                <option value="{{ key }}"{% if key == value %} selected{% endif %}>{{ label }}</option>
+              {% endfor %}
+            </select>
+          {% else %}
+            {% set type = {"integer": "number", "number": "number", "date": "date",
+                           "datetime": "datetime-local", "url": "url"}.get(field.kind, "text") %}
+            <input class="form-control" id="field-{{ field.name }}" name="{{ field.name }}" type="{{ type }}"
+                   value="{{ value }}" autocomplete="off"
+                   {% if not field.optional %}required{% endif %}
+                   {% if type == "number" %}min="{{ field.minimum }}" max="{{ field.maximum }}"
+                     step="{{ '1' if field.kind == 'integer' else 'any' }}"
+                   {% elif type == "datetime-local" %}step="any"
+                   {% elif type in ("text", "url") %}maxlength="{{ field.maximum }}"{% endif %}>
+          {% endif %}
+        {% endif %}
+      </div>
+    {% endfor %}
+    <div class="admin-wide admin-toolbar">
+      <button class="btn" type="submit">Save record</button>
+      <span class="admin-status" role="status"></span>
+    </div>
+  </form>
+{% endblock %}

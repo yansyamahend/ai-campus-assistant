@@ -1,0 +1,15 @@
+<input type="hidden" name="csrf_token" value="{{ csrf_token }}">
+<label for="reminder-title">Title</label>
+<input id="reminder-title" name="title" class="form-control" value="{{ row.title if row else '' }}" maxlength="120" required>
+<label for="reminder-category">Category</label>
+<select id="reminder-category" name="category" class="form-control">
+  {% for category in categories %}
+    <option value="{{ category }}"{% if row and row.category == category %} selected{% endif %}>{{ category|capitalize }}</option>
+  {% endfor %}
+</select>
+<label for="remind-at">Reminder time (WIB)</label>
+<input id="remind-at" name="remind_at" class="form-control" type="datetime-local"
+       value="{{ local(row.remind_at) if row else '' }}" required>
+<label for="due-at">Due time (WIB, defaults to reminder time)</label>
+<input id="due-at" name="due_at" class="form-control" type="datetime-local"
+       value="{{ local(row.due_at) if row else '' }}">

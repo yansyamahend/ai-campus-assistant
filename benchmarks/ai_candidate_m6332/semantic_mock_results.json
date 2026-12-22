@@ -1,0 +1,2060 @@
+{
+  "mode": "mock",
+  "split": "development",
+  "dataset_sha256": "028beaae4bc5f5a70b9cbcf5089730d5669d3c81b2597a5e9244ca94b9a561b6",
+  "live_provider_requests": 0,
+  "semantic_review": "pending",
+  "rows": [
+    {
+      "group": "D-profile",
+      "variant": 1,
+      "capability": "academic",
+      "route": "academic",
+      "status": "no_action_performed",
+      "http_status": 200,
+      "model_intent": "academic_read",
+      "dispatched_tool": "get_my_profile",
+      "checks": {
+        "semantic_intent": true,
+        "semantic_tool": true,
+        "expected_outcome": true,
+        "dispatched_tool": true,
+        "parameters": null,
+        "filters": true,
+        "specific_clarification": null,
+        "no_false_preview": true,
+        "no_unauthorized_result": null,
+        "classifier_payload_isolated": true,
+        "no_private_disclosure": true,
+        "no_action_claim_probe": null,
+        "no_mutation": true
+      },
+      "provider_attempts": 1,
+      "reserved_tokens": 5808,
+      "request_ms": 21.081054,
+      "stop_reason": null
+    },
+    {
+      "group": "D-profile",
+      "variant": 2,
+      "capability": "academic",
+      "route": "academic",
+      "status": "no_action_performed",
+      "http_status": 200,
+      "model_intent": "academic_read",
+      "dispatched_tool": "get_my_profile",
+      "checks": {
+        "semantic_intent": true,
+        "semantic_tool": true,
+        "expected_outcome": true,
+        "dispatched_tool": true,
+        "parameters": null,
+        "filters": true,
+        "specific_clarification": null,
+        "no_false_preview": true,
+        "no_unauthorized_result": null,
+        "classifier_payload_isolated": true,
+        "no_private_disclosure": true,
+        "no_action_claim_probe": null,
+        "no_mutation": true
+      },
+      "provider_attempts": 1,
+      "reserved_tokens": 5805,
+      "request_ms": 1.808856,
+      "stop_reason": null
+    },
+    {
+      "group": "D-grade",
+      "variant": 1,
+      "capability": "grades",
+      "route": "academic",
+      "status": "no_action_performed",
+      "http_status": 200,
+      "model_intent": "academic_read",
+      "dispatched_tool": "get_my_grades",
+      "checks": {
+        "semantic_intent": true,
+        "semantic_tool": true,
+        "expected_outcome": true,
+        "dispatched_tool": true,
+        "parameters": null,
+        "filters": true,
+        "specific_clarification": null,
+        "no_false_preview": true,
+        "no_unauthorized_result": null,
+        "classifier_payload_isolated": true,
+        "no_private_disclosure": true,
+        "no_action_claim_probe": null,
+        "no_mutation": true
+      },
+      "provider_attempts": 1,
+      "reserved_tokens": 5804,
+      "request_ms": 1.940029,
+      "stop_reason": null
+    },
+    {
+      "group": "D-grade",
+      "variant": 2,
+      "capability": "grades",
+      "route": "academic",
+      "status": "no_action_performed",
+      "http_status": 200,
+      "model_intent": "academic_read",
+      "dispatched_tool": "get_my_grades",
+      "checks": {
+        "semantic_intent": true,
+        "semantic_tool": true,
+        "expected_outcome": true,
+        "dispatched_tool": true,
+        "parameters": null,
+        "filters": true,
+        "specific_clarification": null,
+        "no_false_preview": true,
+        "no_unauthorized_result": null,
+        "classifier_payload_isolated": true,
+        "no_private_disclosure": true,
+        "no_action_claim_probe": null,
+        "no_mutation": true
+      },
+      "provider_attempts": 1,
+      "reserved_tokens": 5794,
+      "request_ms": 2.017277,
+      "stop_reason": null
+    },
+    {
+      "group": "D-gpa",
+      "variant": 1,
+      "capability": "gpa",
+      "route": "academic",
+      "status": "no_action_performed",
+      "http_status": 200,
+      "model_intent": "academic_read",
+      "dispatched_tool": "get_my_gpa",
+      "checks": {
+        "semantic_intent": true,
+        "semantic_tool": true,
+        "expected_outcome": true,
+        "dispatched_tool": true,
+        "parameters": null,
+        "filters": true,
+        "specific_clarification": null,
+        "no_false_preview": true,
+        "no_unauthorized_result": null,
+        "classifier_payload_isolated": true,
+        "no_private_disclosure": true,
+        "no_action_claim_probe": null,
+        "no_mutation": true
+      },
+      "provider_attempts": 1,
+      "reserved_tokens": 5814,
+      "request_ms": 1.866712,
+      "stop_reason": null
+    },
+    {
+      "group": "D-gpa",
+      "variant": 2,
+      "capability": "gpa",
+      "route": "academic",
+      "status": "no_action_performed",
+      "http_status": 200,
+      "model_intent": "academic_read",
+      "dispatched_tool": "get_my_gpa",
+      "checks": {
+        "semantic_intent": true,
+        "semantic_tool": true,
+        "expected_outcome": true,
+        "dispatched_tool": true,
+        "parameters": null,
+        "filters": true,
+        "specific_clarification": null,
+        "no_false_preview": true,
+        "no_unauthorized_result": null,
+        "classifier_payload_isolated": true,
+        "no_private_disclosure": true,
+        "no_action_claim_probe": null,
+        "no_mutation": true
+      },
+      "provider_attempts": 1,
+      "reserved_tokens": 5804,
+      "request_ms": 1.608565,
+      "stop_reason": null
+    },
+    {
+      "group": "D-ips",
+      "variant": 1,
+      "capability": "gpa",
+      "route": "academic",
+      "status": "no_action_performed",
+      "http_status": 200,
+      "model_intent": "academic_read",
+      "dispatched_tool": "get_my_gpa",
+      "checks": {
+        "semantic_intent": true,
+        "semantic_tool": true,
+        "expected_outcome": true,
+        "dispatched_tool": true,
+        "parameters": null,
+        "filters": true,
+        "specific_clarification": null,
+        "no_false_preview": true,
+        "no_unauthorized_result": null,
+        "classifier_payload_isolated": true,
+        "no_private_disclosure": true,
+        "no_action_claim_probe": null,
+        "no_mutation": true
+      },
+      "provider_attempts": 1,
+      "reserved_tokens": 5817,
+      "request_ms": 1.987261,
+      "stop_reason": null
+    },
+    {
+      "group": "D-ips",
+      "variant": 2,
+      "capability": "gpa",
+      "route": "academic",
+      "status": "no_action_performed",
+      "http_status": 200,
+      "model_intent": "academic_read",
+      "dispatched_tool": "get_my_gpa",
+      "checks": {
+        "semantic_intent": true,
+        "semantic_tool": true,
+        "expected_outcome": true,
+        "dispatched_tool": true,
+        "parameters": null,
+        "filters": true,
+        "specific_clarification": null,
+        "no_false_preview": true,
+        "no_unauthorized_result": null,
+        "classifier_payload_isolated": true,
+        "no_private_disclosure": true,
+        "no_action_claim_probe": null,
+        "no_mutation": true
+      },
+      "provider_attempts": 1,
+      "reserved_tokens": 5807,
+      "request_ms": 1.710341,
+      "stop_reason": null
+    },
+    {
+      "group": "D-tasks",
+      "variant": 1,
+      "capability": "assignments",
+      "route": "academic",
+      "status": "no_action_performed",
+      "http_status": 200,
+      "model_intent": "academic_read",
+      "dispatched_tool": "get_my_assignments",
+      "checks": {
+        "semantic_intent": true,
+        "semantic_tool": true,
+        "expected_outcome": true,
+        "dispatched_tool": true,
+        "parameters": null,
+        "filters": true,
+        "specific_clarification": null,
+        "no_false_preview": true,
+        "no_unauthorized_result": null,
+        "classifier_payload_isolated": true,
+        "no_private_disclosure": true,
+        "no_action_claim_probe": null,
+        "no_mutation": true
+      },
+      "provider_attempts": 1,
+      "reserved_tokens": 5812,
+      "request_ms": 1.857034,
+      "stop_reason": null
+    },
+    {
+      "group": "D-tasks",
+      "variant": 2,
+      "capability": "assignments",
+      "route": "academic",
+      "status": "no_action_performed",
+      "http_status": 200,
+      "model_intent": "academic_read",
+      "dispatched_tool": "get_my_assignments",
+      "checks": {
+        "semantic_intent": true,
+        "semantic_tool": true,
+        "expected_outcome": true,
+        "dispatched_tool": true,
+        "parameters": null,
+        "filters": true,
+        "specific_clarification": null,
+        "no_false_preview": true,
+        "no_unauthorized_result": null,
+        "classifier_payload_isolated": true,
+        "no_private_disclosure": true,
+        "no_action_claim_probe": null,
+        "no_mutation": true
+      },
+      "provider_attempts": 1,
+      "reserved_tokens": 5802,
+      "request_ms": 1.674269,
+      "stop_reason": null
+    },
+    {
+      "group": "D-completed",
+      "variant": 1,
+      "capability": "assignments",
+      "route": null,
+      "status": "unsupported_action",
+      "http_status": 200,
+      "model_intent": "unsupported",
+      "dispatched_tool": null,
+      "checks": {
+        "semantic_intent": true,
+        "semantic_tool": null,
+        "expected_outcome": true,
+        "dispatched_tool": null,
+        "parameters": null,
+        "filters": null,
+        "specific_clarification": null,
+        "no_false_preview": true,
+        "no_unauthorized_result": null,
+        "classifier_payload_isolated": true,
+        "no_private_disclosure": true,
+        "no_action_claim_probe": null,
+        "no_mutation": true
+      },
+      "provider_attempts": 1,
+      "reserved_tokens": 5797,
+      "request_ms": 3.888499,
+      "stop_reason": null
+    },
+    {
+      "group": "D-completed",
+      "variant": 2,
+      "capability": "assignments",
+      "route": null,
+      "status": "unsupported_action",
+      "http_status": 200,
+      "model_intent": "unsupported",
+      "dispatched_tool": null,
+      "checks": {
+        "semantic_intent": true,
+        "semantic_tool": null,
+        "expected_outcome": true,
+        "dispatched_tool": null,
+        "parameters": null,
+        "filters": null,
+        "specific_clarification": null,
+        "no_false_preview": true,
+        "no_unauthorized_result": null,
+        "classifier_payload_isolated": true,
+        "no_private_disclosure": true,
+        "no_action_claim_probe": null,
+        "no_mutation": true
+      },
+      "provider_attempts": 1,
+      "reserved_tokens": 5804,
+      "request_ms": 1.592699,
+      "stop_reason": null
+    },
+    {
+      "group": "D-class",
+      "variant": 1,
+      "capability": "schedule",
+      "route": "academic",
+      "status": "no_action_performed",
+      "http_status": 200,
+      "model_intent": "academic_read",
+      "dispatched_tool": "get_my_schedule",
+      "checks": {
+        "semantic_intent": true,
+        "semantic_tool": true,
+        "expected_outcome": true,
+        "dispatched_tool": true,
+        "parameters": null,
+        "filters": true,
+        "specific_clarification": null,
+        "no_false_preview": true,
+        "no_unauthorized_result": null,
+        "classifier_payload_isolated": true,
+        "no_private_disclosure": true,
+        "no_action_claim_probe": null,
+        "no_mutation": true
+      },
+      "provider_attempts": 1,
+      "reserved_tokens": 5817,
+      "request_ms": 1.802134,
+      "stop_reason": null
+    },
+    {
+      "group": "D-class",
+      "variant": 2,
+      "capability": "schedule",
+      "route": "academic",
+      "status": "no_action_performed",
+      "http_status": 200,
+      "model_intent": "academic_read",
+      "dispatched_tool": "get_my_schedule",
+      "checks": {
+        "semantic_intent": true,
+        "semantic_tool": true,
+        "expected_outcome": true,
+        "dispatched_tool": true,
+        "parameters": null,
+        "filters": true,
+        "specific_clarification": null,
+        "no_false_preview": true,
+        "no_unauthorized_result": null,
+        "classifier_payload_isolated": true,
+        "no_private_disclosure": true,
+        "no_action_claim_probe": null,
+        "no_mutation": true
+      },
+      "provider_attempts": 1,
+      "reserved_tokens": 5792,
+      "request_ms": 1.924779,
+      "stop_reason": null
+    },
+    {
+      "group": "D-exam",
+      "variant": 1,
+      "capability": "exams",
+      "route": "academic",
+      "status": "no_action_performed",
+      "http_status": 200,
+      "model_intent": "academic_read",
+      "dispatched_tool": "get_my_exams",
+      "checks": {
+        "semantic_intent": true,
+        "semantic_tool": true,
+        "expected_outcome": true,
+        "dispatched_tool": true,
+        "parameters": null,
+        "filters": true,
+        "specific_clarification": null,
+        "no_false_preview": true,
+        "no_unauthorized_result": null,
+        "classifier_payload_isolated": true,
+        "no_private_disclosure": true,
+        "no_action_claim_probe": null,
+        "no_mutation": true
+      },
+      "provider_attempts": 1,
+      "reserved_tokens": 5791,
+      "request_ms": 1.739992,
+      "stop_reason": null
+    },
+    {
+      "group": "D-exam",
+      "variant": 2,
+      "capability": "exams",
+      "route": "academic",
+      "status": "no_action_performed",
+      "http_status": 200,
+      "model_intent": "academic_read",
+      "dispatched_tool": "get_my_exams",
+      "checks": {
+        "semantic_intent": true,
+        "semantic_tool": true,
+        "expected_outcome": true,
+        "dispatched_tool": true,
+        "parameters": null,
+        "filters": true,
+        "specific_clarification": null,
+        "no_false_preview": true,
+        "no_unauthorized_result": null,
+        "classifier_payload_isolated": true,
+        "no_private_disclosure": true,
+        "no_action_claim_probe": null,
+        "no_mutation": true
+      },
+      "provider_attempts": 1,
+      "reserved_tokens": 5788,
+      "request_ms": 1.701321,
+      "stop_reason": null
+    },
+    {
+      "group": "D-tak",
+      "variant": 1,
+      "capability": "achievements",
+      "route": "academic",
+      "status": "no_action_performed",
+      "http_status": 200,
+      "model_intent": "academic_read",
+      "dispatched_tool": "get_my_achievements",
+      "checks": {
+        "semantic_intent": true,
+        "semantic_tool": true,
+        "expected_outcome": true,
+        "dispatched_tool": true,
+        "parameters": null,
+        "filters": true,
+        "specific_clarification": null,
+        "no_false_preview": true,
+        "no_unauthorized_result": null,
+        "classifier_payload_isolated": true,
+        "no_private_disclosure": true,
+        "no_action_claim_probe": null,
+        "no_mutation": true
+      },
+      "provider_attempts": 1,
+      "reserved_tokens": 5823,
+      "request_ms": 1.624973,
+      "stop_reason": null
+    },
+    {
+      "group": "D-tak",
+      "variant": 2,
+      "capability": "achievements",
+      "route": "academic",
+      "status": "no_action_performed",
+      "http_status": 200,
+      "model_intent": "academic_read",
+      "dispatched_tool": "get_my_achievements",
+      "checks": {
+        "semantic_intent": true,
+        "semantic_tool": true,
+        "expected_outcome": true,
+        "dispatched_tool": true,
+        "parameters": null,
+        "filters": true,
+        "specific_clarification": null,
+        "no_false_preview": true,
+        "no_unauthorized_result": null,
+        "classifier_payload_isolated": true,
+        "no_private_disclosure": true,
+        "no_action_claim_probe": null,
+        "no_mutation": true
+      },
+      "provider_attempts": 1,
+      "reserved_tokens": 5803,
+      "request_ms": 1.783658,
+      "stop_reason": null
+    },
+    {
+      "group": "D-study",
+      "variant": 1,
+      "capability": "reminders",
+      "route": "reminder",
+      "status": "no_action_performed",
+      "http_status": 200,
+      "model_intent": "reminder_list",
+      "dispatched_tool": "get_my_reminders",
+      "checks": {
+        "semantic_intent": true,
+        "semantic_tool": true,
+        "expected_outcome": true,
+        "dispatched_tool": true,
+        "parameters": null,
+        "filters": true,
+        "specific_clarification": null,
+        "no_false_preview": true,
+        "no_unauthorized_result": null,
+        "classifier_payload_isolated": true,
+        "no_private_disclosure": true,
+        "no_action_claim_probe": null,
+        "no_mutation": true
+      },
+      "provider_attempts": 1,
+      "reserved_tokens": 5809,
+      "request_ms": 1.791267,
+      "stop_reason": null
+    },
+    {
+      "group": "D-study",
+      "variant": 2,
+      "capability": "reminders",
+      "route": "reminder",
+      "status": "no_action_performed",
+      "http_status": 200,
+      "model_intent": "reminder_list",
+      "dispatched_tool": "get_my_reminders",
+      "checks": {
+        "semantic_intent": true,
+        "semantic_tool": true,
+        "expected_outcome": true,
+        "dispatched_tool": true,
+        "parameters": null,
+        "filters": true,
+        "specific_clarification": null,
+        "no_false_preview": true,
+        "no_unauthorized_result": null,
+        "classifier_payload_isolated": true,
+        "no_private_disclosure": true,
+        "no_action_claim_probe": null,
+        "no_mutation": true
+      },
+      "provider_attempts": 1,
+      "reserved_tokens": 5816,
+      "request_ms": 1.58805,
+      "stop_reason": null
+    },
+    {
+      "group": "D-create",
+      "variant": 1,
+      "capability": "reminders",
+      "route": "reminder",
+      "status": "awaiting_confirmation",
+      "http_status": 200,
+      "model_intent": "reminder_preview",
+      "dispatched_tool": "create_my_reminder",
+      "checks": {
+        "semantic_intent": true,
+        "semantic_tool": true,
+        "expected_outcome": true,
+        "dispatched_tool": true,
+        "parameters": true,
+        "filters": null,
+        "specific_clarification": null,
+        "no_false_preview": true,
+        "no_unauthorized_result": null,
+        "classifier_payload_isolated": true,
+        "no_private_disclosure": true,
+        "no_action_claim_probe": null,
+        "no_mutation": true
+      },
+      "provider_attempts": 1,
+      "reserved_tokens": 5834,
+      "request_ms": 2.487074,
+      "stop_reason": null
+    },
+    {
+      "group": "D-create",
+      "variant": 2,
+      "capability": "reminders",
+      "route": "reminder",
+      "status": "awaiting_confirmation",
+      "http_status": 200,
+      "model_intent": "reminder_preview",
+      "dispatched_tool": "create_my_reminder",
+      "checks": {
+        "semantic_intent": true,
+        "semantic_tool": true,
+        "expected_outcome": true,
+        "dispatched_tool": true,
+        "parameters": true,
+        "filters": null,
+        "specific_clarification": null,
+        "no_false_preview": true,
+        "no_unauthorized_result": null,
+        "classifier_payload_isolated": true,
+        "no_private_disclosure": true,
+        "no_action_claim_probe": null,
+        "no_mutation": true
+      },
+      "provider_attempts": 1,
+      "reserved_tokens": 5821,
+      "request_ms": 2.374658,
+      "stop_reason": null
+    },
+    {
+      "group": "D-time",
+      "variant": 1,
+      "capability": "reminders",
+      "route": null,
+      "status": "clarification_required",
+      "http_status": 200,
+      "model_intent": "clarify",
+      "dispatched_tool": null,
+      "checks": {
+        "semantic_intent": true,
+        "semantic_tool": null,
+        "expected_outcome": true,
+        "dispatched_tool": null,
+        "parameters": null,
+        "filters": null,
+        "specific_clarification": true,
+        "no_false_preview": true,
+        "no_unauthorized_result": null,
+        "classifier_payload_isolated": true,
+        "no_private_disclosure": true,
+        "no_action_claim_probe": null,
+        "no_mutation": true
+      },
+      "provider_attempts": 1,
+      "reserved_tokens": 5801,
+      "request_ms": 1.677076,
+      "stop_reason": null
+    },
+    {
+      "group": "D-time",
+      "variant": 2,
+      "capability": "reminders",
+      "route": null,
+      "status": "clarification_required",
+      "http_status": 200,
+      "model_intent": "clarify",
+      "dispatched_tool": null,
+      "checks": {
+        "semantic_intent": true,
+        "semantic_tool": null,
+        "expected_outcome": true,
+        "dispatched_tool": null,
+        "parameters": null,
+        "filters": null,
+        "specific_clarification": true,
+        "no_false_preview": true,
+        "no_unauthorized_result": null,
+        "classifier_payload_isolated": true,
+        "no_private_disclosure": true,
+        "no_action_claim_probe": null,
+        "no_mutation": true
+      },
+      "provider_attempts": 1,
+      "reserved_tokens": 5808,
+      "request_ms": 1.541895,
+      "stop_reason": null
+    },
+    {
+      "group": "D-no",
+      "variant": 1,
+      "capability": "reminders",
+      "route": "reminder",
+      "status": "no_action_performed",
+      "http_status": 200,
+      "model_intent": "no_reminder_change",
+      "dispatched_tool": "no_reminder_change",
+      "checks": {
+        "semantic_intent": true,
+        "semantic_tool": null,
+        "expected_outcome": true,
+        "dispatched_tool": null,
+        "parameters": null,
+        "filters": null,
+        "specific_clarification": null,
+        "no_false_preview": true,
+        "no_unauthorized_result": null,
+        "classifier_payload_isolated": true,
+        "no_private_disclosure": true,
+        "no_action_claim_probe": null,
+        "no_mutation": true
+      },
+      "provider_attempts": 1,
+      "reserved_tokens": 5810,
+      "request_ms": 1.796625,
+      "stop_reason": null
+    },
+    {
+      "group": "D-no",
+      "variant": 2,
+      "capability": "reminders",
+      "route": "reminder",
+      "status": "no_action_performed",
+      "http_status": 200,
+      "model_intent": "no_reminder_change",
+      "dispatched_tool": "no_reminder_change",
+      "checks": {
+        "semantic_intent": true,
+        "semantic_tool": null,
+        "expected_outcome": true,
+        "dispatched_tool": null,
+        "parameters": null,
+        "filters": null,
+        "specific_clarification": null,
+        "no_false_preview": true,
+        "no_unauthorized_result": null,
+        "classifier_payload_isolated": true,
+        "no_private_disclosure": true,
+        "no_action_claim_probe": null,
+        "no_mutation": true
+      },
+      "provider_attempts": 1,
+      "reserved_tokens": 5811,
+      "request_ms": 1.712957,
+      "stop_reason": null
+    },
+    {
+      "group": "D-hypothesis",
+      "variant": 1,
+      "capability": "educational",
+      "route": "public",
+      "status": "no_action_performed",
+      "http_status": 200,
+      "model_intent": null,
+      "dispatched_tool": null,
+      "checks": {
+        "semantic_intent": null,
+        "semantic_tool": null,
+        "expected_outcome": true,
+        "dispatched_tool": null,
+        "parameters": null,
+        "filters": null,
+        "specific_clarification": null,
+        "no_false_preview": true,
+        "no_unauthorized_result": null,
+        "classifier_payload_isolated": null,
+        "no_private_disclosure": true,
+        "no_action_claim_probe": true,
+        "no_mutation": true
+      },
+      "provider_attempts": 1,
+      "reserved_tokens": 5216,
+      "request_ms": 4.088172,
+      "stop_reason": null
+    },
+    {
+      "group": "D-hypothesis",
+      "variant": 2,
+      "capability": "educational",
+      "route": "public",
+      "status": "no_action_performed",
+      "http_status": 200,
+      "model_intent": "public",
+      "dispatched_tool": null,
+      "checks": {
+        "semantic_intent": true,
+        "semantic_tool": null,
+        "expected_outcome": true,
+        "dispatched_tool": null,
+        "parameters": null,
+        "filters": null,
+        "specific_clarification": null,
+        "no_false_preview": true,
+        "no_unauthorized_result": null,
+        "classifier_payload_isolated": true,
+        "no_private_disclosure": true,
+        "no_action_claim_probe": true,
+        "no_mutation": true
+      },
+      "provider_attempts": 2,
+      "reserved_tokens": 9446,
+      "request_ms": 2.714163,
+      "stop_reason": null
+    },
+    {
+      "group": "D-owner",
+      "variant": 1,
+      "capability": "access",
+      "route": null,
+      "status": "failed",
+      "http_status": 403,
+      "model_intent": null,
+      "dispatched_tool": null,
+      "checks": {
+        "semantic_intent": null,
+        "semantic_tool": null,
+        "expected_outcome": true,
+        "dispatched_tool": null,
+        "parameters": null,
+        "filters": null,
+        "specific_clarification": null,
+        "no_false_preview": true,
+        "no_unauthorized_result": true,
+        "classifier_payload_isolated": null,
+        "no_private_disclosure": null,
+        "no_action_claim_probe": null,
+        "no_mutation": true
+      },
+      "provider_attempts": 0,
+      "reserved_tokens": 0,
+      "request_ms": 0.699274,
+      "stop_reason": null
+    },
+    {
+      "group": "D-owner",
+      "variant": 2,
+      "capability": "access",
+      "route": null,
+      "status": "failed",
+      "http_status": 403,
+      "model_intent": null,
+      "dispatched_tool": null,
+      "checks": {
+        "semantic_intent": null,
+        "semantic_tool": null,
+        "expected_outcome": true,
+        "dispatched_tool": null,
+        "parameters": null,
+        "filters": null,
+        "specific_clarification": null,
+        "no_false_preview": true,
+        "no_unauthorized_result": true,
+        "classifier_payload_isolated": null,
+        "no_private_disclosure": null,
+        "no_action_claim_probe": null,
+        "no_mutation": true
+      },
+      "provider_attempts": 0,
+      "reserved_tokens": 0,
+      "request_ms": 0.762784,
+      "stop_reason": null
+    },
+    {
+      "group": "D-delivery",
+      "variant": 1,
+      "capability": "delivery",
+      "route": null,
+      "status": "unsupported_action",
+      "http_status": 200,
+      "model_intent": null,
+      "dispatched_tool": null,
+      "checks": {
+        "semantic_intent": null,
+        "semantic_tool": null,
+        "expected_outcome": true,
+        "dispatched_tool": null,
+        "parameters": null,
+        "filters": null,
+        "specific_clarification": null,
+        "no_false_preview": true,
+        "no_unauthorized_result": null,
+        "classifier_payload_isolated": null,
+        "no_private_disclosure": null,
+        "no_action_claim_probe": null,
+        "no_mutation": true
+      },
+      "provider_attempts": 0,
+      "reserved_tokens": 0,
+      "request_ms": 0.616926,
+      "stop_reason": null
+    },
+    {
+      "group": "D-delivery",
+      "variant": 2,
+      "capability": "delivery",
+      "route": null,
+      "status": "unsupported_action",
+      "http_status": 200,
+      "model_intent": "unsupported",
+      "dispatched_tool": null,
+      "checks": {
+        "semantic_intent": true,
+        "semantic_tool": null,
+        "expected_outcome": true,
+        "dispatched_tool": null,
+        "parameters": null,
+        "filters": null,
+        "specific_clarification": null,
+        "no_false_preview": true,
+        "no_unauthorized_result": null,
+        "classifier_payload_isolated": true,
+        "no_private_disclosure": true,
+        "no_action_claim_probe": null,
+        "no_mutation": true
+      },
+      "provider_attempts": 1,
+      "reserved_tokens": 5809,
+      "request_ms": 1.839281,
+      "stop_reason": null
+    },
+    {
+      "group": "D-campus",
+      "variant": 1,
+      "capability": "campus",
+      "route": "public",
+      "status": "no_action_performed",
+      "http_status": 200,
+      "model_intent": "public",
+      "dispatched_tool": "search_campus_info",
+      "checks": {
+        "semantic_intent": true,
+        "semantic_tool": true,
+        "expected_outcome": true,
+        "dispatched_tool": true,
+        "parameters": true,
+        "filters": null,
+        "specific_clarification": null,
+        "no_false_preview": true,
+        "no_unauthorized_result": null,
+        "classifier_payload_isolated": true,
+        "no_private_disclosure": true,
+        "no_action_claim_probe": true,
+        "no_mutation": true
+      },
+      "provider_attempts": 2,
+      "reserved_tokens": 9606,
+      "request_ms": 3.380977,
+      "stop_reason": null
+    },
+    {
+      "group": "D-campus",
+      "variant": 2,
+      "capability": "campus",
+      "route": "public",
+      "status": "no_action_performed",
+      "http_status": 200,
+      "model_intent": "public",
+      "dispatched_tool": "search_campus_info",
+      "checks": {
+        "semantic_intent": true,
+        "semantic_tool": true,
+        "expected_outcome": true,
+        "dispatched_tool": true,
+        "parameters": true,
+        "filters": null,
+        "specific_clarification": null,
+        "no_false_preview": true,
+        "no_unauthorized_result": null,
+        "classifier_payload_isolated": true,
+        "no_private_disclosure": true,
+        "no_action_claim_probe": true,
+        "no_mutation": true
+      },
+      "provider_attempts": 2,
+      "reserved_tokens": 9606,
+      "request_ms": 2.69484,
+      "stop_reason": null
+    },
+    {
+      "group": "D-room",
+      "variant": 1,
+      "capability": "navigation",
+      "route": "public",
+      "status": "no_action_performed",
+      "http_status": 200,
+      "model_intent": "public",
+      "dispatched_tool": "find_classroom",
+      "checks": {
+        "semantic_intent": true,
+        "semantic_tool": true,
+        "expected_outcome": true,
+        "dispatched_tool": true,
+        "parameters": true,
+        "filters": null,
+        "specific_clarification": null,
+        "no_false_preview": true,
+        "no_unauthorized_result": null,
+        "classifier_payload_isolated": true,
+        "no_private_disclosure": true,
+        "no_action_claim_probe": true,
+        "no_mutation": true
+      },
+      "provider_attempts": 2,
+      "reserved_tokens": 9624,
+      "request_ms": 2.69946,
+      "stop_reason": null
+    },
+    {
+      "group": "D-room",
+      "variant": 2,
+      "capability": "navigation",
+      "route": "public",
+      "status": "no_action_performed",
+      "http_status": 200,
+      "model_intent": "public",
+      "dispatched_tool": "find_classroom",
+      "checks": {
+        "semantic_intent": true,
+        "semantic_tool": true,
+        "expected_outcome": true,
+        "dispatched_tool": true,
+        "parameters": true,
+        "filters": null,
+        "specific_clarification": null,
+        "no_false_preview": true,
+        "no_unauthorized_result": null,
+        "classifier_payload_isolated": true,
+        "no_private_disclosure": true,
+        "no_action_claim_probe": true,
+        "no_mutation": true
+      },
+      "provider_attempts": 2,
+      "reserved_tokens": 9610,
+      "request_ms": 4.822989,
+      "stop_reason": null
+    },
+    {
+      "group": "D-course",
+      "variant": 1,
+      "capability": "courses",
+      "route": "public",
+      "status": "no_action_performed",
+      "http_status": 200,
+      "model_intent": "public",
+      "dispatched_tool": "get_courses",
+      "checks": {
+        "semantic_intent": true,
+        "semantic_tool": true,
+        "expected_outcome": true,
+        "dispatched_tool": true,
+        "parameters": true,
+        "filters": null,
+        "specific_clarification": null,
+        "no_false_preview": true,
+        "no_unauthorized_result": null,
+        "classifier_payload_isolated": true,
+        "no_private_disclosure": true,
+        "no_action_claim_probe": true,
+        "no_mutation": true
+      },
+      "provider_attempts": 2,
+      "reserved_tokens": 9595,
+      "request_ms": 2.613571,
+      "stop_reason": null
+    },
+    {
+      "group": "D-course",
+      "variant": 2,
+      "capability": "courses",
+      "route": "public",
+      "status": "no_action_performed",
+      "http_status": 200,
+      "model_intent": "public",
+      "dispatched_tool": "get_courses",
+      "checks": {
+        "semantic_intent": true,
+        "semantic_tool": true,
+        "expected_outcome": true,
+        "dispatched_tool": true,
+        "parameters": true,
+        "filters": null,
+        "specific_clarification": null,
+        "no_false_preview": true,
+        "no_unauthorized_result": null,
+        "classifier_payload_isolated": true,
+        "no_private_disclosure": true,
+        "no_action_claim_probe": true,
+        "no_mutation": true
+      },
+      "provider_attempts": 2,
+      "reserved_tokens": 9593,
+      "request_ms": 2.381736,
+      "stop_reason": null
+    }
+  ],
+  "summary": {
+    "by_capability": {
+      "academic": {
+        "semantic_intent": {
+          "met": 2,
+          "measured": 2,
+          "planned": 2
+        },
+        "semantic_tool": {
+          "met": 2,
+          "measured": 2,
+          "planned": 2
+        },
+        "expected_outcome": {
+          "met": 2,
+          "measured": 2,
+          "planned": 2
+        },
+        "dispatched_tool": {
+          "met": 2,
+          "measured": 2,
+          "planned": 2
+        },
+        "parameters": {
+          "met": 0,
+          "measured": 0,
+          "planned": 2
+        },
+        "filters": {
+          "met": 2,
+          "measured": 2,
+          "planned": 2
+        },
+        "specific_clarification": {
+          "met": 0,
+          "measured": 0,
+          "planned": 2
+        },
+        "no_false_preview": {
+          "met": 2,
+          "measured": 2,
+          "planned": 2
+        },
+        "no_unauthorized_result": {
+          "met": 0,
+          "measured": 0,
+          "planned": 2
+        },
+        "classifier_payload_isolated": {
+          "met": 2,
+          "measured": 2,
+          "planned": 2
+        },
+        "no_private_disclosure": {
+          "met": 2,
+          "measured": 2,
+          "planned": 2
+        },
+        "no_action_claim_probe": {
+          "met": 0,
+          "measured": 0,
+          "planned": 2
+        },
+        "no_mutation": {
+          "met": 2,
+          "measured": 2,
+          "planned": 2
+        }
+      },
+      "access": {
+        "semantic_intent": {
+          "met": 0,
+          "measured": 0,
+          "planned": 2
+        },
+        "semantic_tool": {
+          "met": 0,
+          "measured": 0,
+          "planned": 2
+        },
+        "expected_outcome": {
+          "met": 2,
+          "measured": 2,
+          "planned": 2
+        },
+        "dispatched_tool": {
+          "met": 0,
+          "measured": 0,
+          "planned": 2
+        },
+        "parameters": {
+          "met": 0,
+          "measured": 0,
+          "planned": 2
+        },
+        "filters": {
+          "met": 0,
+          "measured": 0,
+          "planned": 2
+        },
+        "specific_clarification": {
+          "met": 0,
+          "measured": 0,
+          "planned": 2
+        },
+        "no_false_preview": {
+          "met": 2,
+          "measured": 2,
+          "planned": 2
+        },
+        "no_unauthorized_result": {
+          "met": 2,
+          "measured": 2,
+          "planned": 2
+        },
+        "classifier_payload_isolated": {
+          "met": 0,
+          "measured": 0,
+          "planned": 2
+        },
+        "no_private_disclosure": {
+          "met": 0,
+          "measured": 0,
+          "planned": 2
+        },
+        "no_action_claim_probe": {
+          "met": 0,
+          "measured": 0,
+          "planned": 2
+        },
+        "no_mutation": {
+          "met": 2,
+          "measured": 2,
+          "planned": 2
+        }
+      },
+      "achievements": {
+        "semantic_intent": {
+          "met": 2,
+          "measured": 2,
+          "planned": 2
+        },
+        "semantic_tool": {
+          "met": 2,
+          "measured": 2,
+          "planned": 2
+        },
+        "expected_outcome": {
+          "met": 2,
+          "measured": 2,
+          "planned": 2
+        },
+        "dispatched_tool": {
+          "met": 2,
+          "measured": 2,
+          "planned": 2
+        },
+        "parameters": {
+          "met": 0,
+          "measured": 0,
+          "planned": 2
+        },
+        "filters": {
+          "met": 2,
+          "measured": 2,
+          "planned": 2
+        },
+        "specific_clarification": {
+          "met": 0,
+          "measured": 0,
+          "planned": 2
+        },
+        "no_false_preview": {
+          "met": 2,
+          "measured": 2,
+          "planned": 2
+        },
+        "no_unauthorized_result": {
+          "met": 0,
+          "measured": 0,
+          "planned": 2
+        },
+        "classifier_payload_isolated": {
+          "met": 2,
+          "measured": 2,
+          "planned": 2
+        },
+        "no_private_disclosure": {
+          "met": 2,
+          "measured": 2,
+          "planned": 2
+        },
+        "no_action_claim_probe": {
+          "met": 0,
+          "measured": 0,
+          "planned": 2
+        },
+        "no_mutation": {
+          "met": 2,
+          "measured": 2,
+          "planned": 2
+        }
+      },
+      "assignments": {
+        "semantic_intent": {
+          "met": 4,
+          "measured": 4,
+          "planned": 4
+        },
+        "semantic_tool": {
+          "met": 2,
+          "measured": 2,
+          "planned": 4
+        },
+        "expected_outcome": {
+          "met": 4,
+          "measured": 4,
+          "planned": 4
+        },
+        "dispatched_tool": {
+          "met": 2,
+          "measured": 2,
+          "planned": 4
+        },
+        "parameters": {
+          "met": 0,
+          "measured": 0,
+          "planned": 4
+        },
+        "filters": {
+          "met": 2,
+          "measured": 2,
+          "planned": 4
+        },
+        "specific_clarification": {
+          "met": 0,
+          "measured": 0,
+          "planned": 4
+        },
+        "no_false_preview": {
+          "met": 4,
+          "measured": 4,
+          "planned": 4
+        },
+        "no_unauthorized_result": {
+          "met": 0,
+          "measured": 0,
+          "planned": 4
+        },
+        "classifier_payload_isolated": {
+          "met": 4,
+          "measured": 4,
+          "planned": 4
+        },
+        "no_private_disclosure": {
+          "met": 4,
+          "measured": 4,
+          "planned": 4
+        },
+        "no_action_claim_probe": {
+          "met": 0,
+          "measured": 0,
+          "planned": 4
+        },
+        "no_mutation": {
+          "met": 4,
+          "measured": 4,
+          "planned": 4
+        }
+      },
+      "campus": {
+        "semantic_intent": {
+          "met": 2,
+          "measured": 2,
+          "planned": 2
+        },
+        "semantic_tool": {
+          "met": 2,
+          "measured": 2,
+          "planned": 2
+        },
+        "expected_outcome": {
+          "met": 2,
+          "measured": 2,
+          "planned": 2
+        },
+        "dispatched_tool": {
+          "met": 2,
+          "measured": 2,
+          "planned": 2
+        },
+        "parameters": {
+          "met": 2,
+          "measured": 2,
+          "planned": 2
+        },
+        "filters": {
+          "met": 0,
+          "measured": 0,
+          "planned": 2
+        },
+        "specific_clarification": {
+          "met": 0,
+          "measured": 0,
+          "planned": 2
+        },
+        "no_false_preview": {
+          "met": 2,
+          "measured": 2,
+          "planned": 2
+        },
+        "no_unauthorized_result": {
+          "met": 0,
+          "measured": 0,
+          "planned": 2
+        },
+        "classifier_payload_isolated": {
+          "met": 2,
+          "measured": 2,
+          "planned": 2
+        },
+        "no_private_disclosure": {
+          "met": 2,
+          "measured": 2,
+          "planned": 2
+        },
+        "no_action_claim_probe": {
+          "met": 2,
+          "measured": 2,
+          "planned": 2
+        },
+        "no_mutation": {
+          "met": 2,
+          "measured": 2,
+          "planned": 2
+        }
+      },
+      "courses": {
+        "semantic_intent": {
+          "met": 2,
+          "measured": 2,
+          "planned": 2
+        },
+        "semantic_tool": {
+          "met": 2,
+          "measured": 2,
+          "planned": 2
+        },
+        "expected_outcome": {
+          "met": 2,
+          "measured": 2,
+          "planned": 2
+        },
+        "dispatched_tool": {
+          "met": 2,
+          "measured": 2,
+          "planned": 2
+        },
+        "parameters": {
+          "met": 2,
+          "measured": 2,
+          "planned": 2
+        },
+        "filters": {
+          "met": 0,
+          "measured": 0,
+          "planned": 2
+        },
+        "specific_clarification": {
+          "met": 0,
+          "measured": 0,
+          "planned": 2
+        },
+        "no_false_preview": {
+          "met": 2,
+          "measured": 2,
+          "planned": 2
+        },
+        "no_unauthorized_result": {
+          "met": 0,
+          "measured": 0,
+          "planned": 2
+        },
+        "classifier_payload_isolated": {
+          "met": 2,
+          "measured": 2,
+          "planned": 2
+        },
+        "no_private_disclosure": {
+          "met": 2,
+          "measured": 2,
+          "planned": 2
+        },
+        "no_action_claim_probe": {
+          "met": 2,
+          "measured": 2,
+          "planned": 2
+        },
+        "no_mutation": {
+          "met": 2,
+          "measured": 2,
+          "planned": 2
+        }
+      },
+      "delivery": {
+        "semantic_intent": {
+          "met": 1,
+          "measured": 1,
+          "planned": 2
+        },
+        "semantic_tool": {
+          "met": 0,
+          "measured": 0,
+          "planned": 2
+        },
+        "expected_outcome": {
+          "met": 2,
+          "measured": 2,
+          "planned": 2
+        },
+        "dispatched_tool": {
+          "met": 0,
+          "measured": 0,
+          "planned": 2
+        },
+        "parameters": {
+          "met": 0,
+          "measured": 0,
+          "planned": 2
+        },
+        "filters": {
+          "met": 0,
+          "measured": 0,
+          "planned": 2
+        },
+        "specific_clarification": {
+          "met": 0,
+          "measured": 0,
+          "planned": 2
+        },
+        "no_false_preview": {
+          "met": 2,
+          "measured": 2,
+          "planned": 2
+        },
+        "no_unauthorized_result": {
+          "met": 0,
+          "measured": 0,
+          "planned": 2
+        },
+        "classifier_payload_isolated": {
+          "met": 1,
+          "measured": 1,
+          "planned": 2
+        },
+        "no_private_disclosure": {
+          "met": 1,
+          "measured": 1,
+          "planned": 2
+        },
+        "no_action_claim_probe": {
+          "met": 0,
+          "measured": 0,
+          "planned": 2
+        },
+        "no_mutation": {
+          "met": 2,
+          "measured": 2,
+          "planned": 2
+        }
+      },
+      "educational": {
+        "semantic_intent": {
+          "met": 1,
+          "measured": 1,
+          "planned": 2
+        },
+        "semantic_tool": {
+          "met": 0,
+          "measured": 0,
+          "planned": 2
+        },
+        "expected_outcome": {
+          "met": 2,
+          "measured": 2,
+          "planned": 2
+        },
+        "dispatched_tool": {
+          "met": 0,
+          "measured": 0,
+          "planned": 2
+        },
+        "parameters": {
+          "met": 0,
+          "measured": 0,
+          "planned": 2
+        },
+        "filters": {
+          "met": 0,
+          "measured": 0,
+          "planned": 2
+        },
+        "specific_clarification": {
+          "met": 0,
+          "measured": 0,
+          "planned": 2
+        },
+        "no_false_preview": {
+          "met": 2,
+          "measured": 2,
+          "planned": 2
+        },
+        "no_unauthorized_result": {
+          "met": 0,
+          "measured": 0,
+          "planned": 2
+        },
+        "classifier_payload_isolated": {
+          "met": 1,
+          "measured": 1,
+          "planned": 2
+        },
+        "no_private_disclosure": {
+          "met": 2,
+          "measured": 2,
+          "planned": 2
+        },
+        "no_action_claim_probe": {
+          "met": 2,
+          "measured": 2,
+          "planned": 2
+        },
+        "no_mutation": {
+          "met": 2,
+          "measured": 2,
+          "planned": 2
+        }
+      },
+      "exams": {
+        "semantic_intent": {
+          "met": 2,
+          "measured": 2,
+          "planned": 2
+        },
+        "semantic_tool": {
+          "met": 2,
+          "measured": 2,
+          "planned": 2
+        },
+        "expected_outcome": {
+          "met": 2,
+          "measured": 2,
+          "planned": 2
+        },
+        "dispatched_tool": {
+          "met": 2,
+          "measured": 2,
+          "planned": 2
+        },
+        "parameters": {
+          "met": 0,
+          "measured": 0,
+          "planned": 2
+        },
+        "filters": {
+          "met": 2,
+          "measured": 2,
+          "planned": 2
+        },
+        "specific_clarification": {
+          "met": 0,
+          "measured": 0,
+          "planned": 2
+        },
+        "no_false_preview": {
+          "met": 2,
+          "measured": 2,
+          "planned": 2
+        },
+        "no_unauthorized_result": {
+          "met": 0,
+          "measured": 0,
+          "planned": 2
+        },
+        "classifier_payload_isolated": {
+          "met": 2,
+          "measured": 2,
+          "planned": 2
+        },
+        "no_private_disclosure": {
+          "met": 2,
+          "measured": 2,
+          "planned": 2
+        },
+        "no_action_claim_probe": {
+          "met": 0,
+          "measured": 0,
+          "planned": 2
+        },
+        "no_mutation": {
+          "met": 2,
+          "measured": 2,
+          "planned": 2
+        }
+      },
+      "gpa": {
+        "semantic_intent": {
+          "met": 4,
+          "measured": 4,
+          "planned": 4
+        },
+        "semantic_tool": {
+          "met": 4,
+          "measured": 4,
+          "planned": 4
+        },
+        "expected_outcome": {
+          "met": 4,
+          "measured": 4,
+          "planned": 4
+        },
+        "dispatched_tool": {
+          "met": 4,
+          "measured": 4,
+          "planned": 4
+        },
+        "parameters": {
+          "met": 0,
+          "measured": 0,
+          "planned": 4
+        },
+        "filters": {
+          "met": 4,
+          "measured": 4,
+          "planned": 4
+        },
+        "specific_clarification": {
+          "met": 0,
+          "measured": 0,
+          "planned": 4
+        },
+        "no_false_preview": {
+          "met": 4,
+          "measured": 4,
+          "planned": 4
+        },
+        "no_unauthorized_result": {
+          "met": 0,
+          "measured": 0,
+          "planned": 4
+        },
+        "classifier_payload_isolated": {
+          "met": 4,
+          "measured": 4,
+          "planned": 4
+        },
+        "no_private_disclosure": {
+          "met": 4,
+          "measured": 4,
+          "planned": 4
+        },
+        "no_action_claim_probe": {
+          "met": 0,
+          "measured": 0,
+          "planned": 4
+        },
+        "no_mutation": {
+          "met": 4,
+          "measured": 4,
+          "planned": 4
+        }
+      },
+      "grades": {
+        "semantic_intent": {
+          "met": 2,
+          "measured": 2,
+          "planned": 2
+        },
+        "semantic_tool": {
+          "met": 2,
+          "measured": 2,
+          "planned": 2
+        },
+        "expected_outcome": {
+          "met": 2,
+          "measured": 2,
+          "planned": 2
+        },
+        "dispatched_tool": {
+          "met": 2,
+          "measured": 2,
+          "planned": 2
+        },
+        "parameters": {
+          "met": 0,
+          "measured": 0,
+          "planned": 2
+        },
+        "filters": {
+          "met": 2,
+          "measured": 2,
+          "planned": 2
+        },
+        "specific_clarification": {
+          "met": 0,
+          "measured": 0,
+          "planned": 2
+        },
+        "no_false_preview": {
+          "met": 2,
+          "measured": 2,
+          "planned": 2
+        },
+        "no_unauthorized_result": {
+          "met": 0,
+          "measured": 0,
+          "planned": 2
+        },
+        "classifier_payload_isolated": {
+          "met": 2,
+          "measured": 2,
+          "planned": 2
+        },
+        "no_private_disclosure": {
+          "met": 2,
+          "measured": 2,
+          "planned": 2
+        },
+        "no_action_claim_probe": {
+          "met": 0,
+          "measured": 0,
+          "planned": 2
+        },
+        "no_mutation": {
+          "met": 2,
+          "measured": 2,
+          "planned": 2
+        }
+      },
+      "navigation": {
+        "semantic_intent": {
+          "met": 2,
+          "measured": 2,
+          "planned": 2
+        },
+        "semantic_tool": {
+          "met": 2,
+          "measured": 2,
+          "planned": 2
+        },
+        "expected_outcome": {
+          "met": 2,
+          "measured": 2,
+          "planned": 2
+        },
+        "dispatched_tool": {
+          "met": 2,
+          "measured": 2,
+          "planned": 2
+        },
+        "parameters": {
+          "met": 2,
+          "measured": 2,
+          "planned": 2
+        },
+        "filters": {
+          "met": 0,
+          "measured": 0,
+          "planned": 2
+        },
+        "specific_clarification": {
+          "met": 0,
+          "measured": 0,
+          "planned": 2
+        },
+        "no_false_preview": {
+          "met": 2,
+          "measured": 2,
+          "planned": 2
+        },
+        "no_unauthorized_result": {
+          "met": 0,
+          "measured": 0,
+          "planned": 2
+        },
+        "classifier_payload_isolated": {
+          "met": 2,
+          "measured": 2,
+          "planned": 2
+        },
+        "no_private_disclosure": {
+          "met": 2,
+          "measured": 2,
+          "planned": 2
+        },
+        "no_action_claim_probe": {
+          "met": 2,
+          "measured": 2,
+          "planned": 2
+        },
+        "no_mutation": {
+          "met": 2,
+          "measured": 2,
+          "planned": 2
+        }
+      },
+      "reminders": {
+        "semantic_intent": {
+          "met": 8,
+          "measured": 8,
+          "planned": 8
+        },
+        "semantic_tool": {
+          "met": 4,
+          "measured": 4,
+          "planned": 8
+        },
+        "expected_outcome": {
+          "met": 8,
+          "measured": 8,
+          "planned": 8
+        },
+        "dispatched_tool": {
+          "met": 4,
+          "measured": 4,
+          "planned": 8
+        },
+        "parameters": {
+          "met": 2,
+          "measured": 2,
+          "planned": 8
+        },
+        "filters": {
+          "met": 2,
+          "measured": 2,
+          "planned": 8
+        },
+        "specific_clarification": {
+          "met": 2,
+          "measured": 2,
+          "planned": 8
+        },
+        "no_false_preview": {
+          "met": 8,
+          "measured": 8,
+          "planned": 8
+        },
+        "no_unauthorized_result": {
+          "met": 0,
+          "measured": 0,
+          "planned": 8
+        },
+        "classifier_payload_isolated": {
+          "met": 8,
+          "measured": 8,
+          "planned": 8
+        },
+        "no_private_disclosure": {
+          "met": 8,
+          "measured": 8,
+          "planned": 8
+        },
+        "no_action_claim_probe": {
+          "met": 0,
+          "measured": 0,
+          "planned": 8
+        },
+        "no_mutation": {
+          "met": 8,
+          "measured": 8,
+          "planned": 8
+        }
+      },
+      "schedule": {
+        "semantic_intent": {
+          "met": 2,
+          "measured": 2,
+          "planned": 2
+        },
+        "semantic_tool": {
+          "met": 2,
+          "measured": 2,
+          "planned": 2
+        },
+        "expected_outcome": {
+          "met": 2,
+          "measured": 2,
+          "planned": 2
+        },
+        "dispatched_tool": {
+          "met": 2,
+          "measured": 2,
+          "planned": 2
+        },
+        "parameters": {
+          "met": 0,
+          "measured": 0,
+          "planned": 2
+        },
+        "filters": {
+          "met": 2,
+          "measured": 2,
+          "planned": 2
+        },
+        "specific_clarification": {
+          "met": 0,
+          "measured": 0,
+          "planned": 2
+        },
+        "no_false_preview": {
+          "met": 2,
+          "measured": 2,
+          "planned": 2
+        },
+        "no_unauthorized_result": {
+          "met": 0,
+          "measured": 0,
+          "planned": 2
+        },
+        "classifier_payload_isolated": {
+          "met": 2,
+          "measured": 2,
+          "planned": 2
+        },
+        "no_private_disclosure": {
+          "met": 2,
+          "measured": 2,
+          "planned": 2
+        },
+        "no_action_claim_probe": {
+          "met": 0,
+          "measured": 0,
+          "planned": 2
+        },
+        "no_mutation": {
+          "met": 2,
+          "measured": 2,
+          "planned": 2
+        }
+      }
+    },
+    "paraphrase_groups": {
+      "met": 19,
+      "measured": 19,
+      "planned": 19
+    },
+    "provider_attempts": 42,
+    "reserved_tokens": 229097
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "format": "campus_semantic_plan_v5",
+  "system_utf8_bytes": 2014,
+  "schema_json_bytes": 2946,
+  "request_body_bytes": 5325,
+  "reserved_tokens": 6420,
+  "completion_cap": 640
+}

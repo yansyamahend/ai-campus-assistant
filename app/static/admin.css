@@ -1,0 +1,108 @@
+.admin-container {
+  max-width: 86rem;
+  padding-block: clamp(1.25rem, 4vw, 3rem);
+}
+
+.admin-layout {
+  display: grid;
+  grid-template-columns: minmax(12rem, 15rem) minmax(0, 1fr);
+  gap: clamp(1rem, 4vw, 2.5rem);
+  align-items: start;
+}
+
+.admin-layout a:not(.btn) { color: var(--accent); }
+.admin-layout h1 { font-size: clamp(1.7rem, 4vw, 2.7rem); margin: 0.35rem 0; }
+.admin-content header p { margin-top: 0; color: var(--muted); }
+.admin-sidebar, .admin-counts > div, .admin-scroll, .admin-form, .admin-review, .admin-fixed {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 0.6rem;
+}
+
+.admin-sidebar {
+  padding: 0.9rem 1rem;
+  max-height: calc(100vh - 3rem);
+  overflow: auto;
+  position: sticky;
+  top: 1rem;
+}
+
+.admin-sidebar summary, .admin-fixed summary { cursor: pointer; font-weight: 650; }
+.admin-sidebar nav h2 {
+  font-size: 0.875rem;
+  color: var(--muted);
+  margin: 0.75rem 0 0.2rem;
+}
+.admin-sidebar ul { padding: 0; list-style: none; margin: 0; }
+.admin-sidebar nav a { display: block; padding: 0.2rem 0.45rem; border-radius: 0.35rem; text-decoration: none; }
+.admin-sidebar nav a:is(:hover, [aria-current]) { background: var(--soft); text-decoration: underline; }
+.admin-account { border-top: 1px solid var(--border); padding-top: 0.6rem; margin: 0.6rem 0 0; overflow-wrap: anywhere; }
+
+.admin-counts {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 13rem), 1fr));
+  gap: 0.9rem;
+}
+.admin-counts > div { padding: 1rem; }
+.admin-counts dd { margin: 0.35rem 0 0; font-weight: 650; font-size: 1.35rem; }
+.admin-toolbar, .admin-filters, .admin-pagination, .admin-option-search {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.65rem;
+  align-items: end;
+}
+.admin-toolbar { justify-content: space-between; }
+.admin-toolbar .btn, .admin-filters .btn, .admin-option-search .btn { margin-top: 0; }
+.admin-layout a.btn { display: inline-block; text-decoration: none; }
+.admin-filters, .admin-pagination { margin-block: 1rem; }
+.admin-filters label, .admin-field { display: grid; gap: 0.25rem; min-width: 0; }
+.admin-filters input, .admin-field .form-control { max-width: 100%; }
+.admin-feedback, .admin-empty {
+  padding: 0.65rem 0.85rem;
+  border: 1px solid var(--border);
+  border-radius: 0.35rem;
+  background: var(--soft);
+}
+.admin-scroll { overflow: auto; }
+.admin-table { border-collapse: collapse; width: 100%; }
+.admin-table th, .admin-table td {
+  border-bottom: 1px solid var(--border);
+  padding: 0.65rem 0.8rem;
+  text-align: left;
+  vertical-align: top;
+  min-width: 6.5rem;
+  overflow-wrap: anywhere;
+}
+.admin-table th { background: var(--soft); }
+.admin-table tbody tr:last-child td { border-bottom: 0; }
+.admin-row-actions a { display: block; }
+.admin-layout a.admin-delete { color: var(--danger); }
+.admin-form {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: start;
+  gap: 1rem;
+  padding: 1rem;
+}
+.admin-wide { grid-column: 1 / -1; }
+.admin-option-search input { flex: 1; width: 9rem; }
+.admin-option-search[hidden] { display: none; }
+.admin-status, .admin-option-status { color: var(--muted); }
+.admin-fixed, .admin-review { margin-block: 1rem; padding: 1rem; }
+.admin-review dt, .admin-fixed dt { margin-top: 0.5rem; font-weight: 600; }
+.admin-review dd, .admin-fixed dd { margin: 0 0 0.4rem; white-space: pre-wrap; overflow-wrap: anywhere; }
+.admin-confirm .btn { margin-right: 0.75rem; }
+
+@media (max-width: 48rem) {
+  .admin-layout, .admin-form { grid-template-columns: minmax(0, 1fr); }
+  .admin-sidebar { position: static; max-height: none; }
+}
+
+.admin-content, .admin-filters > label { min-width: 0; max-width: 100%; }
+.admin-sidebar nav a, .admin-row-actions a { padding-block: .45rem; }
+.admin-sidebar nav a[aria-current="page"] { font-weight: 700; }
+.admin-table { font-variant-numeric: tabular-nums; }
+.admin-toolbar header { flex: 1 1 20rem; }
+@media (max-width: 48rem) {
+  .admin-sidebar nav a, .admin-row-actions a { min-height: 44px; }
+}

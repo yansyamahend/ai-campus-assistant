@@ -1,0 +1,38 @@
+{% extends "base.html" %}
+{% block title %}{% block admin_title %}Administrator dashboard{% endblock %} · Campus AI{% endblock %}
+{% block container_class %} admin-container{% endblock %}
+{% block scripts %}
+  <link rel="stylesheet" href="{{ url_for('static', filename='admin.css') }}">
+  <script src="{{ url_for('static', filename='admin.js') }}" defer></script>
+{% endblock %}
+{% block content %}
+  <div class="admin-layout">
+    <aside class="admin-sidebar" aria-label="Administration">
+      <details id="admin-navigation" open>
+        <summary>Management</summary>
+        <nav aria-label="Management pages">
+          <a href="{{ url_for('auth.admin') }}"{% if request.endpoint == 'auth.admin' %} aria-current="page"{% endif %}>Overview</a>
+          {% for group in groups %}
+            <h2>{{ group }}</h2>
+            <ul>
+              {% for key, entry in resources.items() if entry.group == group %}
+                <li><a href="{{ url_for('admin.records', key=key) }}"
+                  {% if resource is defined and resource.table == key %}aria-current="page"{% endif %}>{{ entry.label }}</a></li>
+              {% endfor %}
+            </ul>
+          {% endfor %}
+        </nav>
+      </details>
+      <p class="admin-account">{{ g.profile.full_name }}</p>
+      <form method="post" action="{{ url_for('auth.logout') }}" data-sign-out>
+        <input name="csrf_token" type="hidden" value="{{ csrf_token }}">
+        <button class="btn btn-secondary" type="submit">Sign out</button>
+      </form>
+    </aside>
+    <section class="admin-content" aria-label="Management workspace">
+      {% if error %}<p class="admin-feedback alert" role="alert">{{ error }}</p>{% endif %}
+      {% if notice %}<p class="admin-feedback" role="status">{{ notice }}</p>{% endif %}
+      {% block admin_content %}{% endblock %}
+    </section>
+  </div>
+{% endblock %}

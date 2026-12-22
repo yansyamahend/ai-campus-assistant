@@ -1,0 +1,13 @@
+{
+  "kind": "synthetic_pre_edit_reproduction",
+  "omitted_period_accepted": true,
+  "explicit_all_accepted": false,
+  "dropped_relative_date_context": {
+    "outcome": "rejected",
+    "old_reason": "date"
+  },
+  "dotted_daypart": {
+    "outcome": "rejected",
+    "old_reason": "Specify morning or evening."
+  }
+}

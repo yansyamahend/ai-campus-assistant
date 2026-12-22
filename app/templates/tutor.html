@@ -1,0 +1,60 @@
+{% extends "base.html" %}
+
+{% block title %}PDF Tutor · Campus AI{% endblock %}
+{% block scripts %}
+  {% if not unavailable %}<script src="{{ url_for('static', filename='tutor.js') }}" defer></script>{% endif %}
+{% endblock %}
+
+{% block content %}
+  <h1>PDF Tutor</h1>
+  <p class="tutor-notice">AI-generated answers and quizzes can contain errors. Text-only extraction cannot reliably interpret all equations and diagrams.</p>
+  <p id="tutor-limits">Get an explanation, summary, answer, or practice quiz from a PDF of up to 5 MB and 20 pages. Use a PDF with selectable text.</p>
+  {% if unavailable %}
+    <p class="alert" role="alert">{{ unavailable }}</p>
+  {% else %}
+    <form id="tutor-form" action="{{ url_for('tutor.process') }}" method="post" enctype="multipart/form-data"
+          data-csrf="{{ csrf_token }}">
+      <fieldset id="tutor-controls" disabled>
+        <legend>Learning material</legend>
+        <label for="tutor-pdf">PDF file</label>
+        <input id="tutor-pdf" class="form-control" type="file" name="pdf"
+               accept=".pdf,application/pdf" required aria-describedby="tutor-limits tutor-privacy">
+        <div class="tutor-options">
+          <label>Task
+            <select class="form-control" id="tutor-task" name="task">
+              <option value="explain">Explain the material</option>
+              <option value="summarize">Summarize</option>
+              <option value="ask">Ask a question</option>
+              <option value="quiz">Generate a practice quiz</option>
+            </select>
+          </label>
+          <label>Response language
+            <select class="form-control" name="language">
+              <option value="id" lang="id">Bahasa Indonesia</option>
+              <option value="en">English</option>
+            </select>
+          </label>
+        </div>
+        <label id="tutor-question-field" hidden>Question
+          <input id="tutor-question" class="form-control" name="question" maxlength="1000" autocomplete="off" disabled>
+        </label>
+        <label id="tutor-size-field" hidden>Number of questions
+          <select id="tutor-size" class="form-control" name="quiz_size" disabled>
+            <option value="5">5 questions</option>
+            <option value="10">10 questions</option>
+          </select>
+        </label>
+        <p id="tutor-privacy">Campus AI sends selected PDF text and your question to Groq. Upload material you have permission to share. Keep passwords, private academic records, and confidential documents out of the tutor. Files and answers are temporary and stay out of chat history.</p>
+        <label class="tutor-consent">
+          <input type="checkbox" name="consent" value="yes" required autocomplete="off">
+          I agree to send selected text and my question to Groq for this request.
+        </label>
+        <button class="btn" type="submit">Run PDF Tutor</button>
+      </fieldset>
+    </form>
+    <noscript><p>JavaScript is required to use the tutor.</p></noscript>
+    <p id="tutor-status" role="status"></p>
+    <p id="tutor-error" class="alert" role="alert" hidden></p>
+    <section id="tutor-result" aria-label="Tutor result" hidden></section>
+  {% endif %}
+{% endblock %}

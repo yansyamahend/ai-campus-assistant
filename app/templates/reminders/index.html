@@ -1,0 +1,68 @@
+{% extends "base.html" %}
+{% block title %}Reminders · Campus AI{% endblock %}
+{% block content %}
+  <h1>Reminders</h1>
+  <p>Check reminders here while using Campus AI. No notifications are sent when the browser is closed.</p>
+  {% if not demo_mode %}
+    <section id="personal-reminders">
+      <h2>Personal reminders</h2>
+      {% if rows %}
+        <ul class="reminder-list">
+          {% for row in rows %}
+            <li>
+              <h3>{{ row.title }}</h3>
+              <p><strong class="reminder-state">{{ status(row) }}</strong> · {{ row.category|capitalize }}<br>
+                 Reminder {{ display(row.remind_at) }}<br>Due {{ display(row.due_at) }}</p>
+              <div class="reminder-actions">
+                {% if row.status == 'pending' %}
+                  <a class="btn btn-secondary" href="{{ url_for('reminders.edit', identifier=row.id) }}">Edit</a>
+                  <form method="post" action="{{ url_for('reminders.cancel', identifier=row.id) }}">
+                    <input type="hidden" name="csrf_token" value="{{ csrf_token }}">
+                    <button type="submit" class="btn btn-secondary">Cancel reminder</button>
+                  </form>
+                {% endif %}
+                <a class="btn btn-secondary danger-control" href="{{ url_for('reminders.review_delete', identifier=row.id) }}">Delete</a>
+              </div>
+            </li>
+          {% endfor %}
+        </ul>
+        {% if page > 1 or more %}
+          <nav aria-label="Reminder pages" class="reminder-actions">
+            {% if page > 1 %}<a href="{{ url_for('reminders.index', page=page - 1) }}">Previous</a>{% endif %}
+            {% if more %}<a href="{{ url_for('reminders.index', page=page + 1) }}">Next</a>{% endif %}
+          </nav>
+        {% endif %}
+      {% else %}
+        <p>No reminders on this page.</p>
+        {% if page > 1 %}<a href="{{ url_for('reminders.index') }}">Return to first page</a>{% endif %}
+      {% endif %}
+    </section>
+    {% if page == 1 %}
+      <section>
+        <h2>New reminder</h2>
+        <form class="auth-form" method="post" action="{{ url_for('reminders.preview') }}">
+          {% include "reminders/fields.html" %}
+          <button class="btn" type="submit">Review reminder</button>
+        </form>
+      </section>
+    {% endif %}
+  {% endif %}
+  <section class="academic-deadlines">
+    <h2>Automatic academic reminders</h2>
+    <p>{% if demo_mode %}Demo Mode · Fictional examples using the demo clock.{% else %}Simulated academic records. Changes in the source are reflected here.{% endif %}</p>
+    {% if academic_error %}
+      <p class="alert" role="alert">{{ academic_error }}</p>
+    {% else %}
+      {% if academic_rows %}
+        <ul class="reminder-list">
+          {% for category, title, detail, when in academic_rows %}
+            <li><strong>{{ title }}</strong><p>{{ category }} · {{ when }} · WIB<br>{{ detail }}</p></li>
+          {% endfor %}
+        </ul>
+        {% if academic_more %}<p>Showing a limited selection of upcoming events.</p>{% endif %}
+      {% else %}
+        <p>No upcoming assignment, exam or class reminders.</p>
+      {% endif %}
+    {% endif %}
+  </section>
+{% endblock %}

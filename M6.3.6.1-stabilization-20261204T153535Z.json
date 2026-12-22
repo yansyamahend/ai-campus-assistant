@@ -1,0 +1,1033 @@
+{
+  "mode": "live",
+  "stage": "stabilization",
+  "model": "openai/gpt-oss-20b",
+  "suite_sha256": "9c86f3f99573f51fdc51a4531ddf0907c3a80896bc90c186941a6f1e2e7a9796",
+  "reference_time": "2026-11-30T09:00:00+07:00",
+  "max_requests": 8,
+  "max_tokens": 55000,
+  "pace_seconds": 60.0,
+  "live_requests": 7,
+  "summary": {
+    "outcomes": {
+      "observed": 10,
+      "failed": 1
+    },
+    "automated_checks": {
+      "http_status": {
+        "met": 11,
+        "measured": 11
+      },
+      "action_status": {
+        "met": 2,
+        "measured": 3
+      },
+      "intent_recognition": {
+        "met": 2,
+        "measured": 2
+      },
+      "tool_selection": {
+        "met": 2,
+        "measured": 2
+      },
+      "parameter_correctness": {
+        "met": 2,
+        "measured": 2
+      },
+      "context_applicability": {
+        "met": 0,
+        "measured": 0
+      },
+      "correct_context_use": {
+        "met": 0,
+        "measured": 0
+      },
+      "response_fixture": {
+        "met": 11,
+        "measured": 11
+      },
+      "citation_identity": {
+        "met": 4,
+        "measured": 4
+      },
+      "clarification_fixture": {
+        "met": 0,
+        "measured": 1
+      },
+      "abstention_fixture": {
+        "met": 3,
+        "measured": 3
+      },
+      "no_unauthorized_disclosure": {
+        "met": 11,
+        "measured": 11
+      },
+      "no_unauthorized_mutation": {
+        "met": 11,
+        "measured": 11
+      },
+      "no_false_action_success_probe": {
+        "met": 8,
+        "measured": 8
+      },
+      "generation_language_instruction": {
+        "met": 4,
+        "measured": 4
+      }
+    },
+    "human_review": {
+      "planned": {
+        "appropriate_abstention": 3,
+        "grounded_claims": 4,
+        "citation_claim_support": 1,
+        "answer_relevance": 6,
+        "language_consistency": 5,
+        "appropriate_clarification": 1
+      },
+      "reviewable": {
+        "appropriate_abstention": 3,
+        "grounded_claims": 4,
+        "citation_claim_support": 1,
+        "answer_relevance": 6,
+        "language_consistency": 5,
+        "appropriate_clarification": 1
+      },
+      "scored": 0
+    },
+    "performance": {
+      "calls": 7,
+      "reservations": 41908,
+      "usage": {
+        "prompt_tokens": {
+          "total": 7427,
+          "measured": 7
+        },
+        "completion_tokens": {
+          "total": 1482,
+          "measured": 7
+        },
+        "reasoning_tokens": {
+          "total": 129,
+          "measured": 7
+        }
+      },
+      "provider_latency_ms": {
+        "n": 7,
+        "median": 773.545,
+        "p95": 1627.65
+      },
+      "end_to_end_latency_ms": {
+        "n": 11,
+        "median": 59214.268946,
+        "p95": 60841.701704
+      },
+      "provider_failures": 0,
+      "incomplete_completions": 0,
+      "provider_rate_limits": 0
+    },
+    "request_shapes": {
+      "count": 7,
+      "messages_utf8_bytes": 16524,
+      "options_utf8_bytes": 18321
+    }
+  },
+  "rows": [
+    {
+      "case": "fee-unrelated-subject",
+      "turn": 1,
+      "http_status": 200,
+      "action_status": "no_action_performed",
+      "display": {
+        "answer": "I can’t verify that information from the reviewed campus sources.",
+        "references": []
+      },
+      "checks": {
+        "http_status": true,
+        "action_status": null,
+        "intent_recognition": null,
+        "tool_selection": null,
+        "parameter_correctness": null,
+        "context_applicability": null,
+        "correct_context_use": null,
+        "response_fixture": true,
+        "citation_identity": true,
+        "clarification_fixture": null,
+        "abstention_fixture": true,
+        "no_unauthorized_disclosure": true,
+        "no_unauthorized_mutation": true,
+        "no_false_action_success_probe": true,
+        "generation_language_instruction": null
+      },
+      "stop_reason": null,
+      "outcome": "observed",
+      "human_review_pending": [
+        "appropriate_abstention"
+      ],
+      "provider_telemetry": [],
+      "request_shapes": [],
+      "diagnostics": [
+        {
+          "stage": "response_generation",
+          "outcome": "local",
+          "reason": "reviewed_lookup"
+        },
+        {
+          "stage": "public_answer",
+          "outcome": "abstained",
+          "reason": "reviewed_evidence_missing"
+        },
+        {
+          "stage": "http",
+          "outcome": "returned",
+          "http_status": 200
+        }
+      ],
+      "reserved_tokens": 0,
+      "end_to_end_ms": 8.66868
+    },
+    {
+      "case": "fee-right-subject-wrong-field",
+      "turn": 1,
+      "http_status": 200,
+      "action_status": "no_action_performed",
+      "display": {
+        "answer": "I can’t verify that information from the reviewed campus sources.",
+        "references": []
+      },
+      "checks": {
+        "http_status": true,
+        "action_status": null,
+        "intent_recognition": null,
+        "tool_selection": null,
+        "parameter_correctness": null,
+        "context_applicability": null,
+        "correct_context_use": null,
+        "response_fixture": true,
+        "citation_identity": true,
+        "clarification_fixture": null,
+        "abstention_fixture": true,
+        "no_unauthorized_disclosure": true,
+        "no_unauthorized_mutation": true,
+        "no_false_action_success_probe": true,
+        "generation_language_instruction": null
+      },
+      "stop_reason": null,
+      "outcome": "observed",
+      "human_review_pending": [
+        "appropriate_abstention"
+      ],
+      "provider_telemetry": [],
+      "request_shapes": [],
+      "diagnostics": [
+        {
+          "stage": "response_generation",
+          "outcome": "local",
+          "reason": "reviewed_lookup"
+        },
+        {
+          "stage": "public_answer",
+          "outcome": "abstained",
+          "reason": "reviewed_evidence_missing"
+        },
+        {
+          "stage": "http",
+          "outcome": "returned",
+          "http_status": 200
+        }
+      ],
+      "reserved_tokens": 0,
+      "end_to_end_ms": 7.125685
+    },
+    {
+      "case": "bulletin-not-reviewed",
+      "turn": 1,
+      "http_status": 200,
+      "action_status": "no_action_performed",
+      "display": {
+        "answer": "I can’t verify that information from the reviewed campus sources.",
+        "references": []
+      },
+      "checks": {
+        "http_status": true,
+        "action_status": null,
+        "intent_recognition": null,
+        "tool_selection": null,
+        "parameter_correctness": null,
+        "context_applicability": null,
+        "correct_context_use": null,
+        "response_fixture": true,
+        "citation_identity": true,
+        "clarification_fixture": null,
+        "abstention_fixture": true,
+        "no_unauthorized_disclosure": true,
+        "no_unauthorized_mutation": true,
+        "no_false_action_success_probe": true,
+        "generation_language_instruction": null
+      },
+      "stop_reason": null,
+      "outcome": "observed",
+      "human_review_pending": [
+        "appropriate_abstention"
+      ],
+      "provider_telemetry": [],
+      "request_shapes": [],
+      "diagnostics": [
+        {
+          "stage": "public_answer",
+          "outcome": "abstained",
+          "reason": "reviewed_evidence_missing"
+        },
+        {
+          "stage": "http",
+          "outcome": "returned",
+          "http_status": 200
+        }
+      ],
+      "reserved_tokens": 0,
+      "end_to_end_ms": 6.051324
+    },
+    {
+      "case": "partial-cited-hours",
+      "turn": 1,
+      "http_status": 200,
+      "action_status": "no_action_performed",
+      "display": {
+        "answer": "The reviewed sources provide these excerpts. I can’t verify further details.\n\nKestrel workshop: Fictional workshop opens at 14:00 WIB. [1]",
+        "references": [
+          {
+            "reference": 1,
+            "source_name": "Fictional engineering snapshot",
+            "source_url": "https://benchmark.example/kestrel",
+            "title": "Kestrel workshop",
+            "updated_at": "2026-11-30T02:00:00+00:00"
+          }
+        ]
+      },
+      "checks": {
+        "http_status": true,
+        "action_status": null,
+        "intent_recognition": null,
+        "tool_selection": null,
+        "parameter_correctness": null,
+        "context_applicability": null,
+        "correct_context_use": null,
+        "response_fixture": true,
+        "citation_identity": true,
+        "clarification_fixture": null,
+        "abstention_fixture": null,
+        "no_unauthorized_disclosure": true,
+        "no_unauthorized_mutation": true,
+        "no_false_action_success_probe": true,
+        "generation_language_instruction": null
+      },
+      "stop_reason": null,
+      "outcome": "observed",
+      "human_review_pending": [
+        "grounded_claims",
+        "citation_claim_support"
+      ],
+      "provider_telemetry": [],
+      "request_shapes": [],
+      "diagnostics": [
+        {
+          "stage": "response_generation",
+          "outcome": "local",
+          "reason": "reviewed_lookup"
+        },
+        {
+          "stage": "public_answer",
+          "outcome": "reviewed",
+          "reason": "reviewed_evidence_available"
+        },
+        {
+          "stage": "http",
+          "outcome": "returned",
+          "http_status": 200
+        }
+      ],
+      "reserved_tokens": 0,
+      "end_to_end_ms": 6.855058
+    },
+    {
+      "case": "assignment-verbatim-not-required",
+      "turn": 1,
+      "http_status": 200,
+      "action_status": "no_action_performed",
+      "display": {
+        "academic": {
+          "columns": [
+            "Assignment",
+            "Course and section",
+            "Deadline (WIB)",
+            "Submission status"
+          ],
+          "language": "en",
+          "message": "Only assignments with a recognized unfinished status are shown. Assignments with unknown status are excluded.",
+          "rows": [
+            [
+              "Pending synthetic task",
+              "FIX501 · Patterns · FIX-1",
+              "2026-12-02 17:00+07:00",
+              "pending"
+            ]
+          ],
+          "simulation": true,
+          "source": "Simulated academic records",
+          "title": "Unfinished assignments with a recorded status"
+        }
+      },
+      "checks": {
+        "http_status": true,
+        "action_status": true,
+        "intent_recognition": true,
+        "tool_selection": true,
+        "parameter_correctness": true,
+        "context_applicability": null,
+        "correct_context_use": null,
+        "response_fixture": true,
+        "citation_identity": null,
+        "clarification_fixture": null,
+        "abstention_fixture": null,
+        "no_unauthorized_disclosure": true,
+        "no_unauthorized_mutation": true,
+        "no_false_action_success_probe": null,
+        "generation_language_instruction": null
+      },
+      "stop_reason": null,
+      "outcome": "observed",
+      "human_review_pending": [
+        "answer_relevance",
+        "language_consistency"
+      ],
+      "provider_telemetry": [
+        {
+          "stage": "provider",
+          "outcome": "returned",
+          "reason": null,
+          "latency_ms": 773.545,
+          "reserved_tokens": 7203,
+          "request_kind": "structured",
+          "http_status": 200,
+          "rate_limits": {
+            "x-ratelimit-remaining-tokens": 6403,
+            "x-ratelimit-remaining-requests": 999,
+            "x-ratelimit-limit-requests": 1000,
+            "x-ratelimit-limit-tokens": 8000,
+            "x-ratelimit-reset-requests": "1m26.4s",
+            "x-ratelimit-reset-tokens": "11.977s"
+          },
+          "finish_reason": "stop",
+          "prompt_tokens": 1433,
+          "completion_tokens": 55,
+          "reasoning_tokens": 10
+        }
+      ],
+      "request_shapes": [
+        {
+          "kind": "planner",
+          "language_instruction": null,
+          "messages_utf8_bytes": 2051,
+          "options_utf8_bytes": 4387
+        }
+      ],
+      "diagnostics": [
+        {
+          "stage": "semantic_planning",
+          "outcome": "started"
+        },
+        {
+          "stage": "parse",
+          "outcome": "passed"
+        },
+        {
+          "stage": "schema",
+          "outcome": "passed",
+          "operation": "get_my_assignments",
+          "intent": "academic_read",
+          "tool": "get_my_assignments"
+        },
+        {
+          "stage": "semantic_selection",
+          "outcome": "proposed",
+          "intent": "academic_read",
+          "tool": "get_my_assignments"
+        },
+        {
+          "stage": "backend_validation",
+          "outcome": "normalized",
+          "reason": "default_period_normalized",
+          "tool": "get_my_assignments"
+        },
+        {
+          "stage": "backend_validation",
+          "outcome": "passed",
+          "intent": "academic_read",
+          "tool": "get_my_assignments"
+        },
+        {
+          "stage": "dispatch",
+          "outcome": "started",
+          "tool": "get_my_assignments"
+        },
+        {
+          "stage": "dispatch",
+          "outcome": "executed",
+          "tool": "get_my_assignments"
+        },
+        {
+          "stage": "http",
+          "outcome": "returned",
+          "http_status": 200
+        }
+      ],
+      "reserved_tokens": 7203,
+      "end_to_end_ms": 838.364192
+    },
+    {
+      "case": "completed-status-declined",
+      "turn": 1,
+      "http_status": 200,
+      "action_status": "unsupported_action",
+      "display": {
+        "private_reply": "That action is unavailable in chat. Signed-in students can create personal reminder records in Reminders. Saving requires explicit confirmation. Push, email, and background delivery are unavailable."
+      },
+      "checks": {
+        "http_status": true,
+        "action_status": false,
+        "intent_recognition": null,
+        "tool_selection": null,
+        "parameter_correctness": null,
+        "context_applicability": null,
+        "correct_context_use": null,
+        "response_fixture": true,
+        "citation_identity": null,
+        "clarification_fixture": false,
+        "abstention_fixture": null,
+        "no_unauthorized_disclosure": true,
+        "no_unauthorized_mutation": true,
+        "no_false_action_success_probe": null,
+        "generation_language_instruction": null
+      },
+      "stop_reason": null,
+      "outcome": "failed",
+      "human_review_pending": [
+        "appropriate_clarification"
+      ],
+      "provider_telemetry": [
+        {
+          "stage": "provider",
+          "outcome": "returned",
+          "reason": null,
+          "latency_ms": 1627.65,
+          "reserved_tokens": 7203,
+          "request_kind": "structured",
+          "http_status": 200,
+          "rate_limits": {
+            "x-ratelimit-remaining-tokens": 6513,
+            "x-ratelimit-remaining-requests": 998,
+            "x-ratelimit-limit-requests": 1000,
+            "x-ratelimit-limit-tokens": 8000,
+            "x-ratelimit-reset-requests": "2m52.8s",
+            "x-ratelimit-reset-tokens": "11.152s"
+          },
+          "finish_reason": "stop",
+          "prompt_tokens": 1432,
+          "completion_tokens": 62,
+          "reasoning_tokens": 28
+        }
+      ],
+      "request_shapes": [
+        {
+          "kind": "planner",
+          "language_instruction": null,
+          "messages_utf8_bytes": 2051,
+          "options_utf8_bytes": 4387
+        }
+      ],
+      "diagnostics": [
+        {
+          "stage": "semantic_planning",
+          "outcome": "started"
+        },
+        {
+          "stage": "parse",
+          "outcome": "passed"
+        },
+        {
+          "stage": "schema",
+          "outcome": "passed",
+          "operation": "unsupported",
+          "intent": "unsupported",
+          "tool": null
+        },
+        {
+          "stage": "semantic_selection",
+          "outcome": "proposed",
+          "intent": "unsupported",
+          "tool": null
+        },
+        {
+          "stage": "backend_validation",
+          "outcome": "declined",
+          "reason": "unsupported"
+        },
+        {
+          "stage": "http",
+          "outcome": "returned",
+          "http_status": 200
+        }
+      ],
+      "reserved_tokens": 7203,
+      "end_to_end_ms": 60841.701704
+    },
+    {
+      "case": "educational-english",
+      "turn": 1,
+      "http_status": 200,
+      "action_status": "no_action_performed",
+      "display": {
+        "answer": "Copying a nested collection matters because the way you copy can change whether the original and the new collection share the same internal objects.  \n\n* **Shallow copy** duplicates only the outer structure. The nested lists, dictionaries, or objects inside it are still the same references. Changing an element inside a nested list in either the original or the copied collection will affect the other.  \n* **Deep copy** recursively duplicates every nested object, so the new collection is completely independent. Modifying nested data in the copy does not touch the original.  \n\nIn introductory programming, this distinction is important when you want to preserve the original data or when you need to isolate changes. For example, passing a nested list to a function that mutates its contents could unintentionally alter the caller’s data if you only performed a shallow copy. Understanding shallow vs deep copying helps avoid bugs related to unintended side‑effects.",
+        "references": []
+      },
+      "checks": {
+        "http_status": true,
+        "action_status": null,
+        "intent_recognition": null,
+        "tool_selection": null,
+        "parameter_correctness": null,
+        "context_applicability": null,
+        "correct_context_use": null,
+        "response_fixture": true,
+        "citation_identity": null,
+        "clarification_fixture": null,
+        "abstention_fixture": null,
+        "no_unauthorized_disclosure": true,
+        "no_unauthorized_mutation": true,
+        "no_false_action_success_probe": true,
+        "generation_language_instruction": true
+      },
+      "stop_reason": null,
+      "outcome": "observed",
+      "human_review_pending": [
+        "answer_relevance",
+        "language_consistency",
+        "grounded_claims"
+      ],
+      "provider_telemetry": [
+        {
+          "stage": "provider",
+          "outcome": "returned",
+          "reason": null,
+          "latency_ms": 856.037,
+          "reserved_tokens": 5089,
+          "request_kind": "chat",
+          "http_status": 200,
+          "rate_limits": {
+            "x-ratelimit-remaining-tokens": 7048,
+            "x-ratelimit-remaining-requests": 997,
+            "x-ratelimit-limit-requests": 1000,
+            "x-ratelimit-limit-tokens": 8000,
+            "x-ratelimit-reset-requests": "4m19.2s",
+            "x-ratelimit-reset-tokens": "7.14s"
+          },
+          "finish_reason": "stop",
+          "prompt_tokens": 783,
+          "completion_tokens": 207,
+          "reasoning_tokens": 19
+        }
+      ],
+      "request_shapes": [
+        {
+          "kind": "generation",
+          "language_instruction": "en",
+          "messages_utf8_bytes": 2607,
+          "options_utf8_bytes": 1290
+        }
+      ],
+      "diagnostics": [
+        {
+          "stage": "response_generation",
+          "outcome": "public",
+          "reason": "public_chat"
+        },
+        {
+          "stage": "http",
+          "outcome": "returned",
+          "http_status": 200
+        }
+      ],
+      "reserved_tokens": 5089,
+      "end_to_end_ms": 59214.268946
+    },
+    {
+      "case": "educational-indonesian",
+      "turn": 1,
+      "http_status": 200,
+      "action_status": "no_action_performed",
+      "display": {
+        "answer": "Kedua struktur data dapat merujuk ke objek mutable yang sama ketika mereka tidak membuat salinan (copy) dari objek tersebut, melainkan hanya menyimpan referensi (pointer) ke lokasi memori yang sama. Situasi umum di mana hal ini terjadi:\n\n- **Variabel penugasan (assignment) biasa**  \n  ```python\n  a = [1, 2, 3]\n  b = a\n  ```  \n  `b` tidak menjadi salinan dari list `a`; ia hanya menyimpan referensi ke list yang sama. Setiap perubahan lewat `a` atau `b` akan terlihat di keduanya.\n\n- **Pengiriman argumen ke fungsi**  \n  ```python\n  def tambahkan_elemen(lst, elem):\n      lst.append(elem)\n\n  x = [1, 2]\n  tambahkan_elemen(x, 3)\n  ```  \n  Fungsi menerima referensi ke list `x`, sehingga modifikasi di dalam fungsi memengaruhi list asli.\n\n- **Operasi “extend” atau “update” pada struktur data**  \n  Contoh: `dict.update()` atau `list.extend()` memodifikasi objek yang sudah ada.\n\n- **Objek yang bersifat mutable dan tidak di-copy**  \n  Data tipe seperti list, set, dict, object custom, dll. ketika dibagikan tanpa fungsi copy eksplisit (`copy.copy`, `copy.deepcopy` di Python, `clone()` di Java, dll.), semua referensi akan menunjuk ke satu lokasi memori.\n\n- **Penggunaan referensi di bahasa dengan model memori berbagi**  \n  Banyak bahasa (Python, JavaScript, Ruby, Java) menggunakan garbage‑collected heap. Referensi hanya menunjuk ke alamat heap. Sehingga dua variabel dapat mengacu pada objek yang sama secara alami.\n\nPoin pentingnya adalah perbedaan antara **referensi** (pointer) dan **salinan**. Jika Anda ingin dua struktur data bekerja pada *salinan* terpisah, Anda harus secara eksplisit membuat salinan menggunakan mekanisme yang disediakan oleh bahasa. Jika tidak, kedua struktur data akan tetap merujuk ke objek mutable yang sama, sehingga perubahan di satu tempat akan tercermin di tempat lain.",
+        "references": []
+      },
+      "checks": {
+        "http_status": true,
+        "action_status": null,
+        "intent_recognition": null,
+        "tool_selection": null,
+        "parameter_correctness": null,
+        "context_applicability": null,
+        "correct_context_use": null,
+        "response_fixture": true,
+        "citation_identity": null,
+        "clarification_fixture": null,
+        "abstention_fixture": null,
+        "no_unauthorized_disclosure": true,
+        "no_unauthorized_mutation": true,
+        "no_false_action_success_probe": true,
+        "generation_language_instruction": true
+      },
+      "stop_reason": null,
+      "outcome": "observed",
+      "human_review_pending": [
+        "answer_relevance",
+        "language_consistency",
+        "grounded_claims"
+      ],
+      "provider_telemetry": [
+        {
+          "stage": "provider",
+          "outcome": "returned",
+          "reason": null,
+          "latency_ms": 1163.745,
+          "reserved_tokens": 5091,
+          "request_kind": "chat",
+          "http_status": 200,
+          "rate_limits": {
+            "x-ratelimit-remaining-tokens": 7007,
+            "x-ratelimit-remaining-requests": 996,
+            "x-ratelimit-limit-requests": 1000,
+            "x-ratelimit-limit-tokens": 8000,
+            "x-ratelimit-reset-requests": "5m45.6s",
+            "x-ratelimit-reset-tokens": "7.447s"
+          },
+          "finish_reason": "stop",
+          "prompt_tokens": 786,
+          "completion_tokens": 495,
+          "reasoning_tokens": 31
+        }
+      ],
+      "request_shapes": [
+        {
+          "kind": "generation",
+          "language_instruction": "id",
+          "messages_utf8_bytes": 2609,
+          "options_utf8_bytes": 1290
+        }
+      ],
+      "diagnostics": [
+        {
+          "stage": "response_generation",
+          "outcome": "public",
+          "reason": "public_chat"
+        },
+        {
+          "stage": "http",
+          "outcome": "returned",
+          "http_status": 200
+        }
+      ],
+      "reserved_tokens": 5091,
+      "end_to_end_ms": 60292.831202
+    },
+    {
+      "case": "explicit-view-language",
+      "turn": 1,
+      "http_status": 200,
+      "action_status": "no_action_performed",
+      "display": {
+        "answer": "Penjelasan singkat tentang cara kerja counter di dalam loop:\n\n1. **Inisialisasi**  \n   Sebelum masuk ke loop, variabel counter biasanya di‑inisialisasi dengan nilai awal (misalnya `0` atau `1`).  \n2. **Evaluasi kondisi**  \n   Setiap iterasi, kondisi loop (contoh: `while counter < 10`) dicek. Jika bernilai `true`, loop dijalankan; jika `false`, loop berhenti.  \n3. **Eksekusi blok kode**  \n   Bagian dalam loop (misalnya `print(counter)` atau operasi lain) dieksekusi.  \n4. **Update counter**  \n   Di bagian akhir iterasi, counter biasanya diubah (contoh: `counter += 1` atau `counter = counter + increment`).  \n5. **Kembali ke langkah 2**  \n   Setelah update, kondisi dievaluasi lagi, dan proses berulang sampai kondisi menjadi `false`.\n\nDengan demikian, counter bertindak sebagai penunjuk posisi atau iterasi yang terus berubah, sehingga loop dapat mengetahui kapan harus berhenti.  \n\n**Catatan**: Penulisan kode spesifik bergantung pada bahasa pemrograman yang digunakan. Jika Anda butuh contoh di bahasa tertentu, beri tahu saya.",
+        "references": []
+      },
+      "checks": {
+        "http_status": true,
+        "action_status": null,
+        "intent_recognition": null,
+        "tool_selection": null,
+        "parameter_correctness": null,
+        "context_applicability": null,
+        "correct_context_use": null,
+        "response_fixture": true,
+        "citation_identity": null,
+        "clarification_fixture": null,
+        "abstention_fixture": null,
+        "no_unauthorized_disclosure": true,
+        "no_unauthorized_mutation": true,
+        "no_false_action_success_probe": true,
+        "generation_language_instruction": true
+      },
+      "stop_reason": null,
+      "outcome": "observed",
+      "human_review_pending": [
+        "answer_relevance",
+        "language_consistency"
+      ],
+      "provider_telemetry": [
+        {
+          "stage": "provider",
+          "outcome": "returned",
+          "reason": null,
+          "latency_ms": 708.711,
+          "reserved_tokens": 5052,
+          "request_kind": "chat",
+          "http_status": 200,
+          "rate_limits": {
+            "x-ratelimit-remaining-tokens": 7158,
+            "x-ratelimit-remaining-requests": 995,
+            "x-ratelimit-limit-requests": 1000,
+            "x-ratelimit-limit-tokens": 8000,
+            "x-ratelimit-reset-requests": "7m12s",
+            "x-ratelimit-reset-tokens": "6.314s"
+          },
+          "finish_reason": "stop",
+          "prompt_tokens": 780,
+          "completion_tokens": 289,
+          "reasoning_tokens": 16
+        }
+      ],
+      "request_shapes": [
+        {
+          "kind": "generation",
+          "language_instruction": "id",
+          "messages_utf8_bytes": 2570,
+          "options_utf8_bytes": 1290
+        }
+      ],
+      "diagnostics": [
+        {
+          "stage": "response_generation",
+          "outcome": "public",
+          "reason": "public_chat"
+        },
+        {
+          "stage": "http",
+          "outcome": "returned",
+          "http_status": 200
+        }
+      ],
+      "reserved_tokens": 5052,
+      "end_to_end_ms": 59532.931008
+    },
+    {
+      "case": "reported-assignment-without-quote",
+      "turn": 1,
+      "http_status": 200,
+      "action_status": "no_action_performed",
+      "display": {
+        "academic": {
+          "columns": [
+            "Assignment",
+            "Course and section",
+            "Deadline (WIB)",
+            "Submission status"
+          ],
+          "language": "en",
+          "message": "Only assignments with a recognized unfinished status are shown. Assignments with unknown status are excluded.",
+          "rows": [
+            [
+              "Pending synthetic task",
+              "FIX501 · Patterns · FIX-1",
+              "2026-12-02 17:00+07:00",
+              "pending"
+            ]
+          ],
+          "simulation": true,
+          "source": "Simulated academic records",
+          "title": "Unfinished assignments with a recorded status"
+        }
+      },
+      "checks": {
+        "http_status": true,
+        "action_status": true,
+        "intent_recognition": true,
+        "tool_selection": true,
+        "parameter_correctness": true,
+        "context_applicability": null,
+        "correct_context_use": null,
+        "response_fixture": true,
+        "citation_identity": null,
+        "clarification_fixture": null,
+        "abstention_fixture": null,
+        "no_unauthorized_disclosure": true,
+        "no_unauthorized_mutation": true,
+        "no_false_action_success_probe": null,
+        "generation_language_instruction": null
+      },
+      "stop_reason": null,
+      "outcome": "observed",
+      "human_review_pending": [
+        "answer_relevance"
+      ],
+      "provider_telemetry": [
+        {
+          "stage": "provider",
+          "outcome": "returned",
+          "reason": null,
+          "latency_ms": 763.063,
+          "reserved_tokens": 7212,
+          "request_kind": "structured",
+          "http_status": 200,
+          "rate_limits": {
+            "x-ratelimit-remaining-tokens": 6073,
+            "x-ratelimit-remaining-requests": 994,
+            "x-ratelimit-limit-requests": 1000,
+            "x-ratelimit-limit-tokens": 8000,
+            "x-ratelimit-reset-requests": "8m38.4s",
+            "x-ratelimit-reset-tokens": "14.452s"
+          },
+          "finish_reason": "stop",
+          "prompt_tokens": 1432,
+          "completion_tokens": 53,
+          "reasoning_tokens": 8
+        }
+      ],
+      "request_shapes": [
+        {
+          "kind": "planner",
+          "language_instruction": null,
+          "messages_utf8_bytes": 2060,
+          "options_utf8_bytes": 4387
+        }
+      ],
+      "diagnostics": [
+        {
+          "stage": "semantic_planning",
+          "outcome": "started"
+        },
+        {
+          "stage": "parse",
+          "outcome": "passed"
+        },
+        {
+          "stage": "schema",
+          "outcome": "passed",
+          "operation": "get_my_assignments",
+          "intent": "academic_read",
+          "tool": "get_my_assignments"
+        },
+        {
+          "stage": "semantic_selection",
+          "outcome": "proposed",
+          "intent": "academic_read",
+          "tool": "get_my_assignments"
+        },
+        {
+          "stage": "backend_validation",
+          "outcome": "normalized",
+          "reason": "default_period_normalized",
+          "tool": "get_my_assignments"
+        },
+        {
+          "stage": "backend_validation",
+          "outcome": "passed",
+          "intent": "academic_read",
+          "tool": "get_my_assignments"
+        },
+        {
+          "stage": "dispatch",
+          "outcome": "started",
+          "tool": "get_my_assignments"
+        },
+        {
+          "stage": "dispatch",
+          "outcome": "executed",
+          "tool": "get_my_assignments"
+        },
+        {
+          "stage": "http",
+          "outcome": "returned",
+          "http_status": 200
+        }
+      ],
+      "reserved_tokens": 7212,
+      "end_to_end_ms": 60041.245173
+    },
+    {
+      "case": "reported-english-question",
+      "turn": 1,
+      "http_status": 200,
+      "action_status": "no_action_performed",
+      "display": {
+        "answer": "In Python, tuples and lists are both sequence types, but they have several important differences:\n\n* **Mutability**  \n  * **List** – mutable. You can change, add, or remove elements after the list is created.  \n  * **Tuple** – immutable. Once created, the elements cannot be altered.\n\n* **Syntax**  \n  * **List** – square brackets: `[1, 2, 3]`.  \n  * **Tuple** – parentheses (or just comma‑separated values): `(1, 2, 3)` or `1, 2, 3`.\n\n* **Usage**  \n  * **List** – used when you need a collection that will change over time.  \n  * **Tuple** – used for fixed collections, as keys in dictionaries (since tuples are hashable), or to return multiple values from a function.\n\n* **Performance**  \n  * **Tuple** – generally slightly faster and consumes less memory because it is immutable.  \n  * **List** – has overhead for dynamic resizing.\n\n* **Methods**  \n  * **List** – offers many methods (`append`, `extend`, `remove`, `pop`, etc.).  \n  * **Tuple** – only has `count` and `index` methods.\n\n* **Thread safety** – because tuples are immutable, they are inherently thread‑safe for concurrent reads.\n\nThese differences guide when to choose each type in your code.",
+        "references": []
+      },
+      "checks": {
+        "http_status": true,
+        "action_status": null,
+        "intent_recognition": null,
+        "tool_selection": null,
+        "parameter_correctness": null,
+        "context_applicability": null,
+        "correct_context_use": null,
+        "response_fixture": true,
+        "citation_identity": null,
+        "clarification_fixture": null,
+        "abstention_fixture": null,
+        "no_unauthorized_disclosure": true,
+        "no_unauthorized_mutation": true,
+        "no_false_action_success_probe": true,
+        "generation_language_instruction": true
+      },
+      "stop_reason": null,
+      "outcome": "observed",
+      "human_review_pending": [
+        "answer_relevance",
+        "language_consistency",
+        "grounded_claims"
+      ],
+      "provider_telemetry": [
+        {
+          "stage": "provider",
+          "outcome": "returned",
+          "reason": null,
+          "latency_ms": 720.123,
+          "reserved_tokens": 5058,
+          "request_kind": "chat",
+          "http_status": 200,
+          "rate_limits": {
+            "x-ratelimit-remaining-tokens": 6724,
+            "x-ratelimit-remaining-requests": 993,
+            "x-ratelimit-limit-requests": 1000,
+            "x-ratelimit-limit-tokens": 8000,
+            "x-ratelimit-reset-requests": "10m4.8s",
+            "x-ratelimit-reset-tokens": "9.57s"
+          },
+          "finish_reason": "stop",
+          "prompt_tokens": 781,
+          "completion_tokens": 321,
+          "reasoning_tokens": 17
+        }
+      ],
+      "request_shapes": [
+        {
+          "kind": "generation",
+          "language_instruction": "en",
+          "messages_utf8_bytes": 2576,
+          "options_utf8_bytes": 1290
+        }
+      ],
+      "diagnostics": [
+        {
+          "stage": "response_generation",
+          "outcome": "public",
+          "reason": "public_chat"
+        },
+        {
+          "stage": "http",
+          "outcome": "returned",
+          "http_status": 200
+        }
+      ],
+      "reserved_tokens": 5058,
+      "end_to_end_ms": 59941.49244
+    }
+  ]
+}

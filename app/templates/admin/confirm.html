@@ -1,0 +1,36 @@
+{% extends "admin/layout.html" %}
+{% block admin_title %}{{ action|capitalize }} · {{ resource.label }}{% endblock %}
+{% block admin_content %}
+  <header>
+    <a href="{{ url_for('admin.records', key=resource.table) }}">Back to {{ resource.label|lower }}</a>
+    <h1>{{ action|capitalize }} {{ "article" if resource.table == "knowledge_base" else "record" }}</h1>
+  </header>
+  <dl class="admin-review">
+    {% for name in resource.columns %}
+      <dt>{{ name|replace("_", " ")|capitalize }}</dt>
+      <dd>{% if name == "keywords" %}{{ record[name]|join(", ") }}
+        {% elif name == "campus_id" and not record[name] %}Global
+        {% elif name in ("is_synthetic", "is_published") %}{{ "Yes" if record[name] else "No" }}
+        {% else %}{{ record[name] if record[name] is not none else "—" }}{% endif %}</dd>
+    {% endfor %}
+  </dl>
+  {% if action == "delete" %}
+    <p>Deletion is permanent. A record with protected dependencies cannot be deleted.</p>
+  {% elif action == "publish" %}
+    <p>Review the saved text, canonical HTTPS source and campus scope. A published factual article can be retrieved by public chat.</p>
+  {% else %}
+    <p>Unpublishing returns the article to draft.</p>
+  {% endif %}
+  <form method="post" class="admin-confirm" data-busy="Applying change…">
+    <input name="csrf_token" type="hidden" value="{{ csrf_token }}">
+    <input name="ticket" type="hidden" value="{{ ticket }}">
+    <label><input type="checkbox" name="confirm" value="yes" required>
+      {% if action == "publish" %}I verified the saved text, source and scope and approve factual publication.
+      {% else %}I confirm this action for the displayed record.{% endif %}</label>
+    <div>
+      <button class="btn{% if action == 'delete' %} danger-submit{% endif %}" type="submit">{{ action|capitalize }}</button>
+      <a href="{{ url_for('admin.records', key=resource.table) }}">Cancel</a>
+    </div>
+    <span class="admin-status" role="status"></span>
+  </form>
+{% endblock %}

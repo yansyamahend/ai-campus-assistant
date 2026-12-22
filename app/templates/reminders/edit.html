@@ -1,0 +1,10 @@
+{% extends "base.html" %}
+{% block title %}Edit reminder · Campus AI{% endblock %}
+{% block content %}
+  <h1>Edit reminder</h1>
+  <form class="auth-form" method="post" action="{{ url_for('reminders.edit', identifier=row.id) }}">
+    {% include "reminders/fields.html" %}
+    <button class="btn" type="submit">Save changes</button>
+  </form>
+  <p><a href="{{ url_for('reminders.index') }}">Back to reminders</a></p>
+{% endblock %}

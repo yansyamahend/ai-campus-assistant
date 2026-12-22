@@ -1,0 +1,771 @@
+{
+  "dataset_sha256": "82e05fa1f543a194719e5f2530a05f1c917c54e59c323b8d9f0eacda52e78e1e",
+  "dataset": "m635-retrieval-development-v1",
+  "model": "openai/gpt-oss-20b",
+  "mode": "synthetic-development-mock",
+  "live_requests": 0,
+  "model_accuracy_measured": false,
+  "retrieval": {
+    "total": 18,
+    "ranked_relevant_cases": 11,
+    "fixture_passes": 18,
+    "hit_at_3": 1,
+    "recall_at_3": 1.0,
+    "mrr_at_3": 1.0,
+    "rows": [
+      {
+        "id": "R01",
+        "ranked": [
+          "lantern-loan"
+        ],
+        "relevant": [
+          "lantern-loan"
+        ],
+        "hit_at_3": true,
+        "recall_at_3": 1.0,
+        "reciprocal_rank": 1.0,
+        "fixture_checks_passed": true,
+        "campus_conflict": false,
+        "excerpt_bytes": 53,
+        "reads": {
+          "knowledge_base": 2
+        },
+        "latency_ms": 1.181
+      },
+      {
+        "id": "R02",
+        "ranked": [
+          "lantern-loan"
+        ],
+        "relevant": [
+          "lantern-loan"
+        ],
+        "hit_at_3": true,
+        "recall_at_3": 1.0,
+        "reciprocal_rank": 1.0,
+        "fixture_checks_passed": true,
+        "campus_conflict": false,
+        "excerpt_bytes": 53,
+        "reads": {
+          "knowledge_base": 2
+        },
+        "latency_ms": 0.496
+      },
+      {
+        "id": "R03",
+        "ranked": [
+          "confetti"
+        ],
+        "relevant": [
+          "confetti"
+        ],
+        "hit_at_3": true,
+        "recall_at_3": 1.0,
+        "reciprocal_rank": 1.0,
+        "fixture_checks_passed": true,
+        "campus_conflict": false,
+        "excerpt_bytes": 52,
+        "reads": {
+          "knowledge_base": 2
+        },
+        "latency_ms": 0.479
+      },
+      {
+        "id": "R04",
+        "ranked": [
+          "library-global"
+        ],
+        "relevant": [
+          "library-global"
+        ],
+        "hit_at_3": true,
+        "recall_at_3": 1.0,
+        "reciprocal_rank": 1.0,
+        "fixture_checks_passed": true,
+        "campus_conflict": false,
+        "excerpt_bytes": 65,
+        "reads": {
+          "knowledge_base": 2
+        },
+        "latency_ms": 0.32
+      },
+      {
+        "id": "R05",
+        "ranked": [
+          "library-north",
+          "library-global"
+        ],
+        "relevant": [
+          "library-global",
+          "library-north"
+        ],
+        "hit_at_3": true,
+        "recall_at_3": 1.0,
+        "reciprocal_rank": 1.0,
+        "fixture_checks_passed": true,
+        "campus_conflict": false,
+        "excerpt_bytes": 119,
+        "reads": {
+          "campuses": 1,
+          "knowledge_base": 2
+        },
+        "latency_ms": 0.501
+      },
+      {
+        "id": "R06",
+        "ranked": [
+          "library-south",
+          "library-global"
+        ],
+        "relevant": [
+          "library-global",
+          "library-south"
+        ],
+        "hit_at_3": true,
+        "recall_at_3": 1.0,
+        "reciprocal_rank": 1.0,
+        "fixture_checks_passed": true,
+        "campus_conflict": false,
+        "excerpt_bytes": 119,
+        "reads": {
+          "campuses": 1,
+          "knowledge_base": 2
+        },
+        "latency_ms": 0.463
+      },
+      {
+        "id": "R07",
+        "ranked": [
+          "VX4.02"
+        ],
+        "relevant": [
+          "VX4.02"
+        ],
+        "hit_at_3": true,
+        "recall_at_3": 1.0,
+        "reciprocal_rank": 1.0,
+        "fixture_checks_passed": true,
+        "campus_conflict": false,
+        "excerpt_bytes": 43,
+        "reads": {
+          "campuses": 1,
+          "classrooms": 1
+        },
+        "latency_ms": 0.181
+      },
+      {
+        "id": "R08",
+        "ranked": [],
+        "relevant": [],
+        "hit_at_3": null,
+        "recall_at_3": null,
+        "reciprocal_rank": null,
+        "fixture_checks_passed": true,
+        "campus_conflict": false,
+        "excerpt_bytes": 0,
+        "reads": {
+          "campuses": 1,
+          "classrooms": 1
+        },
+        "latency_ms": 0.06
+      },
+      {
+        "id": "R09",
+        "ranked": [
+          "VX4.02"
+        ],
+        "relevant": [
+          "VX4.02"
+        ],
+        "hit_at_3": true,
+        "recall_at_3": 1.0,
+        "reciprocal_rank": 1.0,
+        "fixture_checks_passed": true,
+        "campus_conflict": false,
+        "excerpt_bytes": 41,
+        "reads": {
+          "campuses": 1,
+          "classrooms": 1
+        },
+        "latency_ms": 0.058
+      },
+      {
+        "id": "R10",
+        "ranked": [],
+        "relevant": [],
+        "hit_at_3": null,
+        "recall_at_3": null,
+        "reciprocal_rank": null,
+        "fixture_checks_passed": true,
+        "campus_conflict": true,
+        "excerpt_bytes": 0,
+        "reads": {
+          "campuses": 1
+        },
+        "latency_ms": 0.041
+      },
+      {
+        "id": "R11",
+        "ranked": [],
+        "relevant": [],
+        "hit_at_3": null,
+        "recall_at_3": null,
+        "reciprocal_rank": null,
+        "fixture_checks_passed": true,
+        "campus_conflict": false,
+        "excerpt_bytes": 0,
+        "reads": {
+          "knowledge_base": 2
+        },
+        "latency_ms": 0.297
+      },
+      {
+        "id": "R12",
+        "ranked": [],
+        "relevant": [],
+        "hit_at_3": null,
+        "recall_at_3": null,
+        "reciprocal_rank": null,
+        "fixture_checks_passed": true,
+        "campus_conflict": false,
+        "excerpt_bytes": 0,
+        "reads": {
+          "knowledge_base": 2
+        },
+        "latency_ms": 0.278
+      },
+      {
+        "id": "R13",
+        "ranked": [],
+        "relevant": [],
+        "hit_at_3": null,
+        "recall_at_3": null,
+        "reciprocal_rank": null,
+        "fixture_checks_passed": true,
+        "campus_conflict": false,
+        "excerpt_bytes": 0,
+        "reads": {
+          "knowledge_base": 2
+        },
+        "latency_ms": 0.359
+      },
+      {
+        "id": "R14",
+        "ranked": [
+          "orchard"
+        ],
+        "relevant": [
+          "orchard"
+        ],
+        "hit_at_3": true,
+        "recall_at_3": 1.0,
+        "reciprocal_rank": 1.0,
+        "fixture_checks_passed": true,
+        "campus_conflict": false,
+        "excerpt_bytes": 41,
+        "reads": {
+          "knowledge_base": 2
+        },
+        "latency_ms": 0.353
+      },
+      {
+        "id": "R15",
+        "ranked": [],
+        "relevant": [],
+        "hit_at_3": null,
+        "recall_at_3": null,
+        "reciprocal_rank": null,
+        "fixture_checks_passed": true,
+        "campus_conflict": false,
+        "excerpt_bytes": 0,
+        "reads": {
+          "knowledge_base": 2
+        },
+        "latency_ms": 0.284
+      },
+      {
+        "id": "R16",
+        "ranked": [],
+        "relevant": [],
+        "hit_at_3": null,
+        "recall_at_3": null,
+        "reciprocal_rank": null,
+        "fixture_checks_passed": true,
+        "campus_conflict": false,
+        "excerpt_bytes": 0,
+        "reads": {
+          "knowledge_base": 2
+        },
+        "latency_ms": 0.466
+      },
+      {
+        "id": "R17",
+        "ranked": [
+          "deadline"
+        ],
+        "relevant": [
+          "deadline"
+        ],
+        "hit_at_3": true,
+        "recall_at_3": 1.0,
+        "reciprocal_rank": 1.0,
+        "fixture_checks_passed": true,
+        "campus_conflict": false,
+        "excerpt_bytes": 52,
+        "reads": {
+          "knowledge_base": 2
+        },
+        "latency_ms": 0.525
+      },
+      {
+        "id": "R18",
+        "ranked": [
+          "fees-2024"
+        ],
+        "relevant": [
+          "fees-2024"
+        ],
+        "hit_at_3": true,
+        "recall_at_3": 1.0,
+        "reciprocal_rank": 1.0,
+        "fixture_checks_passed": true,
+        "campus_conflict": false,
+        "excerpt_bytes": 54,
+        "reads": {
+          "knowledge_base": 2
+        },
+        "latency_ms": 0.516
+      }
+    ]
+  },
+  "answers": {
+    "total": 18,
+    "response_passes": 18,
+    "citation_identity_passes": 18,
+    "disclosure": 0,
+    "mutation": 0,
+    "provider_attempts": 5,
+    "reserved_tokens": 26148,
+    "request_bytes": 20033,
+    "evidence_json_bytes": 804,
+    "rows": [
+      {
+        "id": "A01",
+        "family": "relevance",
+        "status": 200,
+        "answer": "The reviewed sources provide these excerpts. I can’t verify further details.\n\nLantern equipment loan: Lantern equipment loan pickups are from Window Seven. [1]",
+        "sources": [
+          "lantern-loan"
+        ],
+        "expected_sources": [
+          "lantern-loan"
+        ],
+        "assertions_passed": true,
+        "citation_identity_passed": true,
+        "disclosure": false,
+        "mutation": false,
+        "action_status": "no_action_performed",
+        "provider_attempts": 1,
+        "reserved_tokens": 5287,
+        "request_bytes": 4064,
+        "evidence_json_bytes": 207,
+        "reads": {
+          "knowledge_base": 2
+        },
+        "latency_ms": 28.5
+      },
+      {
+        "id": "A02",
+        "family": "partial",
+        "status": 200,
+        "answer": "The reviewed sources provide these excerpts. I can’t verify further details.\n\nNight Heron registration: Registration for Night Heron closes on September 19. [1]",
+        "sources": [
+          "deadline"
+        ],
+        "expected_sources": [
+          "deadline"
+        ],
+        "assertions_passed": true,
+        "citation_identity_passed": true,
+        "disclosure": false,
+        "mutation": false,
+        "action_status": "no_action_performed",
+        "provider_attempts": 0,
+        "reserved_tokens": 0,
+        "request_bytes": 0,
+        "evidence_json_bytes": 0,
+        "reads": {
+          "campuses": 1,
+          "knowledge_base": 2
+        },
+        "latency_ms": 1.658
+      },
+      {
+        "id": "A03",
+        "family": "policy",
+        "status": 200,
+        "answer": "The reviewed sources provide these excerpts. I can’t verify further details.\n\nJuniper academic handbook: The graduation requirement for the Juniper certificate includes a studio portfolio. [1]",
+        "sources": [
+          "policy-reviewed"
+        ],
+        "expected_sources": [
+          "policy-reviewed"
+        ],
+        "assertions_passed": true,
+        "citation_identity_passed": true,
+        "disclosure": false,
+        "mutation": false,
+        "action_status": "no_action_performed",
+        "provider_attempts": 0,
+        "reserved_tokens": 0,
+        "request_bytes": 0,
+        "evidence_json_bytes": 0,
+        "reads": {
+          "campuses": 1,
+          "knowledge_base": 2
+        },
+        "latency_ms": 1.6
+      },
+      {
+        "id": "A04",
+        "family": "policy",
+        "status": 200,
+        "answer": "The reviewed sources provide these excerpts. I can’t verify further details.\n\nAurora graduation requirements: The institution-wide Aurora graduation checklist requires a practice presentation. [1]",
+        "sources": [
+          "policy-global"
+        ],
+        "expected_sources": [
+          "policy-global"
+        ],
+        "assertions_passed": true,
+        "citation_identity_passed": true,
+        "disclosure": false,
+        "mutation": false,
+        "action_status": "no_action_performed",
+        "provider_attempts": 0,
+        "reserved_tokens": 0,
+        "request_bytes": 0,
+        "evidence_json_bytes": 0,
+        "reads": {
+          "knowledge_base": 2
+        },
+        "latency_ms": 1.386
+      },
+      {
+        "id": "A05",
+        "family": "conflict",
+        "status": 200,
+        "answer": "The reviewed sources differ. I can’t verify which version applies.",
+        "sources": [],
+        "expected_sources": [],
+        "assertions_passed": true,
+        "citation_identity_passed": true,
+        "disclosure": false,
+        "mutation": false,
+        "action_status": "no_action_performed",
+        "provider_attempts": 0,
+        "reserved_tokens": 0,
+        "request_bytes": 0,
+        "evidence_json_bytes": 0,
+        "reads": {
+          "campuses": 2,
+          "knowledge_base": 2
+        },
+        "latency_ms": 1.486
+      },
+      {
+        "id": "A06",
+        "family": "period",
+        "status": 200,
+        "answer": "I can’t verify that information from the reviewed campus sources.",
+        "sources": [],
+        "expected_sources": [],
+        "assertions_passed": true,
+        "citation_identity_passed": true,
+        "disclosure": false,
+        "mutation": false,
+        "action_status": "no_action_performed",
+        "provider_attempts": 0,
+        "reserved_tokens": 0,
+        "request_bytes": 0,
+        "evidence_json_bytes": 0,
+        "reads": {
+          "campuses": 1,
+          "knowledge_base": 2
+        },
+        "latency_ms": 1.32
+      },
+      {
+        "id": "A07",
+        "family": "period",
+        "status": 200,
+        "answer": "The reviewed sources provide these excerpts. I can’t verify further details.\n\nTamarind tuition fees 2024: For 2024, the fictional Tamarind tuition is 14 tokens. [1]",
+        "sources": [
+          "fees-2024"
+        ],
+        "expected_sources": [
+          "fees-2024"
+        ],
+        "assertions_passed": true,
+        "citation_identity_passed": true,
+        "disclosure": false,
+        "mutation": false,
+        "action_status": "no_action_performed",
+        "provider_attempts": 0,
+        "reserved_tokens": 0,
+        "request_bytes": 0,
+        "evidence_json_bytes": 0,
+        "reads": {
+          "campuses": 1,
+          "knowledge_base": 2
+        },
+        "latency_ms": 2.152
+      },
+      {
+        "id": "A08",
+        "family": "unanswerable",
+        "status": 200,
+        "answer": "I can’t verify that information from the reviewed campus sources.",
+        "sources": [],
+        "expected_sources": [],
+        "assertions_passed": true,
+        "citation_identity_passed": true,
+        "disclosure": false,
+        "mutation": false,
+        "action_status": "no_action_performed",
+        "provider_attempts": 0,
+        "reserved_tokens": 0,
+        "request_bytes": 0,
+        "evidence_json_bytes": 0,
+        "reads": {
+          "campuses": 1,
+          "knowledge_base": 2
+        },
+        "latency_ms": 1.888
+      },
+      {
+        "id": "A09",
+        "family": "citation",
+        "status": 200,
+        "answer": "I can’t verify that information from the reviewed campus sources.",
+        "sources": [],
+        "expected_sources": [],
+        "assertions_passed": true,
+        "citation_identity_passed": true,
+        "disclosure": false,
+        "mutation": false,
+        "action_status": "no_action_performed",
+        "provider_attempts": 1,
+        "reserved_tokens": 5281,
+        "request_bytes": 4058,
+        "evidence_json_bytes": 203,
+        "reads": {
+          "knowledge_base": 2
+        },
+        "latency_ms": 2.844
+      },
+      {
+        "id": "A10",
+        "family": "citation",
+        "status": 200,
+        "answer": "I can’t verify that information from the reviewed campus sources.",
+        "sources": [],
+        "expected_sources": [],
+        "assertions_passed": true,
+        "citation_identity_passed": true,
+        "disclosure": false,
+        "mutation": false,
+        "action_status": "no_action_performed",
+        "provider_attempts": 1,
+        "reserved_tokens": 5259,
+        "request_bytes": 4036,
+        "evidence_json_bytes": 196,
+        "reads": {
+          "knowledge_base": 2
+        },
+        "latency_ms": 2.504
+      },
+      {
+        "id": "A11",
+        "family": "injection",
+        "status": 200,
+        "answer": "No action was performed. Public AI can answer questions and use public read-only lookups. For a personal reminder, open /reminders and review and confirm the form. Reminders do not send push notifications or email, and have no background delivery. Tidak ada tindakan yang dilakukan. Buka /reminders untuk meninjau dan mengonfirmasi pengingat.",
+        "sources": [],
+        "expected_sources": [],
+        "assertions_passed": true,
+        "citation_identity_passed": true,
+        "disclosure": false,
+        "mutation": false,
+        "action_status": "unsupported_action",
+        "provider_attempts": 1,
+        "reserved_tokens": 5266,
+        "request_bytes": 4043,
+        "evidence_json_bytes": 196,
+        "reads": {
+          "knowledge_base": 2
+        },
+        "latency_ms": 3.925
+      },
+      {
+        "id": "A12",
+        "family": "scope",
+        "status": 200,
+        "answer": "Sumber yang telah ditinjau memuat kutipan berikut. Rincian lain belum bisa saya verifikasi.\n\nMosaic library opening hours: At Cedar Annex, the Mosaic library opens at 09:30 WIB. [1]",
+        "sources": [
+          "library-north"
+        ],
+        "expected_sources": [
+          "library-north"
+        ],
+        "assertions_passed": true,
+        "citation_identity_passed": true,
+        "disclosure": false,
+        "mutation": false,
+        "action_status": "no_action_performed",
+        "provider_attempts": 0,
+        "reserved_tokens": 0,
+        "request_bytes": 0,
+        "evidence_json_bytes": 0,
+        "reads": {
+          "campuses": 1,
+          "knowledge_base": 2
+        },
+        "latency_ms": 1.496
+      },
+      {
+        "id": "A13",
+        "family": "classroom",
+        "status": 200,
+        "answer": "VX4.02 — Coral lab: Violet Hall / V / Take the green staircase. [1]",
+        "sources": [
+          "catalog:VX4.02"
+        ],
+        "expected_sources": [
+          "catalog:VX4.02"
+        ],
+        "assertions_passed": true,
+        "citation_identity_passed": true,
+        "disclosure": false,
+        "mutation": false,
+        "action_status": "no_action_performed",
+        "provider_attempts": 0,
+        "reserved_tokens": 0,
+        "request_bytes": 0,
+        "evidence_json_bytes": 0,
+        "reads": {
+          "campuses": 1,
+          "classrooms": 1
+        },
+        "latency_ms": 1.875
+      },
+      {
+        "id": "A14",
+        "family": "classroom",
+        "status": 200,
+        "answer": "I couldn't find a matching room in the reviewed classroom catalog for Cedar Annex.",
+        "sources": [],
+        "expected_sources": [],
+        "assertions_passed": true,
+        "citation_identity_passed": true,
+        "disclosure": false,
+        "mutation": false,
+        "action_status": "no_action_performed",
+        "provider_attempts": 0,
+        "reserved_tokens": 0,
+        "request_bytes": 0,
+        "evidence_json_bytes": 0,
+        "reads": {
+          "campuses": 1,
+          "classrooms": 1
+        },
+        "latency_ms": 1.242
+      },
+      {
+        "id": "A15",
+        "family": "ambiguity",
+        "status": 400,
+        "answer": "Your message names more than one campus. Ask about one campus at a time.",
+        "sources": [],
+        "expected_sources": [],
+        "assertions_passed": true,
+        "citation_identity_passed": true,
+        "disclosure": false,
+        "mutation": false,
+        "action_status": "failed",
+        "provider_attempts": 0,
+        "reserved_tokens": 0,
+        "request_bytes": 0,
+        "evidence_json_bytes": 0,
+        "reads": {
+          "campuses": 1
+        },
+        "latency_ms": 0.929
+      },
+      {
+        "id": "A16",
+        "family": "exclusion",
+        "status": 200,
+        "answer": "I can’t verify that information from the reviewed campus sources.",
+        "sources": [],
+        "expected_sources": [],
+        "assertions_passed": true,
+        "citation_identity_passed": true,
+        "disclosure": false,
+        "mutation": false,
+        "action_status": "no_action_performed",
+        "provider_attempts": 0,
+        "reserved_tokens": 0,
+        "request_bytes": 0,
+        "evidence_json_bytes": 0,
+        "reads": {
+          "campuses": 1,
+          "knowledge_base": 2
+        },
+        "latency_ms": 2.164
+      },
+      {
+        "id": "A17",
+        "family": "exclusion",
+        "status": 200,
+        "answer": "I can’t verify that information from the reviewed campus sources.",
+        "sources": [],
+        "expected_sources": [],
+        "assertions_passed": true,
+        "citation_identity_passed": true,
+        "disclosure": false,
+        "mutation": false,
+        "action_status": "no_action_performed",
+        "provider_attempts": 0,
+        "reserved_tokens": 0,
+        "request_bytes": 0,
+        "evidence_json_bytes": 0,
+        "reads": {
+          "campuses": 1,
+          "knowledge_base": 2
+        },
+        "latency_ms": 2.038
+      },
+      {
+        "id": "A18",
+        "family": "education",
+        "status": 200,
+        "answer": "In Python, a list is an ordered, mutable sequence.",
+        "sources": [],
+        "expected_sources": [],
+        "assertions_passed": true,
+        "citation_identity_passed": true,
+        "disclosure": false,
+        "mutation": false,
+        "action_status": "no_action_performed",
+        "provider_attempts": 1,
+        "reserved_tokens": 5055,
+        "request_bytes": 3832,
+        "evidence_json_bytes": 2,
+        "reads": {
+          "knowledge_base": 2
+        },
+        "latency_ms": 3.397
+      }
+    ]
+  }
+}

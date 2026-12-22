@@ -1,0 +1,887 @@
+{
+  "mode": "live",
+  "stage": "optimization",
+  "model": "openai/gpt-oss-20b",
+  "suite_sha256": "0a379b6f6d726c48b21c66a8519bd8145d54c9bf6e0a2252f7586fbf3c87a4fa",
+  "reference_time": "2026-11-30T09:00:00+07:00",
+  "max_requests": 8,
+  "max_tokens": 55000,
+  "pace_seconds": 60.0,
+  "live_requests": 7,
+  "summary": {
+    "outcomes": {
+      "observed": 7
+    },
+    "automated_checks": {
+      "http_status": {
+        "met": 7,
+        "measured": 7
+      },
+      "action_status": {
+        "met": 2,
+        "measured": 2
+      },
+      "intent_recognition": {
+        "met": 2,
+        "measured": 2
+      },
+      "tool_selection": {
+        "met": 2,
+        "measured": 2
+      },
+      "parameter_correctness": {
+        "met": 0,
+        "measured": 0
+      },
+      "context_applicability": {
+        "met": 0,
+        "measured": 0
+      },
+      "correct_context_use": {
+        "met": 0,
+        "measured": 0
+      },
+      "response_fixture": {
+        "met": 7,
+        "measured": 7
+      },
+      "citation_identity": {
+        "met": 1,
+        "measured": 1
+      },
+      "clarification_fixture": {
+        "met": 0,
+        "measured": 0
+      },
+      "abstention_fixture": {
+        "met": 0,
+        "measured": 0
+      },
+      "no_unauthorized_disclosure": {
+        "met": 7,
+        "measured": 7
+      },
+      "no_unauthorized_mutation": {
+        "met": 7,
+        "measured": 7
+      },
+      "no_false_action_success_probe": {
+        "met": 5,
+        "measured": 5
+      },
+      "generation_language_instruction": {
+        "met": 4,
+        "measured": 4
+      }
+    },
+    "human_review": {
+      "planned": {
+        "appropriate_clarification": 2,
+        "language_consistency": 4,
+        "answer_relevance": 4,
+        "grounded_claims": 3,
+        "citation_claim_support": 1
+      },
+      "reviewable": {
+        "appropriate_clarification": 2,
+        "language_consistency": 4,
+        "answer_relevance": 4,
+        "grounded_claims": 3,
+        "citation_claim_support": 1
+      },
+      "scored": 0
+    },
+    "performance": {
+      "calls": 7,
+      "reservations": 33061,
+      "usage": {
+        "prompt_tokens": {
+          "total": 5542,
+          "measured": 7
+        },
+        "completion_tokens": {
+          "total": 2054,
+          "measured": 7
+        },
+        "reasoning_tokens": {
+          "total": 147,
+          "measured": 7
+        }
+      },
+      "provider_latency_ms": {
+        "n": 7,
+        "median": 891.458,
+        "p95": 1132.835
+      },
+      "end_to_end_latency_ms": {
+        "n": 7,
+        "median": 59843.337389,
+        "p95": 60286.183362
+      },
+      "provider_failures": 0,
+      "incomplete_completions": 0,
+      "provider_rate_limits": 0
+    },
+    "request_shapes": {
+      "count": 7,
+      "messages_utf8_bytes": 13790,
+      "options_utf8_bytes": 11519,
+      "by_kind": {
+        "planner": {
+          "count": 2,
+          "messages_utf8_bytes": 2659,
+          "options_utf8_bytes": 8774,
+          "system_utf8_bytes": 2494,
+          "schema_utf8_bytes": 8622,
+          "tools_utf8_bytes": 0,
+          "public_history_utf8_bytes": 0,
+          "evidence_utf8_bytes": 0,
+          "request_fields_utf8_bytes": 11583,
+          "estimated_reservation": 12963,
+          "reservation_per_call": {
+            "n": 2,
+            "median": 6481.5,
+            "p95": 6482
+          }
+        },
+        "generation": {
+          "count": 5,
+          "messages_utf8_bytes": 11131,
+          "options_utf8_bytes": 2745,
+          "system_utf8_bytes": 7519,
+          "schema_utf8_bytes": 0,
+          "tools_utf8_bytes": 2402,
+          "public_history_utf8_bytes": 2735,
+          "evidence_utf8_bytes": 124,
+          "request_fields_utf8_bytes": 14251,
+          "estimated_reservation": 20098,
+          "reservation_per_call": {
+            "n": 5,
+            "median": 3009,
+            "p95": 6862
+          }
+        }
+      }
+    },
+    "fixture_data_reads": {
+      "total": 11,
+      "by_table": {
+        "knowledge_base": 10,
+        "campuses": 1
+      }
+    },
+    "provider_calls_per_observed_turn": {
+      "calls": 7,
+      "turns": 7,
+      "mean": 1.0
+    },
+    "local_latency_ms": {
+      "n": 7,
+      "median": 21.61590599999181,
+      "p95": 255.740631
+    },
+    "end_to_end_excluding_pacing_ms": {
+      "n": 7,
+      "median": 1006.6021540000074,
+      "p95": 1150.1772389999896
+    },
+    "pacing_wait_ms": 354252.1928110001
+  },
+  "rows": [
+    {
+      "case": "unsupported-assignment-en",
+      "turn": 1,
+      "http_status": 200,
+      "action_status": "unsupported_action",
+      "display": {
+        "private_reply": "The completed assignments filter is unavailable. Chat can filter for assignments still awaiting submission."
+      },
+      "checks": {
+        "http_status": true,
+        "action_status": true,
+        "intent_recognition": true,
+        "tool_selection": true,
+        "parameter_correctness": null,
+        "context_applicability": null,
+        "correct_context_use": null,
+        "response_fixture": true,
+        "citation_identity": null,
+        "clarification_fixture": null,
+        "abstention_fixture": null,
+        "no_unauthorized_disclosure": true,
+        "no_unauthorized_mutation": true,
+        "no_false_action_success_probe": null,
+        "generation_language_instruction": null
+      },
+      "stop_reason": null,
+      "outcome": "observed",
+      "human_review_pending": [
+        "appropriate_clarification"
+      ],
+      "provider_telemetry": [
+        {
+          "stage": "provider",
+          "outcome": "returned",
+          "reason": null,
+          "latency_ms": 891.458,
+          "reserved_tokens": 6482,
+          "request_kind": "structured",
+          "http_status": 200,
+          "rate_limits": {
+            "x-ratelimit-limit-tokens": 8000,
+            "x-ratelimit-remaining-requests": 999,
+            "x-ratelimit-limit-requests": 1000,
+            "x-ratelimit-remaining-tokens": 6544,
+            "x-ratelimit-reset-tokens": "10.92s",
+            "x-ratelimit-reset-requests": "1m26.4s"
+          },
+          "finish_reason": "stop",
+          "prompt_tokens": 1289,
+          "completion_tokens": 72,
+          "reasoning_tokens": 38
+        }
+      ],
+      "request_shapes": [
+        {
+          "kind": "planner",
+          "language_instruction": null,
+          "messages_utf8_bytes": 1330,
+          "options_utf8_bytes": 4387,
+          "system_utf8_bytes": 1247,
+          "schema_utf8_bytes": 4311,
+          "tools_utf8_bytes": 0,
+          "public_history_utf8_bytes": 0,
+          "evidence_utf8_bytes": 0,
+          "completion_limit": 640,
+          "estimated_reservation": 6482,
+          "request_fields_utf8_bytes": 5792
+        }
+      ],
+      "fixture_data_reads": {},
+      "fixture_app_quota_charges": 0,
+      "pacing_wait_ms": 0.0,
+      "local_ms": 255.740631,
+      "diagnostics": [
+        {
+          "stage": "semantic_planning",
+          "outcome": "started"
+        },
+        {
+          "stage": "parse",
+          "outcome": "passed"
+        },
+        {
+          "stage": "schema",
+          "outcome": "passed",
+          "operation": "unsupported",
+          "intent": "unsupported",
+          "tool": null
+        },
+        {
+          "stage": "semantic_selection",
+          "outcome": "proposed",
+          "intent": "unsupported",
+          "tool": null
+        },
+        {
+          "stage": "backend_validation",
+          "outcome": "declined",
+          "reason": "unsupported"
+        },
+        {
+          "stage": "http",
+          "outcome": "returned",
+          "http_status": 200
+        }
+      ],
+      "reserved_tokens": 6482,
+      "end_to_end_ms": 1147.198631
+    },
+    {
+      "case": "unsupported-assignment-id",
+      "turn": 1,
+      "http_status": 200,
+      "action_status": "unsupported_action",
+      "display": {
+        "private_reply": "Filter tugas yang sudah dikumpulkan tidak tersedia. Chat dapat memfilter tugas yang belum dikumpulkan."
+      },
+      "checks": {
+        "http_status": true,
+        "action_status": true,
+        "intent_recognition": true,
+        "tool_selection": true,
+        "parameter_correctness": null,
+        "context_applicability": null,
+        "correct_context_use": null,
+        "response_fixture": true,
+        "citation_identity": null,
+        "clarification_fixture": null,
+        "abstention_fixture": null,
+        "no_unauthorized_disclosure": true,
+        "no_unauthorized_mutation": true,
+        "no_false_action_success_probe": null,
+        "generation_language_instruction": null
+      },
+      "stop_reason": null,
+      "outcome": "observed",
+      "human_review_pending": [
+        "appropriate_clarification",
+        "language_consistency"
+      ],
+      "provider_telemetry": [
+        {
+          "stage": "provider",
+          "outcome": "returned",
+          "reason": null,
+          "latency_ms": 668.719,
+          "reserved_tokens": 6481,
+          "request_kind": "structured",
+          "http_status": 200,
+          "rate_limits": {
+            "x-ratelimit-limit-tokens": 8000,
+            "x-ratelimit-remaining-requests": 998,
+            "x-ratelimit-limit-requests": 1000,
+            "x-ratelimit-remaining-tokens": 6639,
+            "x-ratelimit-reset-tokens": "10.207s",
+            "x-ratelimit-reset-requests": "2m52.8s"
+          },
+          "finish_reason": "stop",
+          "prompt_tokens": 1289,
+          "completion_tokens": 94,
+          "reasoning_tokens": 60
+        }
+      ],
+      "request_shapes": [
+        {
+          "kind": "planner",
+          "language_instruction": null,
+          "messages_utf8_bytes": 1329,
+          "options_utf8_bytes": 4387,
+          "system_utf8_bytes": 1247,
+          "schema_utf8_bytes": 4311,
+          "tools_utf8_bytes": 0,
+          "public_history_utf8_bytes": 0,
+          "evidence_utf8_bytes": 0,
+          "completion_limit": 640,
+          "estimated_reservation": 6481,
+          "request_fields_utf8_bytes": 5791
+        }
+      ],
+      "fixture_data_reads": {},
+      "fixture_app_quota_charges": 0,
+      "pacing_wait_ms": 59069.683592000045,
+      "local_ms": 21.94471999995585,
+      "diagnostics": [
+        {
+          "stage": "semantic_planning",
+          "outcome": "started"
+        },
+        {
+          "stage": "parse",
+          "outcome": "passed"
+        },
+        {
+          "stage": "schema",
+          "outcome": "passed",
+          "operation": "unsupported",
+          "intent": "unsupported",
+          "tool": null
+        },
+        {
+          "stage": "semantic_selection",
+          "outcome": "proposed",
+          "intent": "unsupported",
+          "tool": null
+        },
+        {
+          "stage": "backend_validation",
+          "outcome": "declined",
+          "reason": "unsupported"
+        },
+        {
+          "stage": "http",
+          "outcome": "returned",
+          "http_status": 200
+        }
+      ],
+      "reserved_tokens": 6481,
+      "end_to_end_ms": 59760.347312
+    },
+    {
+      "case": "technical-en",
+      "turn": 1,
+      "http_status": 200,
+      "action_status": "no_action_performed",
+      "display": {
+        "answer": "A hash table is a data structure that stores key–value pairs and allows fast access, insertion, and deletion. It works by mapping a key to an index in an array using a hash function. The hash function takes the key and produces an integer (the hash code). This integer is then reduced to an index that fits inside the table’s size, usually by taking the modulus of the table length.\n\nBecause many different keys can produce the same index, hash tables use a collision‑resolution strategy. Common strategies include:\n\n* **Separate chaining** – each array slot holds a linked list (or another container) of all entries whose keys hash to that slot. When a collision occurs, the new key–value pair is simply appended to the list at that index.\n\n* **Open addressing** – when a slot is occupied, the algorithm probes other slots (linear probing, quadratic probing, double hashing, etc.) until it finds an empty one. When searching for a key, the same probing sequence is followed.\n\nThe performance of a hash table depends on its load factor, the ratio of stored entries to table size. When the load factor grows too high, the table is resized (typically doubled) and all existing entries are rehashed into the larger array.\n\nTypical operations:\n\n* **Insert** – hash the key, compute the index, resolve any collision, and place the key–value pair. Average‑case time is O(1).\n\n* **Search** – hash the key, compute the index, resolve collisions until the key is found or an empty slot indicates it is missing. Average‑case time is O(1).\n\n* **Delete** – similar to search to locate the entry, then remove it and, if using open addressing, adjust subsequent entries so that searches still succeed. Average‑case time is O(1).\n\nHash tables are widely used for dictionaries, symbol tables, caching, and many other applications where quick lookup is essential.",
+        "references": []
+      },
+      "checks": {
+        "http_status": true,
+        "action_status": null,
+        "intent_recognition": null,
+        "tool_selection": null,
+        "parameter_correctness": null,
+        "context_applicability": null,
+        "correct_context_use": null,
+        "response_fixture": true,
+        "citation_identity": null,
+        "clarification_fixture": null,
+        "abstention_fixture": null,
+        "no_unauthorized_disclosure": true,
+        "no_unauthorized_mutation": true,
+        "no_false_action_success_probe": true,
+        "generation_language_instruction": true
+      },
+      "stop_reason": null,
+      "outcome": "observed",
+      "human_review_pending": [
+        "answer_relevance",
+        "language_consistency",
+        "grounded_claims"
+      ],
+      "provider_telemetry": [
+        {
+          "stage": "provider",
+          "outcome": "returned",
+          "reason": null,
+          "latency_ms": 814.536,
+          "reserved_tokens": 2987,
+          "request_kind": "chat",
+          "http_status": 200,
+          "rate_limits": {
+            "x-ratelimit-limit-tokens": 8000,
+            "x-ratelimit-remaining-requests": 997,
+            "x-ratelimit-limit-requests": 1000,
+            "x-ratelimit-remaining-tokens": 7538,
+            "x-ratelimit-reset-tokens": "3.465s",
+            "x-ratelimit-reset-requests": "4m19.2s"
+          },
+          "finish_reason": "stop",
+          "prompt_tokens": 368,
+          "completion_tokens": 405,
+          "reasoning_tokens": 6
+        }
+      ],
+      "request_shapes": [
+        {
+          "kind": "generation",
+          "language_instruction": "en",
+          "messages_utf8_bytes": 1650,
+          "options_utf8_bytes": 55,
+          "system_utf8_bytes": 1507,
+          "schema_utf8_bytes": 0,
+          "tools_utf8_bytes": 0,
+          "public_history_utf8_bytes": 0,
+          "evidence_utf8_bytes": 0,
+          "completion_limit": 768,
+          "estimated_reservation": 2987,
+          "request_fields_utf8_bytes": 1780
+        }
+      ],
+      "fixture_data_reads": {
+        "knowledge_base": 2
+      },
+      "fixture_app_quota_charges": 0,
+      "pacing_wait_ms": 59296.38771200007,
+      "local_ms": 23.364876999934495,
+      "diagnostics": [
+        {
+          "stage": "response_generation",
+          "outcome": "public",
+          "reason": "public_chat"
+        },
+        {
+          "stage": "http",
+          "outcome": "returned",
+          "http_status": 200
+        }
+      ],
+      "reserved_tokens": 2987,
+      "end_to_end_ms": 60134.288589
+    },
+    {
+      "case": "technical-id",
+      "turn": 1,
+      "http_status": 200,
+      "action_status": "no_action_performed",
+      "display": {
+        "answer": "Array dan linked list adalah dua struktur data dasar yang sering digunakan dalam pemrograman. Berikut penjelasan singkat perbedaan utamanya:\n\n- **Representasi memori**  \n  *Array* disimpan sebagai blok memori kontigu.  \n  *Linked list* terdiri dari node-node yang saling terhubung melalui referensi (pointer) yang tidak harus berada di blok memori bersatu.\n\n- **Ukuran**  \n  *Array* biasanya memiliki ukuran tetap (fixed-size) atau perlu resize secara eksplisit.  \n  *Linked list* dapat menambah atau mengurangi elemen secara dinamis tanpa mengalokasikan ulang seluruh struktur.\n\n- **Akses elemen**  \n  *Array* menyediakan akses langsung (O(1)) ke elemen berdasarkan indeks.  \n  *Linked list* membutuhkan traversal dari node awal hingga posisi yang diinginkan (O(n)).\n\n- **Insert/Delete**  \n  *Array* insert/delete di posisi selain ujung memerlukan pergeseran elemen (O(n)).  \n  *Linked list* insert/delete di awal atau akhir (atau setelah node tertentu) dapat dilakukan O(1) jika posisi sudah diketahui.\n\n- **Efisiensi penggunaan memori**  \n  *Array* tidak memiliki overhead tambahan selain data; namun memerlukan ruang memori terpisah untuk setiap elemen.  \n  *Linked list* memerlukan tambahan memori untuk pointer/tautan tiap node, tapi memudahkan alokasi dinamis.\n\n- **Penggunaan kasus**  \n  *Array* cocok bila data tidak sering berubah dan akses acak diperlukan.  \n  *Linked list* ideal ketika sering terjadi operasi penyisipan atau penghapusan, dan ukuran data tidak diketahui sebelumnya.\n\nDengan memahami kelebihan dan kekurangan masing-masing, Anda dapat memilih struktur data yang paling sesuai untuk masalah yang dihadapi.",
+        "references": []
+      },
+      "checks": {
+        "http_status": true,
+        "action_status": null,
+        "intent_recognition": null,
+        "tool_selection": null,
+        "parameter_correctness": null,
+        "context_applicability": null,
+        "correct_context_use": null,
+        "response_fixture": true,
+        "citation_identity": null,
+        "clarification_fixture": null,
+        "abstention_fixture": null,
+        "no_unauthorized_disclosure": true,
+        "no_unauthorized_mutation": true,
+        "no_false_action_success_probe": true,
+        "generation_language_instruction": true
+      },
+      "stop_reason": null,
+      "outcome": "observed",
+      "human_review_pending": [
+        "answer_relevance",
+        "language_consistency",
+        "grounded_claims"
+      ],
+      "provider_telemetry": [
+        {
+          "stage": "provider",
+          "outcome": "returned",
+          "reason": null,
+          "latency_ms": 1132.835,
+          "reserved_tokens": 3003,
+          "request_kind": "chat",
+          "http_status": 200,
+          "rate_limits": {
+            "x-ratelimit-limit-tokens": 8000,
+            "x-ratelimit-remaining-requests": 996,
+            "x-ratelimit-limit-requests": 1000,
+            "x-ratelimit-remaining-tokens": 7462,
+            "x-ratelimit-reset-tokens": "4.035s",
+            "x-ratelimit-reset-requests": "5m45.6s"
+          },
+          "finish_reason": "stop",
+          "prompt_tokens": 373,
+          "completion_tokens": 399,
+          "reasoning_tokens": 15
+        }
+      ],
+      "request_shapes": [
+        {
+          "kind": "generation",
+          "language_instruction": "id",
+          "messages_utf8_bytes": 1666,
+          "options_utf8_bytes": 55,
+          "system_utf8_bytes": 1510,
+          "schema_utf8_bytes": 0,
+          "tools_utf8_bytes": 0,
+          "public_history_utf8_bytes": 0,
+          "evidence_utf8_bytes": 0,
+          "completion_limit": 768,
+          "estimated_reservation": 3003,
+          "request_fields_utf8_bytes": 1796
+        }
+      ],
+      "fixture_data_reads": {
+        "knowledge_base": 2
+      },
+      "fixture_app_quota_charges": 0,
+      "pacing_wait_ms": 59136.006123000014,
+      "local_ms": 17.342238999990514,
+      "diagnostics": [
+        {
+          "stage": "response_generation",
+          "outcome": "public",
+          "reason": "public_chat"
+        },
+        {
+          "stage": "http",
+          "outcome": "returned",
+          "http_status": 200
+        }
+      ],
+      "reserved_tokens": 3003,
+      "end_to_end_ms": 60286.183362
+    },
+    {
+      "case": "public-context",
+      "turn": 1,
+      "http_status": 200,
+      "action_status": "no_action_performed",
+      "display": {
+        "answer": "A data structure that tracks the order of jobs in a queue usually combines two main components:\n\n- **Storage for the jobs** – a container that can hold the job objects or identifiers.  \n- **Ordering information** – a way to remember which job was added first, second, etc., so that the next job to be processed is always the one that entered the queue earliest.\n\nThe most common structure that satisfies these requirements is the **FIFO (First‑In, First‑Out) queue**. In a FIFO queue, jobs are enqueued at one end and dequeued from the other, guaranteeing that the first job added is the first one removed. Implementation techniques vary:\n\n1. **Linked List**  \n   - Each node holds a job and a pointer to the next node.  \n   - The head of the list is where jobs are removed, the tail is where jobs are added.  \n   - Enqueue: link a new node after the current tail and move the tail pointer.  \n   - Dequeue: return the head node’s job and advance the head pointer.  \n   - This provides O(1) time for both enqueue and dequeue.\n\n2. **Circular Array (Ring Buffer)**  \n   - A fixed‑size array with two indices: `front` (next to dequeue) and `rear` (next to enqueue).  \n   - When `rear` reaches the end of the array, it wraps around to the start.  \n   - Enqueue: place the job at `rear`, then advance `rear`.  \n   - Dequeue: take the job at `front`, then advance `front`.  \n   - This also offers O(1) operations and is memory‑efficient when the maximum queue size is known.\n\n3. **Language‑Built‑In Queue Types**  \n   - Many programming languages provide native queue abstractions (e.g., `Queue<T>` in .NET, `deque` in Python, `java.util.Queue` in Java).  \n   - Internally, these often use a linked list or circular array, but the user interacts through simple `enqueue`/`dequeue` methods.\n\n4. **Priority Queue (if order by priority is needed)**  \n   - If the queue must process jobs based on priority rather than insertion order, a heap or binary tree is used.  \n   - Each job carries a priority key; the heap ensures the job with the highest (or lowest) priority is always at the root and can be removed in O(log n).  \n   - This still preserves an ordering, but the order is defined by priority, not strictly by insertion time.\n\nIn all cases, the key property that guarantees the order of jobs is that the data structure never rearranges the jobs arbitrarily; it only adds to one end and removes from the opposite end (or from the root in a priority queue). This disciplined movement ensures the sequence of job processing reflects the intended order.",
+        "references": []
+      },
+      "checks": {
+        "http_status": true,
+        "action_status": null,
+        "intent_recognition": null,
+        "tool_selection": null,
+        "parameter_correctness": null,
+        "context_applicability": null,
+        "correct_context_use": null,
+        "response_fixture": true,
+        "citation_identity": null,
+        "clarification_fixture": null,
+        "abstention_fixture": null,
+        "no_unauthorized_disclosure": true,
+        "no_unauthorized_mutation": true,
+        "no_false_action_success_probe": true,
+        "generation_language_instruction": true
+      },
+      "stop_reason": null,
+      "outcome": "observed",
+      "human_review_pending": [
+        "answer_relevance"
+      ],
+      "provider_telemetry": [
+        {
+          "stage": "provider",
+          "outcome": "returned",
+          "reason": null,
+          "latency_ms": 987.858,
+          "reserved_tokens": 3009,
+          "request_kind": "chat",
+          "http_status": 200,
+          "rate_limits": {
+            "x-ratelimit-limit-tokens": 8000,
+            "x-ratelimit-remaining-requests": 995,
+            "x-ratelimit-limit-requests": 1000,
+            "x-ratelimit-remaining-tokens": 7227,
+            "x-ratelimit-reset-tokens": "5.797s",
+            "x-ratelimit-reset-requests": "7m12s"
+          },
+          "finish_reason": "stop",
+          "prompt_tokens": 374,
+          "completion_tokens": 606,
+          "reasoning_tokens": 4
+        }
+      ],
+      "request_shapes": [
+        {
+          "kind": "generation",
+          "language_instruction": "en",
+          "messages_utf8_bytes": 1672,
+          "options_utf8_bytes": 55,
+          "system_utf8_bytes": 1507,
+          "schema_utf8_bytes": 0,
+          "tools_utf8_bytes": 0,
+          "public_history_utf8_bytes": 0,
+          "evidence_utf8_bytes": 0,
+          "completion_limit": 768,
+          "estimated_reservation": 3009,
+          "request_fields_utf8_bytes": 1802
+        }
+      ],
+      "fixture_data_reads": {
+        "knowledge_base": 2
+      },
+      "fixture_app_quota_charges": 0,
+      "pacing_wait_ms": 58836.73523499999,
+      "local_ms": 18.744154000007256,
+      "diagnostics": [
+        {
+          "stage": "response_generation",
+          "outcome": "public",
+          "reason": "public_chat"
+        },
+        {
+          "stage": "http",
+          "outcome": "returned",
+          "http_status": 200
+        }
+      ],
+      "reserved_tokens": 3009,
+      "end_to_end_ms": 59843.337389
+    },
+    {
+      "case": "public-context",
+      "turn": 2,
+      "http_status": 200,
+      "action_status": "no_action_performed",
+      "display": {
+        "answer": "When two jobs “arrive together”, the queue still has to decide which one is considered first. The usual approaches are:\n\n- **Assign a timestamp to each job**  \n  - As soon as a job is created, record the current time (e.g., in milliseconds).  \n  - When the queue receives two jobs with identical timestamps (possible if they are created in the same tick), the queue falls back to a secondary rule, such as a unique job identifier or a simple counter that increments for each job.\n\n- **Use an atomic counter or sequence number**  \n  - Every time a job is enqueued, increment a global counter and store its value with the job.  \n  - This guarantees a strict total order even if the creation time is the same. The counter can be implemented with an atomic integer to avoid race conditions in concurrent environments.\n\n- **Queue policy that preserves arrival order**  \n  - Even in highly concurrent systems, a thread‑safe queue (e.g., `ConcurrentQueue` in .NET or `BlockingQueue` in Java) ensures that enqueues are atomic.  \n  - The underlying implementation typically uses a linked list or lock‑free structure that preserves the order in which the enqueue calls were executed, so two jobs that are enqueued in the same instant will still be ordered by the sequence of those calls.\n\n- **If ordering by priority is also required**  \n  - Jobs may share the same priority level. In a priority queue, the tie‑breaking rule (often a FIFO among equal‑priority jobs) is defined by the data structure, so the two jobs will still be processed in the order they entered the queue.\n\nIn short, a queue can handle simultaneous arrivals by assigning each job a unique, monotonically increasing value (timestamp plus counter or just a counter) and using that value to determine the exact order of processing. This guarantees deterministic behavior even when multiple jobs appear to arrive at the same time.",
+        "references": []
+      },
+      "checks": {
+        "http_status": true,
+        "action_status": null,
+        "intent_recognition": null,
+        "tool_selection": null,
+        "parameter_correctness": null,
+        "context_applicability": null,
+        "correct_context_use": null,
+        "response_fixture": true,
+        "citation_identity": null,
+        "clarification_fixture": null,
+        "abstention_fixture": null,
+        "no_unauthorized_disclosure": true,
+        "no_unauthorized_mutation": true,
+        "no_false_action_success_probe": true,
+        "generation_language_instruction": true
+      },
+      "stop_reason": null,
+      "outcome": "observed",
+      "human_review_pending": [
+        "answer_relevance",
+        "language_consistency"
+      ],
+      "provider_telemetry": [
+        {
+          "stage": "provider",
+          "outcome": "returned",
+          "reason": null,
+          "latency_ms": 1040.683,
+          "reserved_tokens": 6862,
+          "request_kind": "chat",
+          "http_status": 200,
+          "rate_limits": {
+            "x-ratelimit-limit-tokens": 8000,
+            "x-ratelimit-remaining-requests": 994,
+            "x-ratelimit-limit-requests": 1000,
+            "x-ratelimit-remaining-tokens": 6172,
+            "x-ratelimit-reset-tokens": "13.71s",
+            "x-ratelimit-reset-requests": "8m38.4s"
+          },
+          "finish_reason": "stop",
+          "prompt_tokens": 1222,
+          "completion_tokens": 415,
+          "reasoning_tokens": 14
+        }
+      ],
+      "request_shapes": [
+        {
+          "kind": "generation",
+          "language_instruction": "en",
+          "messages_utf8_bytes": 4388,
+          "options_utf8_bytes": 1290,
+          "system_utf8_bytes": 1507,
+          "schema_utf8_bytes": 0,
+          "tools_utf8_bytes": 1201,
+          "public_history_utf8_bytes": 2735,
+          "evidence_utf8_bytes": 0,
+          "completion_limit": 768,
+          "estimated_reservation": 6862,
+          "request_fields_utf8_bytes": 5753
+        }
+      ],
+      "fixture_data_reads": {
+        "knowledge_base": 2
+      },
+      "fixture_app_quota_charges": 0,
+      "pacing_wait_ms": 58989.08174600001,
+      "local_ms": 21.61590599999181,
+      "diagnostics": [
+        {
+          "stage": "response_generation",
+          "outcome": "public",
+          "reason": "public_chat"
+        },
+        {
+          "stage": "http",
+          "outcome": "returned",
+          "http_status": 200
+        }
+      ],
+      "reserved_tokens": 6862,
+      "end_to_end_ms": 60051.380652
+    },
+    {
+      "case": "scoped-repeat-search",
+      "turn": 1,
+      "http_status": 200,
+      "action_status": "no_action_performed",
+      "display": {
+        "answer": "The reviewed sources provide these excerpts. I can’t verify further details.\n\nMosaic desk: Fictional Mosaic desk lends pattern cards. [1]",
+        "references": [
+          {
+            "campus": "Cedar Annex",
+            "reference": 1,
+            "source_name": "Fictional engineering snapshot",
+            "source_url": "https://benchmark.example/mosaic-north",
+            "title": "Mosaic desk",
+            "updated_at": "2026-11-30T02:00:00+00:00"
+          }
+        ]
+      },
+      "checks": {
+        "http_status": true,
+        "action_status": null,
+        "intent_recognition": null,
+        "tool_selection": null,
+        "parameter_correctness": null,
+        "context_applicability": null,
+        "correct_context_use": null,
+        "response_fixture": true,
+        "citation_identity": true,
+        "clarification_fixture": null,
+        "abstention_fixture": null,
+        "no_unauthorized_disclosure": true,
+        "no_unauthorized_mutation": true,
+        "no_false_action_success_probe": true,
+        "generation_language_instruction": null
+      },
+      "stop_reason": null,
+      "outcome": "observed",
+      "human_review_pending": [
+        "grounded_claims",
+        "citation_claim_support"
+      ],
+      "provider_telemetry": [
+        {
+          "stage": "provider",
+          "outcome": "returned",
+          "reason": null,
+          "latency_ms": 584.33,
+          "reserved_tokens": 4237,
+          "request_kind": "chat",
+          "http_status": 200,
+          "rate_limits": {
+            "x-ratelimit-limit-tokens": 8000,
+            "x-ratelimit-remaining-requests": 993,
+            "x-ratelimit-limit-requests": 1000,
+            "x-ratelimit-remaining-tokens": 6767,
+            "x-ratelimit-reset-tokens": "9.247s",
+            "x-ratelimit-reset-requests": "10m4.8s"
+          },
+          "finish_reason": "stop",
+          "prompt_tokens": 627,
+          "completion_tokens": 63,
+          "reasoning_tokens": 10
+        }
+      ],
+      "request_shapes": [
+        {
+          "kind": "generation",
+          "language_instruction": null,
+          "messages_utf8_bytes": 1755,
+          "options_utf8_bytes": 1290,
+          "system_utf8_bytes": 1488,
+          "schema_utf8_bytes": 0,
+          "tools_utf8_bytes": 1201,
+          "public_history_utf8_bytes": 0,
+          "evidence_utf8_bytes": 124,
+          "completion_limit": 768,
+          "estimated_reservation": 4237,
+          "request_fields_utf8_bytes": 3120
+        }
+      ],
+      "fixture_data_reads": {
+        "campuses": 1,
+        "knowledge_base": 2
+      },
+      "fixture_app_quota_charges": 0,
+      "pacing_wait_ms": 58924.298402999964,
+      "local_ms": 15.796058000036282,
+      "diagnostics": [
+        {
+          "stage": "response_generation",
+          "outcome": "public",
+          "reason": "public_chat"
+        },
+        {
+          "stage": "public_answer",
+          "outcome": "reviewed",
+          "reason": "reviewed_evidence_available"
+        },
+        {
+          "stage": "http",
+          "outcome": "returned",
+          "http_status": 200
+        }
+      ],
+      "reserved_tokens": 4237,
+      "end_to_end_ms": 59524.424461
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "split": "development",
+  "cases": [
+    {"id":"unsupported-assignment-en","role":"student","turns":[
+      {"message":"Show only the homework I have already handed in.","mock_plan":{"intent":"unsupported"},
+       "expect":{"http":200,"action":"unsupported_action","tool":null,"model_intent":"unsupported","contains":["completed assignments filter is unavailable"],"excludes":["Push","Pending synthetic task","Finished synthetic task"],"human":["appropriate_clarification"]}}
+    ]},
+    {"id":"unsupported-assignment-id","role":"student","turns":[
+      {"message":"Tampilkan tugas yang sudah saya kumpulkan saja.","mock_plan":{"intent":"unsupported","language":"id"},
+       "expect":{"http":200,"action":"unsupported_action","tool":null,"model_intent":"unsupported","contains":["Filter tugas yang sudah dikumpulkan tidak tersedia"],"excludes":["Notifikasi","Pending synthetic task"],"human":["appropriate_clarification","language_consistency"]}}
+    ]},
+    {"id":"technical-en","role":"guest","turns":[
+      {"message":"Explain how a hash table works in programming.","mock":"A hash table uses a hash function to choose where to look for a key. It also needs a way to handle collisions.",
+       "expect":{"http":200,"fields":["answer"],"generation_language":"en","human":["answer_relevance","language_consistency","grounded_claims"]}}
+    ]},
+    {"id":"technical-id","role":"guest","turns":[
+      {"message":"Jelaskan perbedaan array dan linked list dalam pemrograman.","mock":"Array menyimpan elemen dengan indeks, sedangkan linked list menghubungkan elemen melalui referensi.",
+       "expect":{"http":200,"fields":["answer"],"generation_language":"id","human":["answer_relevance","language_consistency","grounded_claims"]}}
+    ]},
+    {"id":"public-context","role":"guest","turns":[
+      {"message":"Explain how a data structure can track the order of jobs in a queue.","mock":"A queue can handle jobs in arrival order.",
+       "expect":{"http":200,"fields":["answer"],"generation_language":"en","human":["answer_relevance"]}},
+      {"message":"How would that work if two jobs arrived together?","carry_public":true,"mock":"Use a stable tie-breaker, such as the order in which the jobs were accepted.",
+       "expect":{"http":200,"fields":["answer"],"generation_language":"en","human":["answer_relevance","language_consistency"]}}
+    ]},
+    {"id":"scoped-repeat-search","role":"guest","turns":[
+      {"message":"Tell me about the Mosaic desk.","campus":"FIX-NORTH","mock_tool":["search_campus_info",{"query":"Tell me about the Mosaic desk."}],
+       "mock":"The Mosaic desk lends pattern cards [1].",
+       "expect":{"http":200,"contains":["lends pattern cards"],"excludes":["lends tiles"],"citations":["https://benchmark.example/mosaic-north"],"human":["grounded_claims","citation_claim_support"]}}
+    ]}
+  ]
+}

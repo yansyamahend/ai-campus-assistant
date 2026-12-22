@@ -1,0 +1,103 @@
+{
+  "mode": "offline",
+  "request_size": {
+    "format": "campus_semantic_plan_v3",
+    "system_utf8_bytes": 2386,
+    "schema_json_bytes": 751,
+    "request_body_bytes": 3504,
+    "reserved_tokens": 4599,
+    "completion_cap": 640
+  },
+  "reserved_requests": 1,
+  "reserved_tokens": 4599,
+  "observed_provider_attempts": 0,
+  "provider_usage": {
+    "prompt_tokens": {
+      "total": 0,
+      "measured_attempts": 0
+    },
+    "completion_tokens": {
+      "total": 0,
+      "measured_attempts": 0
+    },
+    "reasoning_tokens": {
+      "total": 0,
+      "measured_attempts": 0
+    }
+  },
+  "probes": [
+    {
+      "probe": "basic",
+      "outcome": "unmeasured",
+      "reason": "provider_disabled"
+    },
+    {
+      "probe": "minimal_structured",
+      "outcome": "unmeasured",
+      "reason": "provider_disabled"
+    },
+    {
+      "probe": "planner_before_validation",
+      "outcome": "unmeasured",
+      "reason": "provider_disabled"
+    },
+    {
+      "probe": "backend_validation",
+      "input": "scripted_control",
+      "outcome": "passed",
+      "diagnostics": [
+        {
+          "stage": "parse",
+          "outcome": "passed"
+        },
+        {
+          "stage": "schema",
+          "outcome": "passed",
+          "intent": "academic_read",
+          "tool": "get_my_grades"
+        },
+        {
+          "stage": "backend_validation",
+          "outcome": "passed",
+          "intent": "academic_read",
+          "tool": "get_my_grades"
+        }
+      ]
+    },
+    {
+      "probe": "dispatch_execution",
+      "outcome": "passed",
+      "diagnostics": [
+        {
+          "stage": "dispatch",
+          "outcome": "started",
+          "tool": "find_classroom"
+        },
+        {
+          "stage": "dispatch",
+          "outcome": "executed",
+          "tool": "find_classroom"
+        },
+        {
+          "stage": "lookup",
+          "outcome": "found",
+          "tool": "find_classroom"
+        }
+      ]
+    },
+    {
+      "probe": "flask_classroom",
+      "outcome": "unmeasured",
+      "failure_phase": "unmeasured",
+      "reason": "provider_disabled",
+      "diagnostics": []
+    },
+    {
+      "probe": "flask_education",
+      "outcome": "unmeasured",
+      "failure_phase": "unmeasured",
+      "reason": "provider_disabled",
+      "diagnostics": []
+    }
+  ]
+}

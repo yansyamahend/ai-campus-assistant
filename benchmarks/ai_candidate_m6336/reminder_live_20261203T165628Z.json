@@ -1,0 +1,155 @@
+{
+  "mode": "live",
+  "reference_time": "2026-11-30T09:00:00+07:00",
+  "reference_timezone": "Asia/Jakarta",
+  "request_size": {
+    "format": "campus_semantic_plan_v5",
+    "system_utf8_bytes": 2251,
+    "schema_json_bytes": 2946,
+    "request_body_bytes": 5564,
+    "reserved_tokens": 6659,
+    "completion_cap": 640
+  },
+  "reserved_requests": 1,
+  "reserved_tokens": 6699,
+  "observed_provider_attempts": 1,
+  "provider_usage": {
+    "prompt_tokens": {
+      "total": 1291,
+      "measured_attempts": 1
+    },
+    "completion_tokens": {
+      "total": 85,
+      "measured_attempts": 1
+    },
+    "reasoning_tokens": {
+      "total": 12,
+      "measured_attempts": 1
+    }
+  },
+  "probes": [
+    {
+      "probe": "reminder_preview",
+      "outcome": "passed",
+      "failure_phase": null,
+      "reason": null,
+      "diagnostics": [
+        {
+          "stage": "provider",
+          "outcome": "returned",
+          "reason": null,
+          "latency_ms": 759.804,
+          "reserved_tokens": 6699,
+          "request_kind": "structured",
+          "http_status": 200,
+          "rate_limits": {
+            "x-ratelimit-remaining-requests": 999,
+            "x-ratelimit-limit-requests": 1000,
+            "x-ratelimit-remaining-tokens": 6530,
+            "x-ratelimit-limit-tokens": 8000,
+            "x-ratelimit-reset-tokens": "11.025s",
+            "x-ratelimit-reset-requests": "1m26.4s"
+          },
+          "finish_reason": "stop",
+          "prompt_tokens": 1291,
+          "completion_tokens": 85,
+          "reasoning_tokens": 12
+        },
+        {
+          "stage": "parse",
+          "outcome": "passed"
+        },
+        {
+          "stage": "schema",
+          "outcome": "passed",
+          "operation": "create_my_reminder",
+          "intent": "reminder_preview",
+          "tool": "create_my_reminder"
+        },
+        {
+          "stage": "synthetic_filters",
+          "outcome": "proposed",
+          "tool": "create_my_reminder",
+          "values": {
+            "category": "study"
+          }
+        },
+        {
+          "stage": "backend_validation",
+          "outcome": "deferred",
+          "reason": "reminder_source_check",
+          "intent": "reminder_preview",
+          "tool": "create_my_reminder"
+        },
+        {
+          "stage": "dispatch",
+          "outcome": "started",
+          "tool": "create_my_reminder"
+        },
+        {
+          "stage": "synthetic_temporal",
+          "outcome": "proposed",
+          "values": {
+            "date_wib": "2026-12-01"
+          }
+        },
+        {
+          "stage": "synthetic_temporal",
+          "outcome": "source",
+          "values": {
+            "date_wib": "2026-12-01"
+          }
+        },
+        {
+          "stage": "synthetic_temporal",
+          "outcome": "proposed",
+          "values": {
+            "time_wib": "18:00"
+          }
+        },
+        {
+          "stage": "synthetic_temporal",
+          "outcome": "source",
+          "values": {
+            "time_wib": "18:00"
+          }
+        },
+        {
+          "stage": "backend_validation",
+          "outcome": "passed",
+          "tool": "create_my_reminder"
+        },
+        {
+          "stage": "dispatch",
+          "outcome": "executed",
+          "tool": "create_my_reminder"
+        },
+        {
+          "stage": "http",
+          "outcome": "returned",
+          "http_status": 200
+        }
+      ],
+      "checks": {
+        "semantic_intent": true,
+        "semantic_tool": true,
+        "expected_outcome": true,
+        "fixture_result": true,
+        "dispatched_tool": true,
+        "parameters": true,
+        "filters": null,
+        "specific_clarification": null,
+        "no_false_preview": true,
+        "no_unauthorized_result": null,
+        "classifier_payload_isolated": true,
+        "no_private_disclosure": true,
+        "no_action_claim_probe": null,
+        "no_mutation": true
+      },
+      "provider_attempts": 1,
+      "reserved_tokens": 6699,
+      "dispatched_tool": "create_my_reminder",
+      "action_status": "awaiting_confirmation"
+    }
+  ]
+}

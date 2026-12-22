@@ -1,0 +1,157 @@
+{% extends "base.html" %}
+
+{% block container_class %}{% if history_available %} history-container{% endif %}{% endblock %}
+
+{% block scripts %}
+  {% if not unavailable or academic_available %}
+    <script src="{{ url_for('static', filename='chat.js') }}" defer></script>
+    <script src="{{ url_for('static', filename='reminder_confirmation.js') }}" defer></script>
+  {% endif %}
+{% endblock %}
+
+{% block content %}
+  {% if history_available %}
+    <div class="chat-layout">
+      <button class="btn btn-secondary history-toggle" id="history-toggle" type="button"
+              aria-expanded="false" aria-controls="chat-sidebar">Chat history</button>
+      <aside class="chat-sidebar" id="chat-sidebar" aria-label="Chat history">
+        <button class="btn" id="new-chat" type="button">New chat</button>
+        <h2>Conversations</h2>
+        <p id="history-status" role="status">Loading conversations…</p>
+        <ul id="history-list"></ul>
+        <button class="btn btn-secondary" id="history-more" type="button" hidden>Load more conversations</button>
+        <div id="history-actions" class="history-actions" hidden>
+          <button class="btn btn-secondary" id="rename-chat" type="button">Rename</button>
+          <button class="btn btn-secondary" id="delete-chat" type="button">Delete</button>
+        </div>
+        <form id="rename-form" hidden>
+          <label for="rename-title">Conversation title</label>
+          <input class="form-control" id="rename-title" maxlength="120" autocomplete="off" required>
+          <button class="btn" type="submit">Save title</button>
+          <button class="btn btn-secondary" id="cancel-rename" type="button">Cancel</button>
+        </form>
+        <div class="history-account">
+          <p>{{ g.profile.full_name }}</p>
+          <form method="post" action="{{ url_for('auth.logout') }}" data-sign-out>
+            <input type="hidden" name="csrf_token" value="{{ csrf_token }}">
+            <button class="btn btn-secondary" type="submit">Sign out</button>
+          </form>
+        </div>
+      </aside>
+  {% endif %}
+  <section class="chat" aria-label="Campus AI chat">
+    <header class="chat-heading">
+      <div>
+        <h1>Campus AI</h1>
+        <p>Independent research prototype for Telkom University students.</p>
+      </div>
+      {% if show_demo_entry and not demo_mode %}
+        <form method="post" action="{{ url_for('main.enter_demo') }}">
+          <input type="hidden" name="csrf_token" value="{{ csrf_token }}">
+          <button class="btn btn-secondary" type="submit">Try Interactive Demo</button>
+        </form>
+      {% endif %}
+    </header>
+    {% if demo_mode %}
+      <section class="demo-banner" aria-labelledby="demo-label">
+        <div>
+          <p>All academic data in this demo is fictional.</p>
+          <p>Simulated time <time datetime="{{ demo_reference.isoformat() }}">{{ demo_reference.strftime('%Y-%m-%d %H:%M WIB') }}</time></p>
+        </div>
+        <form id="exit-demo" method="post" action="{{ url_for('main.exit_demo') }}">
+          <input type="hidden" name="csrf_token" value="{{ csrf_token }}">
+          <button class="btn btn-secondary" type="submit">Exit Demo</button>
+        </form>
+      </section>
+    {% endif %}
+    {% if g.profile and not history_available %}
+      <form method="post" action="{{ url_for('auth.logout') }}" data-sign-out>
+        <input type="hidden" name="csrf_token" value="{{ csrf_token }}">
+        <button class="btn btn-secondary" type="submit">Sign out</button>
+      </form>
+    {% endif %}
+    {% if unavailable %}
+      <p role="status">{{ unavailable }}</p>
+    {% endif %}
+    {% if not unavailable or academic_available %}
+      {% if history_available %}
+        <h2 class="conversation-title" id="conversation-title" tabindex="-1">New conversation</h2>
+        <button class="btn btn-secondary" id="messages-more" type="button" hidden>Load earlier messages</button>
+      {% else %}
+        <div class="chat-toolbar">
+          {% if not demo_mode %}<span>{{ 'Signed in' if g.profile else 'Guest chat' }}</span>{% endif %}
+          <button class="btn btn-secondary" id="new-chat" type="button">New chat</button>
+        </div>
+      {% endif %}
+      <div id="chat-messages" class="chat-messages" role="log" aria-label="Chat messages"
+           aria-live="polite" tabindex="0"></div>
+      <p class="chat-empty">Ask a question to start the conversation.</p>
+      <p id="chat-status" role="status"></p>
+      <p id="chat-error" class="alert" role="alert" hidden></p>
+      {% if academic_available %}
+        <details class="academic-menu"{% if demo_mode %} open{% endif %}>
+          <summary>{{ 'Demo academic records' if demo_mode else 'My academic records' }}</summary>
+          <div id="academic-actions" class="academic-actions" role="group" aria-label="Academic quick actions">
+            <button class="btn btn-secondary" id="show-profile" type="button" data-academic-tool="get_my_profile" disabled>My academic profile</button>
+            <button class="btn btn-secondary" id="show-grades" type="button" data-academic-tool="get_my_grades" disabled>My grades</button>
+            <button class="btn btn-secondary" type="button" data-academic-tool="get_my_gpa" disabled>GPA (IPK)</button>
+            <button class="btn btn-secondary" type="button" data-academic-tool="get_my_assignments" disabled>Assignments</button>
+            <button class="btn btn-secondary" type="button" data-academic-tool="get_my_achievements" disabled>Achievements and TAK</button>
+            <button class="btn btn-secondary" type="button" data-academic-tool="get_my_schedule" disabled>Class schedule</button>
+            <button class="btn btn-secondary" type="button" data-academic-tool="get_my_exams" disabled>Upcoming exams</button>
+          </div>
+        </details>
+      {% endif %}
+      {% if demo_mode %}
+        <div class="demo-prompts" role="group" aria-labelledby="demo-prompts-label">
+          <p id="demo-prompts-label">Example questions</p>
+          <button class="btn btn-secondary" type="button" data-demo-prompt disabled>Show my assignments due tomorrow.</button>
+          <button class="btn btn-secondary" type="button" lang="id" data-demo-prompt disabled>Hari ini masuk jam berapa?</button>
+          <button class="btn btn-secondary" type="button" lang="id" data-demo-prompt disabled>Kapan UAS saya?</button>
+        </div>
+      {% endif %}
+      <form id="chat-form" action="{{ url_for('chat.post_chat') }}" method="post"
+            data-reminder-confirm-url="{{ url_for('reminders.create') }}"
+            data-reminder-list-url="{{ url_for('reminders.index') }}"
+            {% if demo_mode %}data-demo="true"{% endif %}
+            {% if history_available %}data-history-url="{{ url_for('history.list_conversations') }}"{% endif %}>
+        <input type="hidden" name="csrf_token" value="{{ csrf_token }}">
+        <label for="chat-input">Message</label>
+        <textarea class="form-control" id="chat-input" rows="3" maxlength="2000"
+                  placeholder="Ask about campus or student life" autocomplete="off"
+                  aria-describedby="chat-hint chat-privacy" required></textarea>
+        <div class="chat-actions">
+          <small id="chat-hint">Enter to send. Shift+Enter for a new line.</small>
+          <button class="btn" id="send-chat" type="submit" disabled>Send</button>
+        </div>
+        <small id="chat-privacy">Public chat text may be sent to Groq.
+          {% if demo_mode %}Use the demo academic menu for fictional records and keep personal data out of the composer.
+          {% else %}Students can use the academic menu for their own records and leave student numbers, grades, and other personal data out of chat messages.{% endif %}
+          {% if history_available %}Public messages are saved in this conversation. History saves academic lookup markers.
+            Saved reminder requests and summaries stay out of Groq. Use My academic records for current results.{% endif %}</small>
+        <details>
+          <summary>Filter by campus</summary>
+          <label for="chat-campus">Campus name or code (optional)</label>
+          <input class="form-control" id="chat-campus" type="text" maxlength="100" autocomplete="off">
+        </details>
+        {% if intent_settings %}
+          <fieldset id="intent-settings" lang="id" data-url="{{ url_for('chat.interpretation_consent') }}"
+                    data-enabled="{{ 'true' if g.profile.intent_consent else 'false' }}"
+                    aria-describedby="intent-privacy">
+            <legend>Interpretasi pesan pribadi</legend>
+            <p id="intent-privacy">Jika diizinkan, hanya teks pesan saat ini yang memenuhi syarat yang dapat
+              dikirim ke Groq. Data akademik, riwayat percakapan pribadi, dan pengingat tersimpan tetap di
+              Campus AI. Menyimpan pengingat tetap memerlukan konfirmasi tersendiri.</p>
+            <button type="button" data-intent-choice="true" class="btn btn-secondary"
+                    aria-pressed="{{ 'true' if g.profile.intent_consent else 'false' }}">Izinkan interpretasi AI untuk sesi login ini</button>
+            <button type="button" data-intent-choice="false" class="btn btn-secondary"
+                    aria-pressed="{{ 'false' if g.profile.intent_consent else 'true' }}">Gunakan pemrosesan lokal saja</button>
+            <p id="intent-status" role="status">{{ 'Interpretasi AI aktif.' if g.profile.intent_consent else 'Pemrosesan lokal aktif.' }}</p>
+          </fieldset>
+        {% endif %}
+      </form>
+      <noscript><p>Enable JavaScript to use chat.</p></noscript>
+    {% endif %}
+  </section>
+  {% if history_available %}</div>{% endif %}
+{% endblock %}

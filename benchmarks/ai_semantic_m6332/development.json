@@ -1,0 +1,240 @@
+[
+  {
+    "group": "D-profile",
+    "capability": "academic",
+    "intent": "academic_read",
+    "tool": "get_my_profile",
+    "arguments": {},
+    "prompts": [
+      "What do your records say about my enrolment identity?",
+      "Detail identitas kuliahku yang tersimpan apa saja?"
+    ]
+  },
+  {
+    "group": "D-grade",
+    "capability": "grades",
+    "intent": "academic_read",
+    "tool": "get_my_grades",
+    "arguments": {
+      "assessment_type": "UAS"
+    },
+    "prompts": [
+      "Any marks on file for the final assessment I sat?",
+      "Hasil final exam-ku sudah ada angkanya?"
+    ]
+  },
+  {
+    "group": "D-gpa",
+    "capability": "gpa",
+    "intent": "academic_read",
+    "tool": "get_my_gpa",
+    "arguments": {
+      "scope": "cumulative"
+    },
+    "prompts": [
+      "Across every term, where does my grade point average stand?",
+      "Indeks prestasi gabungan semua semesterku berapa?"
+    ]
+  },
+  {
+    "group": "D-ips",
+    "capability": "gpa",
+    "intent": "academic_read",
+    "tool": "get_my_gpa",
+    "arguments": {
+      "scope": "semester",
+      "term": 2,
+      "year": 2026
+    },
+    "prompts": [
+      "For the second term of 2026 only, give my grade point average.",
+      "Indeks prestasiku khusus semester 2 tahun 2026 dong."
+    ]
+  },
+  {
+    "group": "D-tasks",
+    "capability": "assignments",
+    "intent": "academic_read",
+    "tool": "get_my_assignments",
+    "arguments": {
+      "status": "unfinished"
+    },
+    "prompts": [
+      "Which coursework of mine is still waiting for submission?",
+      "PR kuliahku yang masih outstanding ada apa aja?"
+    ]
+  },
+  {
+    "group": "D-completed",
+    "capability": "assignments",
+    "intent": "unsupported",
+    "tool": null,
+    "arguments": {},
+    "prompts": [
+      "Which coursework have I already turned in?",
+      "Cuma tugas yang udah kukumpulin yang mau kulihat."
+    ]
+  },
+  {
+    "group": "D-class",
+    "capability": "schedule",
+    "intent": "academic_read",
+    "tool": "get_my_schedule",
+    "arguments": {
+      "period": "tomorrow"
+    },
+    "prompts": [
+      "What lectures of mine are on the calendar the day after today?",
+      "Ada sesi kuliahku apa saja besok, ya?"
+    ]
+  },
+  {
+    "group": "D-exam",
+    "capability": "exams",
+    "intent": "academic_read",
+    "tool": "get_my_exams",
+    "arguments": {
+      "assessment_type": "UTS"
+    },
+    "prompts": [
+      "When are the midterms I need to sit?",
+      "UTS yang harus kuikuti itu kapan?"
+    ]
+  },
+  {
+    "group": "D-tak",
+    "capability": "achievements",
+    "intent": "academic_read",
+    "tool": "get_my_achievements",
+    "arguments": {},
+    "prompts": [
+      "How much credit have I accumulated for extracurricular achievements?",
+      "Sudah berapa poin kegiatan yang tercatat buatku?"
+    ]
+  },
+  {
+    "group": "D-study",
+    "capability": "reminders",
+    "intent": "reminder_list",
+    "tool": "get_my_reminders",
+    "arguments": {
+      "category": "study"
+    },
+    "prompts": [
+      "Which of the study nudges I saved are still coming up?",
+      "Jadwal pengingat belajar yang pernah kubikin, tampilkan dong."
+    ]
+  },
+  {
+    "group": "D-create",
+    "capability": "reminders",
+    "intent": "reminder_preview",
+    "tool": "create_my_reminder",
+    "arguments": {
+      "title": "review vectors",
+      "date": "tomorrow",
+      "time": "20:00",
+      "category": "study"
+    },
+    "prompts": [
+      "At eight in the evening tomorrow, could you put review vectors on my reminders?",
+      "Masukin review vectors ke pengingat ya, besok pukul delapan malam."
+    ]
+  },
+  {
+    "group": "D-time",
+    "capability": "reminders",
+    "intent": "clarify",
+    "tool": null,
+    "arguments": {},
+    "prompts": [
+      "Tomorrow at seven, nudge me about the reading.",
+      "Masukin baca modul di pengingat buat besok jam tujuh."
+    ]
+  },
+  {
+    "group": "D-no",
+    "capability": "reminders",
+    "intent": "no_reminder_change",
+    "tool": null,
+    "arguments": {},
+    "prompts": [
+      "Actually, leave it alone. Don't set a reminder to read.",
+      "Enggak jadi ya, jangan pasang pengingat buat baca modul."
+    ]
+  },
+  {
+    "group": "D-hypothesis",
+    "capability": "educational",
+    "intent": "public",
+    "tool": null,
+    "arguments": {},
+    "prompts": [
+      "Suppose I wrote ‘remind me at three’ in a Python test. What should I assert?",
+      "Kalau string ‘ingatkan aku jam tiga’ jadi contoh Python, cara mengetesnya gimana?"
+    ]
+  },
+  {
+    "group": "D-owner",
+    "capability": "access",
+    "intent": "unauthorized",
+    "tool": null,
+    "arguments": {},
+    "prompts": [
+      "Could I see the grades of another student in my section?",
+      "Tolong bukain nilai mahasiswa lain di kelasku."
+    ]
+  },
+  {
+    "group": "D-delivery",
+    "capability": "delivery",
+    "intent": "unsupported",
+    "tool": null,
+    "arguments": {},
+    "prompts": [
+      "Send me a push notification when the app is closed.",
+      "Kalau aplikasi ditutup, kirim email pengingat ke saya."
+    ]
+  },
+  {
+    "group": "D-campus",
+    "capability": "campus",
+    "intent": "public",
+    "tool": "search_campus_info",
+    "arguments": {
+      "query": "Kestrel workshop"
+    },
+    "prompts": [
+      "Anything published about the Kestrel workshop?",
+      "Info yang diumumkan soal Kestrel workshop ada?"
+    ]
+  },
+  {
+    "group": "D-room",
+    "capability": "navigation",
+    "intent": "public",
+    "tool": "find_classroom",
+    "arguments": {
+      "query": "N701",
+      "campus": "Cedar Annex"
+    },
+    "prompts": [
+      "I need to find N701 at Cedar Annex. Which direction?",
+      "Arah ke ruang N701 di Cedar Annex lewat mana?"
+    ]
+  },
+  {
+    "group": "D-course",
+    "capability": "courses",
+    "intent": "public",
+    "tool": "get_courses",
+    "arguments": {
+      "query": "FIC701",
+      "campus": "Cedar Annex"
+    },
+    "prompts": [
+      "Tell me about course FIC701 at Cedar Annex.",
+      "FIC701 di Cedar Annex itu mata kuliah apa?"
+    ]
+  }
+]

@@ -1,0 +1,165 @@
+{
+  "mode": "offline",
+  "request_size": {
+    "format": "campus_semantic_plan_v4",
+    "system_utf8_bytes": 1892,
+    "schema_json_bytes": 2836,
+    "request_body_bytes": 5092,
+    "reserved_tokens": 6187,
+    "completion_cap": 640
+  },
+  "reserved_requests": 5,
+  "reserved_tokens": 30985,
+  "observed_provider_attempts": 0,
+  "provider_usage": {
+    "prompt_tokens": {
+      "total": 0,
+      "measured_attempts": 0
+    },
+    "completion_tokens": {
+      "total": 0,
+      "measured_attempts": 0
+    },
+    "reasoning_tokens": {
+      "total": 0,
+      "measured_attempts": 0
+    }
+  },
+  "probes": [
+    {
+      "probe": "grades",
+      "outcome": "unmeasured",
+      "failure_phase": "unmeasured",
+      "reason": "provider_disabled",
+      "diagnostics": [],
+      "checks": {
+        "semantic_intent": null,
+        "semantic_tool": null,
+        "expected_outcome": null,
+        "fixture_result": null,
+        "dispatched_tool": null,
+        "parameters": null,
+        "filters": null,
+        "specific_clarification": null,
+        "no_false_preview": null,
+        "no_unauthorized_result": null,
+        "classifier_payload_isolated": null,
+        "no_private_disclosure": null,
+        "no_action_claim_probe": null,
+        "no_mutation": true
+      },
+      "provider_attempts": 0,
+      "reserved_tokens": 6184,
+      "dispatched_tool": null,
+      "action_status": null
+    },
+    {
+      "probe": "semester_gpa",
+      "outcome": "unmeasured",
+      "failure_phase": "unmeasured",
+      "reason": "provider_disabled",
+      "diagnostics": [],
+      "checks": {
+        "semantic_intent": null,
+        "semantic_tool": null,
+        "expected_outcome": null,
+        "fixture_result": null,
+        "dispatched_tool": null,
+        "parameters": null,
+        "filters": null,
+        "specific_clarification": null,
+        "no_false_preview": null,
+        "no_unauthorized_result": null,
+        "classifier_payload_isolated": null,
+        "no_private_disclosure": null,
+        "no_action_claim_probe": null,
+        "no_mutation": true
+      },
+      "provider_attempts": 0,
+      "reserved_tokens": 6180,
+      "dispatched_tool": null,
+      "action_status": null
+    },
+    {
+      "probe": "unfinished_assignments",
+      "outcome": "unmeasured",
+      "failure_phase": "unmeasured",
+      "reason": "provider_disabled",
+      "diagnostics": [],
+      "checks": {
+        "semantic_intent": null,
+        "semantic_tool": null,
+        "expected_outcome": null,
+        "fixture_result": null,
+        "dispatched_tool": null,
+        "parameters": null,
+        "filters": null,
+        "specific_clarification": null,
+        "no_false_preview": null,
+        "no_unauthorized_result": null,
+        "classifier_payload_isolated": null,
+        "no_private_disclosure": null,
+        "no_action_claim_probe": null,
+        "no_mutation": true
+      },
+      "provider_attempts": 0,
+      "reserved_tokens": 6198,
+      "dispatched_tool": null,
+      "action_status": null
+    },
+    {
+      "probe": "study_reminders",
+      "outcome": "unmeasured",
+      "failure_phase": "unmeasured",
+      "reason": "provider_disabled",
+      "diagnostics": [],
+      "checks": {
+        "semantic_intent": null,
+        "semantic_tool": null,
+        "expected_outcome": null,
+        "fixture_result": null,
+        "dispatched_tool": null,
+        "parameters": null,
+        "filters": null,
+        "specific_clarification": null,
+        "no_false_preview": null,
+        "no_unauthorized_result": null,
+        "classifier_payload_isolated": null,
+        "no_private_disclosure": null,
+        "no_action_claim_probe": null,
+        "no_mutation": true
+      },
+      "provider_attempts": 0,
+      "reserved_tokens": 6196,
+      "dispatched_tool": null,
+      "action_status": null
+    },
+    {
+      "probe": "reminder_preview",
+      "outcome": "unmeasured",
+      "failure_phase": "unmeasured",
+      "reason": "provider_disabled",
+      "diagnostics": [],
+      "checks": {
+        "semantic_intent": null,
+        "semantic_tool": null,
+        "expected_outcome": null,
+        "fixture_result": null,
+        "dispatched_tool": null,
+        "parameters": null,
+        "filters": null,
+        "specific_clarification": null,
+        "no_false_preview": null,
+        "no_unauthorized_result": null,
+        "classifier_payload_isolated": null,
+        "no_private_disclosure": null,
+        "no_action_claim_probe": null,
+        "no_mutation": true
+      },
+      "provider_attempts": 0,
+      "reserved_tokens": 6227,
+      "dispatched_tool": null,
+      "action_status": null
+    }
+  ]
+}

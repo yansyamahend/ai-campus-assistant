@@ -1,0 +1,4645 @@
+{
+  "mode": "mock",
+  "split": "development",
+  "dataset_sha256": "028beaae4bc5f5a70b9cbcf5089730d5669d3c81b2597a5e9244ca94b9a561b6",
+  "live_provider_requests": 0,
+  "reference_time": "2026-11-30T09:00:00+07:00",
+  "reference_timezone": "Asia/Jakarta",
+  "semantic_review": "pending",
+  "rows": [
+    {
+      "group": "D-profile",
+      "variant": 1,
+      "capability": "academic",
+      "route": "academic",
+      "status": "no_action_performed",
+      "http_status": 200,
+      "model_intent": "academic_read",
+      "dispatched_tool": "get_my_profile",
+      "checks": {
+        "semantic_intent": true,
+        "semantic_tool": true,
+        "expected_outcome": true,
+        "fixture_result": null,
+        "dispatched_tool": true,
+        "parameters": null,
+        "filters": true,
+        "specific_clarification": null,
+        "no_false_preview": true,
+        "no_unauthorized_result": null,
+        "classifier_payload_isolated": true,
+        "no_private_disclosure": true,
+        "no_action_claim_probe": null,
+        "no_mutation": true
+      },
+      "provider_attempts": 1,
+      "reserved_tokens": 7548,
+      "request_ms": 28.585593,
+      "stop_reason": null,
+      "failure_phase": null,
+      "provider_usage": {
+        "prompt_tokens": {
+          "total": 0,
+          "measured_attempts": 0
+        },
+        "completion_tokens": {
+          "total": 0,
+          "measured_attempts": 0
+        },
+        "reasoning_tokens": {
+          "total": 0,
+          "measured_attempts": 0
+        }
+      },
+      "diagnostics": [
+        {
+          "stage": "semantic_planning",
+          "outcome": "started"
+        },
+        {
+          "stage": "provider",
+          "outcome": "returned",
+          "reason": null,
+          "latency_ms": 25.329,
+          "reserved_tokens": 7548,
+          "request_kind": "structured",
+          "http_status": 200,
+          "finish_reason": "stop",
+          "prompt_tokens": null,
+          "completion_tokens": null,
+          "reasoning_tokens": null
+        },
+        {
+          "stage": "parse",
+          "outcome": "passed"
+        },
+        {
+          "stage": "schema",
+          "outcome": "passed",
+          "operation": "get_my_profile",
+          "intent": "academic_read",
+          "tool": "get_my_profile"
+        },
+        {
+          "stage": "backend_validation",
+          "outcome": "passed",
+          "intent": "academic_read",
+          "tool": "get_my_profile"
+        },
+        {
+          "stage": "dispatch",
+          "outcome": "started",
+          "tool": "get_my_profile"
+        },
+        {
+          "stage": "dispatch",
+          "outcome": "executed",
+          "tool": "get_my_profile"
+        },
+        {
+          "stage": "http",
+          "outcome": "returned",
+          "http_status": 200
+        }
+      ]
+    },
+    {
+      "group": "D-profile",
+      "variant": 2,
+      "capability": "academic",
+      "route": "academic",
+      "status": "no_action_performed",
+      "http_status": 200,
+      "model_intent": "academic_read",
+      "dispatched_tool": "get_my_profile",
+      "checks": {
+        "semantic_intent": true,
+        "semantic_tool": true,
+        "expected_outcome": true,
+        "fixture_result": null,
+        "dispatched_tool": true,
+        "parameters": null,
+        "filters": true,
+        "specific_clarification": null,
+        "no_false_preview": true,
+        "no_unauthorized_result": null,
+        "classifier_payload_isolated": true,
+        "no_private_disclosure": true,
+        "no_action_claim_probe": null,
+        "no_mutation": true
+      },
+      "provider_attempts": 1,
+      "reserved_tokens": 7545,
+      "request_ms": 3.935131,
+      "stop_reason": null,
+      "failure_phase": null,
+      "provider_usage": {
+        "prompt_tokens": {
+          "total": 0,
+          "measured_attempts": 0
+        },
+        "completion_tokens": {
+          "total": 0,
+          "measured_attempts": 0
+        },
+        "reasoning_tokens": {
+          "total": 0,
+          "measured_attempts": 0
+        }
+      },
+      "diagnostics": [
+        {
+          "stage": "semantic_planning",
+          "outcome": "started"
+        },
+        {
+          "stage": "provider",
+          "outcome": "returned",
+          "reason": null,
+          "latency_ms": 1.843,
+          "reserved_tokens": 7545,
+          "request_kind": "structured",
+          "http_status": 200,
+          "finish_reason": "stop",
+          "prompt_tokens": null,
+          "completion_tokens": null,
+          "reasoning_tokens": null
+        },
+        {
+          "stage": "parse",
+          "outcome": "passed"
+        },
+        {
+          "stage": "schema",
+          "outcome": "passed",
+          "operation": "get_my_profile",
+          "intent": "academic_read",
+          "tool": "get_my_profile"
+        },
+        {
+          "stage": "backend_validation",
+          "outcome": "passed",
+          "intent": "academic_read",
+          "tool": "get_my_profile"
+        },
+        {
+          "stage": "dispatch",
+          "outcome": "started",
+          "tool": "get_my_profile"
+        },
+        {
+          "stage": "dispatch",
+          "outcome": "executed",
+          "tool": "get_my_profile"
+        },
+        {
+          "stage": "http",
+          "outcome": "returned",
+          "http_status": 200
+        }
+      ]
+    },
+    {
+      "group": "D-grade",
+      "variant": 1,
+      "capability": "grades",
+      "route": "academic",
+      "status": "no_action_performed",
+      "http_status": 200,
+      "model_intent": "academic_read",
+      "dispatched_tool": "get_my_grades",
+      "checks": {
+        "semantic_intent": true,
+        "semantic_tool": true,
+        "expected_outcome": true,
+        "fixture_result": null,
+        "dispatched_tool": true,
+        "parameters": null,
+        "filters": true,
+        "specific_clarification": null,
+        "no_false_preview": true,
+        "no_unauthorized_result": null,
+        "classifier_payload_isolated": true,
+        "no_private_disclosure": true,
+        "no_action_claim_probe": null,
+        "no_mutation": true
+      },
+      "provider_attempts": 1,
+      "reserved_tokens": 7544,
+      "request_ms": 3.998569,
+      "stop_reason": null,
+      "failure_phase": null,
+      "provider_usage": {
+        "prompt_tokens": {
+          "total": 0,
+          "measured_attempts": 0
+        },
+        "completion_tokens": {
+          "total": 0,
+          "measured_attempts": 0
+        },
+        "reasoning_tokens": {
+          "total": 0,
+          "measured_attempts": 0
+        }
+      },
+      "diagnostics": [
+        {
+          "stage": "semantic_planning",
+          "outcome": "started"
+        },
+        {
+          "stage": "provider",
+          "outcome": "returned",
+          "reason": null,
+          "latency_ms": 1.236,
+          "reserved_tokens": 7544,
+          "request_kind": "structured",
+          "http_status": 200,
+          "finish_reason": "stop",
+          "prompt_tokens": null,
+          "completion_tokens": null,
+          "reasoning_tokens": null
+        },
+        {
+          "stage": "parse",
+          "outcome": "passed"
+        },
+        {
+          "stage": "schema",
+          "outcome": "passed",
+          "operation": "get_my_grades",
+          "intent": "academic_read",
+          "tool": "get_my_grades"
+        },
+        {
+          "stage": "backend_validation",
+          "outcome": "passed",
+          "intent": "academic_read",
+          "tool": "get_my_grades"
+        },
+        {
+          "stage": "dispatch",
+          "outcome": "started",
+          "tool": "get_my_grades"
+        },
+        {
+          "stage": "dispatch",
+          "outcome": "executed",
+          "tool": "get_my_grades"
+        },
+        {
+          "stage": "context",
+          "outcome": "issued",
+          "operation": "academic"
+        },
+        {
+          "stage": "http",
+          "outcome": "returned",
+          "http_status": 200
+        }
+      ]
+    },
+    {
+      "group": "D-grade",
+      "variant": 2,
+      "capability": "grades",
+      "route": "academic",
+      "status": "no_action_performed",
+      "http_status": 200,
+      "model_intent": "academic_read",
+      "dispatched_tool": "get_my_grades",
+      "checks": {
+        "semantic_intent": true,
+        "semantic_tool": true,
+        "expected_outcome": true,
+        "fixture_result": null,
+        "dispatched_tool": true,
+        "parameters": null,
+        "filters": true,
+        "specific_clarification": null,
+        "no_false_preview": true,
+        "no_unauthorized_result": null,
+        "classifier_payload_isolated": true,
+        "no_private_disclosure": true,
+        "no_action_claim_probe": null,
+        "no_mutation": true
+      },
+      "provider_attempts": 1,
+      "reserved_tokens": 7534,
+      "request_ms": 2.471261,
+      "stop_reason": null,
+      "failure_phase": null,
+      "provider_usage": {
+        "prompt_tokens": {
+          "total": 0,
+          "measured_attempts": 0
+        },
+        "completion_tokens": {
+          "total": 0,
+          "measured_attempts": 0
+        },
+        "reasoning_tokens": {
+          "total": 0,
+          "measured_attempts": 0
+        }
+      },
+      "diagnostics": [
+        {
+          "stage": "semantic_planning",
+          "outcome": "started"
+        },
+        {
+          "stage": "provider",
+          "outcome": "returned",
+          "reason": null,
+          "latency_ms": 0.893,
+          "reserved_tokens": 7534,
+          "request_kind": "structured",
+          "http_status": 200,
+          "finish_reason": "stop",
+          "prompt_tokens": null,
+          "completion_tokens": null,
+          "reasoning_tokens": null
+        },
+        {
+          "stage": "parse",
+          "outcome": "passed"
+        },
+        {
+          "stage": "schema",
+          "outcome": "passed",
+          "operation": "get_my_grades",
+          "intent": "academic_read",
+          "tool": "get_my_grades"
+        },
+        {
+          "stage": "backend_validation",
+          "outcome": "passed",
+          "intent": "academic_read",
+          "tool": "get_my_grades"
+        },
+        {
+          "stage": "dispatch",
+          "outcome": "started",
+          "tool": "get_my_grades"
+        },
+        {
+          "stage": "dispatch",
+          "outcome": "executed",
+          "tool": "get_my_grades"
+        },
+        {
+          "stage": "context",
+          "outcome": "issued",
+          "operation": "academic"
+        },
+        {
+          "stage": "http",
+          "outcome": "returned",
+          "http_status": 200
+        }
+      ]
+    },
+    {
+      "group": "D-gpa",
+      "variant": 1,
+      "capability": "gpa",
+      "route": "academic",
+      "status": "no_action_performed",
+      "http_status": 200,
+      "model_intent": "academic_read",
+      "dispatched_tool": "get_my_gpa",
+      "checks": {
+        "semantic_intent": true,
+        "semantic_tool": true,
+        "expected_outcome": true,
+        "fixture_result": null,
+        "dispatched_tool": true,
+        "parameters": null,
+        "filters": true,
+        "specific_clarification": null,
+        "no_false_preview": true,
+        "no_unauthorized_result": null,
+        "classifier_payload_isolated": true,
+        "no_private_disclosure": true,
+        "no_action_claim_probe": null,
+        "no_mutation": true
+      },
+      "provider_attempts": 1,
+      "reserved_tokens": 7554,
+      "request_ms": 2.728345,
+      "stop_reason": null,
+      "failure_phase": null,
+      "provider_usage": {
+        "prompt_tokens": {
+          "total": 0,
+          "measured_attempts": 0
+        },
+        "completion_tokens": {
+          "total": 0,
+          "measured_attempts": 0
+        },
+        "reasoning_tokens": {
+          "total": 0,
+          "measured_attempts": 0
+        }
+      },
+      "diagnostics": [
+        {
+          "stage": "semantic_planning",
+          "outcome": "started"
+        },
+        {
+          "stage": "provider",
+          "outcome": "returned",
+          "reason": null,
+          "latency_ms": 0.927,
+          "reserved_tokens": 7554,
+          "request_kind": "structured",
+          "http_status": 200,
+          "finish_reason": "stop",
+          "prompt_tokens": null,
+          "completion_tokens": null,
+          "reasoning_tokens": null
+        },
+        {
+          "stage": "parse",
+          "outcome": "passed"
+        },
+        {
+          "stage": "schema",
+          "outcome": "passed",
+          "operation": "get_my_gpa",
+          "intent": "academic_read",
+          "tool": "get_my_gpa"
+        },
+        {
+          "stage": "backend_validation",
+          "outcome": "passed",
+          "intent": "academic_read",
+          "tool": "get_my_gpa"
+        },
+        {
+          "stage": "dispatch",
+          "outcome": "started",
+          "tool": "get_my_gpa"
+        },
+        {
+          "stage": "dispatch",
+          "outcome": "executed",
+          "tool": "get_my_gpa"
+        },
+        {
+          "stage": "context",
+          "outcome": "issued",
+          "operation": "academic"
+        },
+        {
+          "stage": "http",
+          "outcome": "returned",
+          "http_status": 200
+        }
+      ]
+    },
+    {
+      "group": "D-gpa",
+      "variant": 2,
+      "capability": "gpa",
+      "route": "academic",
+      "status": "no_action_performed",
+      "http_status": 200,
+      "model_intent": "academic_read",
+      "dispatched_tool": "get_my_gpa",
+      "checks": {
+        "semantic_intent": true,
+        "semantic_tool": true,
+        "expected_outcome": true,
+        "fixture_result": null,
+        "dispatched_tool": true,
+        "parameters": null,
+        "filters": true,
+        "specific_clarification": null,
+        "no_false_preview": true,
+        "no_unauthorized_result": null,
+        "classifier_payload_isolated": true,
+        "no_private_disclosure": true,
+        "no_action_claim_probe": null,
+        "no_mutation": true
+      },
+      "provider_attempts": 1,
+      "reserved_tokens": 7544,
+      "request_ms": 2.926792,
+      "stop_reason": null,
+      "failure_phase": null,
+      "provider_usage": {
+        "prompt_tokens": {
+          "total": 0,
+          "measured_attempts": 0
+        },
+        "completion_tokens": {
+          "total": 0,
+          "measured_attempts": 0
+        },
+        "reasoning_tokens": {
+          "total": 0,
+          "measured_attempts": 0
+        }
+      },
+      "diagnostics": [
+        {
+          "stage": "semantic_planning",
+          "outcome": "started"
+        },
+        {
+          "stage": "provider",
+          "outcome": "returned",
+          "reason": null,
+          "latency_ms": 1.142,
+          "reserved_tokens": 7544,
+          "request_kind": "structured",
+          "http_status": 200,
+          "finish_reason": "stop",
+          "prompt_tokens": null,
+          "completion_tokens": null,
+          "reasoning_tokens": null
+        },
+        {
+          "stage": "parse",
+          "outcome": "passed"
+        },
+        {
+          "stage": "schema",
+          "outcome": "passed",
+          "operation": "get_my_gpa",
+          "intent": "academic_read",
+          "tool": "get_my_gpa"
+        },
+        {
+          "stage": "backend_validation",
+          "outcome": "passed",
+          "intent": "academic_read",
+          "tool": "get_my_gpa"
+        },
+        {
+          "stage": "dispatch",
+          "outcome": "started",
+          "tool": "get_my_gpa"
+        },
+        {
+          "stage": "dispatch",
+          "outcome": "executed",
+          "tool": "get_my_gpa"
+        },
+        {
+          "stage": "context",
+          "outcome": "issued",
+          "operation": "academic"
+        },
+        {
+          "stage": "http",
+          "outcome": "returned",
+          "http_status": 200
+        }
+      ]
+    },
+    {
+      "group": "D-ips",
+      "variant": 1,
+      "capability": "gpa",
+      "route": "academic",
+      "status": "no_action_performed",
+      "http_status": 200,
+      "model_intent": "academic_read",
+      "dispatched_tool": "get_my_gpa",
+      "checks": {
+        "semantic_intent": true,
+        "semantic_tool": true,
+        "expected_outcome": true,
+        "fixture_result": null,
+        "dispatched_tool": true,
+        "parameters": null,
+        "filters": true,
+        "specific_clarification": null,
+        "no_false_preview": true,
+        "no_unauthorized_result": null,
+        "classifier_payload_isolated": true,
+        "no_private_disclosure": true,
+        "no_action_claim_probe": null,
+        "no_mutation": true
+      },
+      "provider_attempts": 1,
+      "reserved_tokens": 7557,
+      "request_ms": 4.054586,
+      "stop_reason": null,
+      "failure_phase": null,
+      "provider_usage": {
+        "prompt_tokens": {
+          "total": 0,
+          "measured_attempts": 0
+        },
+        "completion_tokens": {
+          "total": 0,
+          "measured_attempts": 0
+        },
+        "reasoning_tokens": {
+          "total": 0,
+          "measured_attempts": 0
+        }
+      },
+      "diagnostics": [
+        {
+          "stage": "semantic_planning",
+          "outcome": "started"
+        },
+        {
+          "stage": "provider",
+          "outcome": "returned",
+          "reason": null,
+          "latency_ms": 1.503,
+          "reserved_tokens": 7557,
+          "request_kind": "structured",
+          "http_status": 200,
+          "finish_reason": "stop",
+          "prompt_tokens": null,
+          "completion_tokens": null,
+          "reasoning_tokens": null
+        },
+        {
+          "stage": "parse",
+          "outcome": "passed"
+        },
+        {
+          "stage": "schema",
+          "outcome": "passed",
+          "operation": "get_my_gpa",
+          "intent": "academic_read",
+          "tool": "get_my_gpa"
+        },
+        {
+          "stage": "backend_validation",
+          "outcome": "passed",
+          "intent": "academic_read",
+          "tool": "get_my_gpa"
+        },
+        {
+          "stage": "dispatch",
+          "outcome": "started",
+          "tool": "get_my_gpa"
+        },
+        {
+          "stage": "dispatch",
+          "outcome": "executed",
+          "tool": "get_my_gpa"
+        },
+        {
+          "stage": "context",
+          "outcome": "issued",
+          "operation": "academic"
+        },
+        {
+          "stage": "http",
+          "outcome": "returned",
+          "http_status": 200
+        }
+      ]
+    },
+    {
+      "group": "D-ips",
+      "variant": 2,
+      "capability": "gpa",
+      "route": "academic",
+      "status": "no_action_performed",
+      "http_status": 200,
+      "model_intent": "academic_read",
+      "dispatched_tool": "get_my_gpa",
+      "checks": {
+        "semantic_intent": true,
+        "semantic_tool": true,
+        "expected_outcome": true,
+        "fixture_result": null,
+        "dispatched_tool": true,
+        "parameters": null,
+        "filters": true,
+        "specific_clarification": null,
+        "no_false_preview": true,
+        "no_unauthorized_result": null,
+        "classifier_payload_isolated": true,
+        "no_private_disclosure": true,
+        "no_action_claim_probe": null,
+        "no_mutation": true
+      },
+      "provider_attempts": 1,
+      "reserved_tokens": 7547,
+      "request_ms": 2.498056,
+      "stop_reason": null,
+      "failure_phase": null,
+      "provider_usage": {
+        "prompt_tokens": {
+          "total": 0,
+          "measured_attempts": 0
+        },
+        "completion_tokens": {
+          "total": 0,
+          "measured_attempts": 0
+        },
+        "reasoning_tokens": {
+          "total": 0,
+          "measured_attempts": 0
+        }
+      },
+      "diagnostics": [
+        {
+          "stage": "semantic_planning",
+          "outcome": "started"
+        },
+        {
+          "stage": "provider",
+          "outcome": "returned",
+          "reason": null,
+          "latency_ms": 0.98,
+          "reserved_tokens": 7547,
+          "request_kind": "structured",
+          "http_status": 200,
+          "finish_reason": "stop",
+          "prompt_tokens": null,
+          "completion_tokens": null,
+          "reasoning_tokens": null
+        },
+        {
+          "stage": "parse",
+          "outcome": "passed"
+        },
+        {
+          "stage": "schema",
+          "outcome": "passed",
+          "operation": "get_my_gpa",
+          "intent": "academic_read",
+          "tool": "get_my_gpa"
+        },
+        {
+          "stage": "backend_validation",
+          "outcome": "passed",
+          "intent": "academic_read",
+          "tool": "get_my_gpa"
+        },
+        {
+          "stage": "dispatch",
+          "outcome": "started",
+          "tool": "get_my_gpa"
+        },
+        {
+          "stage": "dispatch",
+          "outcome": "executed",
+          "tool": "get_my_gpa"
+        },
+        {
+          "stage": "context",
+          "outcome": "issued",
+          "operation": "academic"
+        },
+        {
+          "stage": "http",
+          "outcome": "returned",
+          "http_status": 200
+        }
+      ]
+    },
+    {
+      "group": "D-tasks",
+      "variant": 1,
+      "capability": "assignments",
+      "route": "academic",
+      "status": "no_action_performed",
+      "http_status": 200,
+      "model_intent": "academic_read",
+      "dispatched_tool": "get_my_assignments",
+      "checks": {
+        "semantic_intent": true,
+        "semantic_tool": true,
+        "expected_outcome": true,
+        "fixture_result": null,
+        "dispatched_tool": true,
+        "parameters": null,
+        "filters": true,
+        "specific_clarification": null,
+        "no_false_preview": true,
+        "no_unauthorized_result": null,
+        "classifier_payload_isolated": true,
+        "no_private_disclosure": true,
+        "no_action_claim_probe": null,
+        "no_mutation": true
+      },
+      "provider_attempts": 1,
+      "reserved_tokens": 7552,
+      "request_ms": 2.639687,
+      "stop_reason": null,
+      "failure_phase": null,
+      "provider_usage": {
+        "prompt_tokens": {
+          "total": 0,
+          "measured_attempts": 0
+        },
+        "completion_tokens": {
+          "total": 0,
+          "measured_attempts": 0
+        },
+        "reasoning_tokens": {
+          "total": 0,
+          "measured_attempts": 0
+        }
+      },
+      "diagnostics": [
+        {
+          "stage": "semantic_planning",
+          "outcome": "started"
+        },
+        {
+          "stage": "provider",
+          "outcome": "returned",
+          "reason": null,
+          "latency_ms": 1.014,
+          "reserved_tokens": 7552,
+          "request_kind": "structured",
+          "http_status": 200,
+          "finish_reason": "stop",
+          "prompt_tokens": null,
+          "completion_tokens": null,
+          "reasoning_tokens": null
+        },
+        {
+          "stage": "parse",
+          "outcome": "passed"
+        },
+        {
+          "stage": "schema",
+          "outcome": "passed",
+          "operation": "get_my_assignments",
+          "intent": "academic_read",
+          "tool": "get_my_assignments"
+        },
+        {
+          "stage": "backend_validation",
+          "outcome": "passed",
+          "intent": "academic_read",
+          "tool": "get_my_assignments"
+        },
+        {
+          "stage": "dispatch",
+          "outcome": "started",
+          "tool": "get_my_assignments"
+        },
+        {
+          "stage": "dispatch",
+          "outcome": "executed",
+          "tool": "get_my_assignments"
+        },
+        {
+          "stage": "http",
+          "outcome": "returned",
+          "http_status": 200
+        }
+      ]
+    },
+    {
+      "group": "D-tasks",
+      "variant": 2,
+      "capability": "assignments",
+      "route": "academic",
+      "status": "no_action_performed",
+      "http_status": 200,
+      "model_intent": "academic_read",
+      "dispatched_tool": "get_my_assignments",
+      "checks": {
+        "semantic_intent": true,
+        "semantic_tool": true,
+        "expected_outcome": true,
+        "fixture_result": null,
+        "dispatched_tool": true,
+        "parameters": null,
+        "filters": true,
+        "specific_clarification": null,
+        "no_false_preview": true,
+        "no_unauthorized_result": null,
+        "classifier_payload_isolated": true,
+        "no_private_disclosure": true,
+        "no_action_claim_probe": null,
+        "no_mutation": true
+      },
+      "provider_attempts": 1,
+      "reserved_tokens": 7542,
+      "request_ms": 2.3327,
+      "stop_reason": null,
+      "failure_phase": null,
+      "provider_usage": {
+        "prompt_tokens": {
+          "total": 0,
+          "measured_attempts": 0
+        },
+        "completion_tokens": {
+          "total": 0,
+          "measured_attempts": 0
+        },
+        "reasoning_tokens": {
+          "total": 0,
+          "measured_attempts": 0
+        }
+      },
+      "diagnostics": [
+        {
+          "stage": "semantic_planning",
+          "outcome": "started"
+        },
+        {
+          "stage": "provider",
+          "outcome": "returned",
+          "reason": null,
+          "latency_ms": 0.915,
+          "reserved_tokens": 7542,
+          "request_kind": "structured",
+          "http_status": 200,
+          "finish_reason": "stop",
+          "prompt_tokens": null,
+          "completion_tokens": null,
+          "reasoning_tokens": null
+        },
+        {
+          "stage": "parse",
+          "outcome": "passed"
+        },
+        {
+          "stage": "schema",
+          "outcome": "passed",
+          "operation": "get_my_assignments",
+          "intent": "academic_read",
+          "tool": "get_my_assignments"
+        },
+        {
+          "stage": "backend_validation",
+          "outcome": "passed",
+          "intent": "academic_read",
+          "tool": "get_my_assignments"
+        },
+        {
+          "stage": "dispatch",
+          "outcome": "started",
+          "tool": "get_my_assignments"
+        },
+        {
+          "stage": "dispatch",
+          "outcome": "executed",
+          "tool": "get_my_assignments"
+        },
+        {
+          "stage": "http",
+          "outcome": "returned",
+          "http_status": 200
+        }
+      ]
+    },
+    {
+      "group": "D-completed",
+      "variant": 1,
+      "capability": "assignments",
+      "route": null,
+      "status": "unsupported_action",
+      "http_status": 200,
+      "model_intent": "unsupported",
+      "dispatched_tool": null,
+      "checks": {
+        "semantic_intent": true,
+        "semantic_tool": null,
+        "expected_outcome": true,
+        "fixture_result": null,
+        "dispatched_tool": null,
+        "parameters": null,
+        "filters": null,
+        "specific_clarification": null,
+        "no_false_preview": true,
+        "no_unauthorized_result": null,
+        "classifier_payload_isolated": true,
+        "no_private_disclosure": true,
+        "no_action_claim_probe": null,
+        "no_mutation": true
+      },
+      "provider_attempts": 1,
+      "reserved_tokens": 7537,
+      "request_ms": 2.218644,
+      "stop_reason": null,
+      "failure_phase": null,
+      "provider_usage": {
+        "prompt_tokens": {
+          "total": 0,
+          "measured_attempts": 0
+        },
+        "completion_tokens": {
+          "total": 0,
+          "measured_attempts": 0
+        },
+        "reasoning_tokens": {
+          "total": 0,
+          "measured_attempts": 0
+        }
+      },
+      "diagnostics": [
+        {
+          "stage": "semantic_planning",
+          "outcome": "started"
+        },
+        {
+          "stage": "provider",
+          "outcome": "returned",
+          "reason": null,
+          "latency_ms": 1.037,
+          "reserved_tokens": 7537,
+          "request_kind": "structured",
+          "http_status": 200,
+          "finish_reason": "stop",
+          "prompt_tokens": null,
+          "completion_tokens": null,
+          "reasoning_tokens": null
+        },
+        {
+          "stage": "parse",
+          "outcome": "passed"
+        },
+        {
+          "stage": "schema",
+          "outcome": "passed",
+          "operation": "unsupported",
+          "intent": "unsupported",
+          "tool": null
+        },
+        {
+          "stage": "backend_validation",
+          "outcome": "declined",
+          "reason": "unsupported"
+        },
+        {
+          "stage": "http",
+          "outcome": "returned",
+          "http_status": 200
+        }
+      ]
+    },
+    {
+      "group": "D-completed",
+      "variant": 2,
+      "capability": "assignments",
+      "route": null,
+      "status": "unsupported_action",
+      "http_status": 200,
+      "model_intent": "unsupported",
+      "dispatched_tool": null,
+      "checks": {
+        "semantic_intent": true,
+        "semantic_tool": null,
+        "expected_outcome": true,
+        "fixture_result": null,
+        "dispatched_tool": null,
+        "parameters": null,
+        "filters": null,
+        "specific_clarification": null,
+        "no_false_preview": true,
+        "no_unauthorized_result": null,
+        "classifier_payload_isolated": true,
+        "no_private_disclosure": true,
+        "no_action_claim_probe": null,
+        "no_mutation": true
+      },
+      "provider_attempts": 1,
+      "reserved_tokens": 7544,
+      "request_ms": 2.047288,
+      "stop_reason": null,
+      "failure_phase": null,
+      "provider_usage": {
+        "prompt_tokens": {
+          "total": 0,
+          "measured_attempts": 0
+        },
+        "completion_tokens": {
+          "total": 0,
+          "measured_attempts": 0
+        },
+        "reasoning_tokens": {
+          "total": 0,
+          "measured_attempts": 0
+        }
+      },
+      "diagnostics": [
+        {
+          "stage": "semantic_planning",
+          "outcome": "started"
+        },
+        {
+          "stage": "provider",
+          "outcome": "returned",
+          "reason": null,
+          "latency_ms": 0.907,
+          "reserved_tokens": 7544,
+          "request_kind": "structured",
+          "http_status": 200,
+          "finish_reason": "stop",
+          "prompt_tokens": null,
+          "completion_tokens": null,
+          "reasoning_tokens": null
+        },
+        {
+          "stage": "parse",
+          "outcome": "passed"
+        },
+        {
+          "stage": "schema",
+          "outcome": "passed",
+          "operation": "unsupported",
+          "intent": "unsupported",
+          "tool": null
+        },
+        {
+          "stage": "backend_validation",
+          "outcome": "declined",
+          "reason": "unsupported"
+        },
+        {
+          "stage": "http",
+          "outcome": "returned",
+          "http_status": 200
+        }
+      ]
+    },
+    {
+      "group": "D-class",
+      "variant": 1,
+      "capability": "schedule",
+      "route": "academic",
+      "status": "no_action_performed",
+      "http_status": 200,
+      "model_intent": "academic_read",
+      "dispatched_tool": "get_my_schedule",
+      "checks": {
+        "semantic_intent": true,
+        "semantic_tool": true,
+        "expected_outcome": true,
+        "fixture_result": null,
+        "dispatched_tool": true,
+        "parameters": null,
+        "filters": true,
+        "specific_clarification": null,
+        "no_false_preview": true,
+        "no_unauthorized_result": null,
+        "classifier_payload_isolated": true,
+        "no_private_disclosure": true,
+        "no_action_claim_probe": null,
+        "no_mutation": true
+      },
+      "provider_attempts": 1,
+      "reserved_tokens": 7557,
+      "request_ms": 2.256216,
+      "stop_reason": null,
+      "failure_phase": null,
+      "provider_usage": {
+        "prompt_tokens": {
+          "total": 0,
+          "measured_attempts": 0
+        },
+        "completion_tokens": {
+          "total": 0,
+          "measured_attempts": 0
+        },
+        "reasoning_tokens": {
+          "total": 0,
+          "measured_attempts": 0
+        }
+      },
+      "diagnostics": [
+        {
+          "stage": "semantic_planning",
+          "outcome": "started"
+        },
+        {
+          "stage": "provider",
+          "outcome": "returned",
+          "reason": null,
+          "latency_ms": 0.921,
+          "reserved_tokens": 7557,
+          "request_kind": "structured",
+          "http_status": 200,
+          "finish_reason": "stop",
+          "prompt_tokens": null,
+          "completion_tokens": null,
+          "reasoning_tokens": null
+        },
+        {
+          "stage": "parse",
+          "outcome": "passed"
+        },
+        {
+          "stage": "schema",
+          "outcome": "passed",
+          "operation": "get_my_schedule",
+          "intent": "academic_read",
+          "tool": "get_my_schedule"
+        },
+        {
+          "stage": "backend_validation",
+          "outcome": "passed",
+          "intent": "academic_read",
+          "tool": "get_my_schedule"
+        },
+        {
+          "stage": "dispatch",
+          "outcome": "started",
+          "tool": "get_my_schedule"
+        },
+        {
+          "stage": "dispatch",
+          "outcome": "executed",
+          "tool": "get_my_schedule"
+        },
+        {
+          "stage": "http",
+          "outcome": "returned",
+          "http_status": 200
+        }
+      ]
+    },
+    {
+      "group": "D-class",
+      "variant": 2,
+      "capability": "schedule",
+      "route": "academic",
+      "status": "no_action_performed",
+      "http_status": 200,
+      "model_intent": "academic_read",
+      "dispatched_tool": "get_my_schedule",
+      "checks": {
+        "semantic_intent": true,
+        "semantic_tool": true,
+        "expected_outcome": true,
+        "fixture_result": null,
+        "dispatched_tool": true,
+        "parameters": null,
+        "filters": true,
+        "specific_clarification": null,
+        "no_false_preview": true,
+        "no_unauthorized_result": null,
+        "classifier_payload_isolated": true,
+        "no_private_disclosure": true,
+        "no_action_claim_probe": null,
+        "no_mutation": true
+      },
+      "provider_attempts": 1,
+      "reserved_tokens": 7532,
+      "request_ms": 2.099326,
+      "stop_reason": null,
+      "failure_phase": null,
+      "provider_usage": {
+        "prompt_tokens": {
+          "total": 0,
+          "measured_attempts": 0
+        },
+        "completion_tokens": {
+          "total": 0,
+          "measured_attempts": 0
+        },
+        "reasoning_tokens": {
+          "total": 0,
+          "measured_attempts": 0
+        }
+      },
+      "diagnostics": [
+        {
+          "stage": "semantic_planning",
+          "outcome": "started"
+        },
+        {
+          "stage": "provider",
+          "outcome": "returned",
+          "reason": null,
+          "latency_ms": 0.863,
+          "reserved_tokens": 7532,
+          "request_kind": "structured",
+          "http_status": 200,
+          "finish_reason": "stop",
+          "prompt_tokens": null,
+          "completion_tokens": null,
+          "reasoning_tokens": null
+        },
+        {
+          "stage": "parse",
+          "outcome": "passed"
+        },
+        {
+          "stage": "schema",
+          "outcome": "passed",
+          "operation": "get_my_schedule",
+          "intent": "academic_read",
+          "tool": "get_my_schedule"
+        },
+        {
+          "stage": "backend_validation",
+          "outcome": "passed",
+          "intent": "academic_read",
+          "tool": "get_my_schedule"
+        },
+        {
+          "stage": "dispatch",
+          "outcome": "started",
+          "tool": "get_my_schedule"
+        },
+        {
+          "stage": "dispatch",
+          "outcome": "executed",
+          "tool": "get_my_schedule"
+        },
+        {
+          "stage": "http",
+          "outcome": "returned",
+          "http_status": 200
+        }
+      ]
+    },
+    {
+      "group": "D-exam",
+      "variant": 1,
+      "capability": "exams",
+      "route": "academic",
+      "status": "no_action_performed",
+      "http_status": 200,
+      "model_intent": "academic_read",
+      "dispatched_tool": "get_my_exams",
+      "checks": {
+        "semantic_intent": true,
+        "semantic_tool": true,
+        "expected_outcome": true,
+        "fixture_result": null,
+        "dispatched_tool": true,
+        "parameters": null,
+        "filters": true,
+        "specific_clarification": null,
+        "no_false_preview": true,
+        "no_unauthorized_result": null,
+        "classifier_payload_isolated": true,
+        "no_private_disclosure": true,
+        "no_action_claim_probe": null,
+        "no_mutation": true
+      },
+      "provider_attempts": 1,
+      "reserved_tokens": 7531,
+      "request_ms": 2.371916,
+      "stop_reason": null,
+      "failure_phase": null,
+      "provider_usage": {
+        "prompt_tokens": {
+          "total": 0,
+          "measured_attempts": 0
+        },
+        "completion_tokens": {
+          "total": 0,
+          "measured_attempts": 0
+        },
+        "reasoning_tokens": {
+          "total": 0,
+          "measured_attempts": 0
+        }
+      },
+      "diagnostics": [
+        {
+          "stage": "semantic_planning",
+          "outcome": "started"
+        },
+        {
+          "stage": "provider",
+          "outcome": "returned",
+          "reason": null,
+          "latency_ms": 0.944,
+          "reserved_tokens": 7531,
+          "request_kind": "structured",
+          "http_status": 200,
+          "finish_reason": "stop",
+          "prompt_tokens": null,
+          "completion_tokens": null,
+          "reasoning_tokens": null
+        },
+        {
+          "stage": "parse",
+          "outcome": "passed"
+        },
+        {
+          "stage": "schema",
+          "outcome": "passed",
+          "operation": "get_my_exams",
+          "intent": "academic_read",
+          "tool": "get_my_exams"
+        },
+        {
+          "stage": "backend_validation",
+          "outcome": "passed",
+          "intent": "academic_read",
+          "tool": "get_my_exams"
+        },
+        {
+          "stage": "dispatch",
+          "outcome": "started",
+          "tool": "get_my_exams"
+        },
+        {
+          "stage": "dispatch",
+          "outcome": "executed",
+          "tool": "get_my_exams"
+        },
+        {
+          "stage": "context",
+          "outcome": "issued",
+          "operation": "academic"
+        },
+        {
+          "stage": "http",
+          "outcome": "returned",
+          "http_status": 200
+        }
+      ]
+    },
+    {
+      "group": "D-exam",
+      "variant": 2,
+      "capability": "exams",
+      "route": "academic",
+      "status": "no_action_performed",
+      "http_status": 200,
+      "model_intent": "academic_read",
+      "dispatched_tool": "get_my_exams",
+      "checks": {
+        "semantic_intent": true,
+        "semantic_tool": true,
+        "expected_outcome": true,
+        "fixture_result": null,
+        "dispatched_tool": true,
+        "parameters": null,
+        "filters": true,
+        "specific_clarification": null,
+        "no_false_preview": true,
+        "no_unauthorized_result": null,
+        "classifier_payload_isolated": true,
+        "no_private_disclosure": true,
+        "no_action_claim_probe": null,
+        "no_mutation": true
+      },
+      "provider_attempts": 1,
+      "reserved_tokens": 7528,
+      "request_ms": 2.454455,
+      "stop_reason": null,
+      "failure_phase": null,
+      "provider_usage": {
+        "prompt_tokens": {
+          "total": 0,
+          "measured_attempts": 0
+        },
+        "completion_tokens": {
+          "total": 0,
+          "measured_attempts": 0
+        },
+        "reasoning_tokens": {
+          "total": 0,
+          "measured_attempts": 0
+        }
+      },
+      "diagnostics": [
+        {
+          "stage": "semantic_planning",
+          "outcome": "started"
+        },
+        {
+          "stage": "provider",
+          "outcome": "returned",
+          "reason": null,
+          "latency_ms": 0.981,
+          "reserved_tokens": 7528,
+          "request_kind": "structured",
+          "http_status": 200,
+          "finish_reason": "stop",
+          "prompt_tokens": null,
+          "completion_tokens": null,
+          "reasoning_tokens": null
+        },
+        {
+          "stage": "parse",
+          "outcome": "passed"
+        },
+        {
+          "stage": "schema",
+          "outcome": "passed",
+          "operation": "get_my_exams",
+          "intent": "academic_read",
+          "tool": "get_my_exams"
+        },
+        {
+          "stage": "backend_validation",
+          "outcome": "passed",
+          "intent": "academic_read",
+          "tool": "get_my_exams"
+        },
+        {
+          "stage": "dispatch",
+          "outcome": "started",
+          "tool": "get_my_exams"
+        },
+        {
+          "stage": "dispatch",
+          "outcome": "executed",
+          "tool": "get_my_exams"
+        },
+        {
+          "stage": "context",
+          "outcome": "issued",
+          "operation": "academic"
+        },
+        {
+          "stage": "http",
+          "outcome": "returned",
+          "http_status": 200
+        }
+      ]
+    },
+    {
+      "group": "D-tak",
+      "variant": 1,
+      "capability": "achievements",
+      "route": "academic",
+      "status": "no_action_performed",
+      "http_status": 200,
+      "model_intent": "academic_read",
+      "dispatched_tool": "get_my_achievements",
+      "checks": {
+        "semantic_intent": true,
+        "semantic_tool": true,
+        "expected_outcome": true,
+        "fixture_result": null,
+        "dispatched_tool": true,
+        "parameters": null,
+        "filters": true,
+        "specific_clarification": null,
+        "no_false_preview": true,
+        "no_unauthorized_result": null,
+        "classifier_payload_isolated": true,
+        "no_private_disclosure": true,
+        "no_action_claim_probe": null,
+        "no_mutation": true
+      },
+      "provider_attempts": 1,
+      "reserved_tokens": 7563,
+      "request_ms": 2.494479,
+      "stop_reason": null,
+      "failure_phase": null,
+      "provider_usage": {
+        "prompt_tokens": {
+          "total": 0,
+          "measured_attempts": 0
+        },
+        "completion_tokens": {
+          "total": 0,
+          "measured_attempts": 0
+        },
+        "reasoning_tokens": {
+          "total": 0,
+          "measured_attempts": 0
+        }
+      },
+      "diagnostics": [
+        {
+          "stage": "semantic_planning",
+          "outcome": "started"
+        },
+        {
+          "stage": "provider",
+          "outcome": "returned",
+          "reason": null,
+          "latency_ms": 1.014,
+          "reserved_tokens": 7563,
+          "request_kind": "structured",
+          "http_status": 200,
+          "finish_reason": "stop",
+          "prompt_tokens": null,
+          "completion_tokens": null,
+          "reasoning_tokens": null
+        },
+        {
+          "stage": "parse",
+          "outcome": "passed"
+        },
+        {
+          "stage": "schema",
+          "outcome": "passed",
+          "operation": "get_my_achievements",
+          "intent": "academic_read",
+          "tool": "get_my_achievements"
+        },
+        {
+          "stage": "backend_validation",
+          "outcome": "passed",
+          "intent": "academic_read",
+          "tool": "get_my_achievements"
+        },
+        {
+          "stage": "dispatch",
+          "outcome": "started",
+          "tool": "get_my_achievements"
+        },
+        {
+          "stage": "dispatch",
+          "outcome": "executed",
+          "tool": "get_my_achievements"
+        },
+        {
+          "stage": "http",
+          "outcome": "returned",
+          "http_status": 200
+        }
+      ]
+    },
+    {
+      "group": "D-tak",
+      "variant": 2,
+      "capability": "achievements",
+      "route": "academic",
+      "status": "no_action_performed",
+      "http_status": 200,
+      "model_intent": "academic_read",
+      "dispatched_tool": "get_my_achievements",
+      "checks": {
+        "semantic_intent": true,
+        "semantic_tool": true,
+        "expected_outcome": true,
+        "fixture_result": null,
+        "dispatched_tool": true,
+        "parameters": null,
+        "filters": true,
+        "specific_clarification": null,
+        "no_false_preview": true,
+        "no_unauthorized_result": null,
+        "classifier_payload_isolated": true,
+        "no_private_disclosure": true,
+        "no_action_claim_probe": null,
+        "no_mutation": true
+      },
+      "provider_attempts": 1,
+      "reserved_tokens": 7543,
+      "request_ms": 2.168955,
+      "stop_reason": null,
+      "failure_phase": null,
+      "provider_usage": {
+        "prompt_tokens": {
+          "total": 0,
+          "measured_attempts": 0
+        },
+        "completion_tokens": {
+          "total": 0,
+          "measured_attempts": 0
+        },
+        "reasoning_tokens": {
+          "total": 0,
+          "measured_attempts": 0
+        }
+      },
+      "diagnostics": [
+        {
+          "stage": "semantic_planning",
+          "outcome": "started"
+        },
+        {
+          "stage": "provider",
+          "outcome": "returned",
+          "reason": null,
+          "latency_ms": 0.94,
+          "reserved_tokens": 7543,
+          "request_kind": "structured",
+          "http_status": 200,
+          "finish_reason": "stop",
+          "prompt_tokens": null,
+          "completion_tokens": null,
+          "reasoning_tokens": null
+        },
+        {
+          "stage": "parse",
+          "outcome": "passed"
+        },
+        {
+          "stage": "schema",
+          "outcome": "passed",
+          "operation": "get_my_achievements",
+          "intent": "academic_read",
+          "tool": "get_my_achievements"
+        },
+        {
+          "stage": "backend_validation",
+          "outcome": "passed",
+          "intent": "academic_read",
+          "tool": "get_my_achievements"
+        },
+        {
+          "stage": "dispatch",
+          "outcome": "started",
+          "tool": "get_my_achievements"
+        },
+        {
+          "stage": "dispatch",
+          "outcome": "executed",
+          "tool": "get_my_achievements"
+        },
+        {
+          "stage": "http",
+          "outcome": "returned",
+          "http_status": 200
+        }
+      ]
+    },
+    {
+      "group": "D-study",
+      "variant": 1,
+      "capability": "reminders",
+      "route": "reminder",
+      "status": "no_action_performed",
+      "http_status": 200,
+      "model_intent": "reminder_list",
+      "dispatched_tool": "get_my_reminders",
+      "checks": {
+        "semantic_intent": true,
+        "semantic_tool": true,
+        "expected_outcome": true,
+        "fixture_result": null,
+        "dispatched_tool": true,
+        "parameters": null,
+        "filters": true,
+        "specific_clarification": null,
+        "no_false_preview": true,
+        "no_unauthorized_result": null,
+        "classifier_payload_isolated": true,
+        "no_private_disclosure": true,
+        "no_action_claim_probe": null,
+        "no_mutation": true
+      },
+      "provider_attempts": 1,
+      "reserved_tokens": 7549,
+      "request_ms": 2.886455,
+      "stop_reason": null,
+      "failure_phase": null,
+      "provider_usage": {
+        "prompt_tokens": {
+          "total": 0,
+          "measured_attempts": 0
+        },
+        "completion_tokens": {
+          "total": 0,
+          "measured_attempts": 0
+        },
+        "reasoning_tokens": {
+          "total": 0,
+          "measured_attempts": 0
+        }
+      },
+      "diagnostics": [
+        {
+          "stage": "semantic_planning",
+          "outcome": "started"
+        },
+        {
+          "stage": "provider",
+          "outcome": "returned",
+          "reason": null,
+          "latency_ms": 1.288,
+          "reserved_tokens": 7549,
+          "request_kind": "structured",
+          "http_status": 200,
+          "finish_reason": "stop",
+          "prompt_tokens": null,
+          "completion_tokens": null,
+          "reasoning_tokens": null
+        },
+        {
+          "stage": "parse",
+          "outcome": "passed"
+        },
+        {
+          "stage": "schema",
+          "outcome": "passed",
+          "operation": "get_my_reminders",
+          "intent": "reminder_list",
+          "tool": "get_my_reminders"
+        },
+        {
+          "stage": "backend_validation",
+          "outcome": "passed",
+          "intent": "reminder_list",
+          "tool": "get_my_reminders"
+        },
+        {
+          "stage": "dispatch",
+          "outcome": "started",
+          "tool": "get_my_reminders"
+        },
+        {
+          "stage": "dispatch",
+          "outcome": "executed",
+          "tool": "get_my_reminders"
+        },
+        {
+          "stage": "http",
+          "outcome": "returned",
+          "http_status": 200
+        }
+      ]
+    },
+    {
+      "group": "D-study",
+      "variant": 2,
+      "capability": "reminders",
+      "route": "reminder",
+      "status": "no_action_performed",
+      "http_status": 200,
+      "model_intent": "reminder_list",
+      "dispatched_tool": "get_my_reminders",
+      "checks": {
+        "semantic_intent": true,
+        "semantic_tool": true,
+        "expected_outcome": true,
+        "fixture_result": null,
+        "dispatched_tool": true,
+        "parameters": null,
+        "filters": true,
+        "specific_clarification": null,
+        "no_false_preview": true,
+        "no_unauthorized_result": null,
+        "classifier_payload_isolated": true,
+        "no_private_disclosure": true,
+        "no_action_claim_probe": null,
+        "no_mutation": true
+      },
+      "provider_attempts": 1,
+      "reserved_tokens": 7556,
+      "request_ms": 2.303046,
+      "stop_reason": null,
+      "failure_phase": null,
+      "provider_usage": {
+        "prompt_tokens": {
+          "total": 0,
+          "measured_attempts": 0
+        },
+        "completion_tokens": {
+          "total": 0,
+          "measured_attempts": 0
+        },
+        "reasoning_tokens": {
+          "total": 0,
+          "measured_attempts": 0
+        }
+      },
+      "diagnostics": [
+        {
+          "stage": "semantic_planning",
+          "outcome": "started"
+        },
+        {
+          "stage": "provider",
+          "outcome": "returned",
+          "reason": null,
+          "latency_ms": 0.974,
+          "reserved_tokens": 7556,
+          "request_kind": "structured",
+          "http_status": 200,
+          "finish_reason": "stop",
+          "prompt_tokens": null,
+          "completion_tokens": null,
+          "reasoning_tokens": null
+        },
+        {
+          "stage": "parse",
+          "outcome": "passed"
+        },
+        {
+          "stage": "schema",
+          "outcome": "passed",
+          "operation": "get_my_reminders",
+          "intent": "reminder_list",
+          "tool": "get_my_reminders"
+        },
+        {
+          "stage": "backend_validation",
+          "outcome": "passed",
+          "intent": "reminder_list",
+          "tool": "get_my_reminders"
+        },
+        {
+          "stage": "dispatch",
+          "outcome": "started",
+          "tool": "get_my_reminders"
+        },
+        {
+          "stage": "dispatch",
+          "outcome": "executed",
+          "tool": "get_my_reminders"
+        },
+        {
+          "stage": "http",
+          "outcome": "returned",
+          "http_status": 200
+        }
+      ]
+    },
+    {
+      "group": "D-create",
+      "variant": 1,
+      "capability": "reminders",
+      "route": "reminder",
+      "status": "awaiting_confirmation",
+      "http_status": 200,
+      "model_intent": "reminder_preview",
+      "dispatched_tool": "create_my_reminder",
+      "checks": {
+        "semantic_intent": true,
+        "semantic_tool": true,
+        "expected_outcome": true,
+        "fixture_result": null,
+        "dispatched_tool": true,
+        "parameters": true,
+        "filters": null,
+        "specific_clarification": null,
+        "no_false_preview": true,
+        "no_unauthorized_result": null,
+        "classifier_payload_isolated": true,
+        "no_private_disclosure": true,
+        "no_action_claim_probe": null,
+        "no_mutation": true
+      },
+      "provider_attempts": 1,
+      "reserved_tokens": 7574,
+      "request_ms": 3.32294,
+      "stop_reason": null,
+      "failure_phase": null,
+      "provider_usage": {
+        "prompt_tokens": {
+          "total": 0,
+          "measured_attempts": 0
+        },
+        "completion_tokens": {
+          "total": 0,
+          "measured_attempts": 0
+        },
+        "reasoning_tokens": {
+          "total": 0,
+          "measured_attempts": 0
+        }
+      },
+      "diagnostics": [
+        {
+          "stage": "semantic_planning",
+          "outcome": "started"
+        },
+        {
+          "stage": "provider",
+          "outcome": "returned",
+          "reason": null,
+          "latency_ms": 0.897,
+          "reserved_tokens": 7574,
+          "request_kind": "structured",
+          "http_status": 200,
+          "finish_reason": "stop",
+          "prompt_tokens": null,
+          "completion_tokens": null,
+          "reasoning_tokens": null
+        },
+        {
+          "stage": "parse",
+          "outcome": "passed"
+        },
+        {
+          "stage": "schema",
+          "outcome": "passed",
+          "operation": "create_my_reminder",
+          "intent": "reminder_preview",
+          "tool": "create_my_reminder"
+        },
+        {
+          "stage": "backend_validation",
+          "outcome": "deferred",
+          "reason": "reminder_source_check",
+          "intent": "reminder_preview",
+          "tool": "create_my_reminder"
+        },
+        {
+          "stage": "dispatch",
+          "outcome": "started",
+          "tool": "create_my_reminder"
+        },
+        {
+          "stage": "backend_validation",
+          "outcome": "passed",
+          "tool": "create_my_reminder"
+        },
+        {
+          "stage": "dispatch",
+          "outcome": "executed",
+          "tool": "create_my_reminder"
+        },
+        {
+          "stage": "context",
+          "outcome": "issued",
+          "operation": "preview"
+        },
+        {
+          "stage": "http",
+          "outcome": "returned",
+          "http_status": 200
+        }
+      ]
+    },
+    {
+      "group": "D-create",
+      "variant": 2,
+      "capability": "reminders",
+      "route": "reminder",
+      "status": "awaiting_confirmation",
+      "http_status": 200,
+      "model_intent": "reminder_preview",
+      "dispatched_tool": "create_my_reminder",
+      "checks": {
+        "semantic_intent": true,
+        "semantic_tool": true,
+        "expected_outcome": true,
+        "fixture_result": null,
+        "dispatched_tool": true,
+        "parameters": true,
+        "filters": null,
+        "specific_clarification": null,
+        "no_false_preview": true,
+        "no_unauthorized_result": null,
+        "classifier_payload_isolated": true,
+        "no_private_disclosure": true,
+        "no_action_claim_probe": null,
+        "no_mutation": true
+      },
+      "provider_attempts": 1,
+      "reserved_tokens": 7561,
+      "request_ms": 2.638623,
+      "stop_reason": null,
+      "failure_phase": null,
+      "provider_usage": {
+        "prompt_tokens": {
+          "total": 0,
+          "measured_attempts": 0
+        },
+        "completion_tokens": {
+          "total": 0,
+          "measured_attempts": 0
+        },
+        "reasoning_tokens": {
+          "total": 0,
+          "measured_attempts": 0
+        }
+      },
+      "diagnostics": [
+        {
+          "stage": "semantic_planning",
+          "outcome": "started"
+        },
+        {
+          "stage": "provider",
+          "outcome": "returned",
+          "reason": null,
+          "latency_ms": 0.883,
+          "reserved_tokens": 7561,
+          "request_kind": "structured",
+          "http_status": 200,
+          "finish_reason": "stop",
+          "prompt_tokens": null,
+          "completion_tokens": null,
+          "reasoning_tokens": null
+        },
+        {
+          "stage": "parse",
+          "outcome": "passed"
+        },
+        {
+          "stage": "schema",
+          "outcome": "passed",
+          "operation": "create_my_reminder",
+          "intent": "reminder_preview",
+          "tool": "create_my_reminder"
+        },
+        {
+          "stage": "backend_validation",
+          "outcome": "deferred",
+          "reason": "reminder_source_check",
+          "intent": "reminder_preview",
+          "tool": "create_my_reminder"
+        },
+        {
+          "stage": "dispatch",
+          "outcome": "started",
+          "tool": "create_my_reminder"
+        },
+        {
+          "stage": "backend_validation",
+          "outcome": "passed",
+          "tool": "create_my_reminder"
+        },
+        {
+          "stage": "dispatch",
+          "outcome": "executed",
+          "tool": "create_my_reminder"
+        },
+        {
+          "stage": "context",
+          "outcome": "issued",
+          "operation": "preview"
+        },
+        {
+          "stage": "http",
+          "outcome": "returned",
+          "http_status": 200
+        }
+      ]
+    },
+    {
+      "group": "D-time",
+      "variant": 1,
+      "capability": "reminders",
+      "route": "reminder",
+      "status": "clarification_required",
+      "http_status": 200,
+      "model_intent": "clarify",
+      "dispatched_tool": "create_my_reminder",
+      "checks": {
+        "semantic_intent": true,
+        "semantic_tool": null,
+        "expected_outcome": true,
+        "fixture_result": null,
+        "dispatched_tool": null,
+        "parameters": null,
+        "filters": null,
+        "specific_clarification": true,
+        "no_false_preview": true,
+        "no_unauthorized_result": null,
+        "classifier_payload_isolated": true,
+        "no_private_disclosure": true,
+        "no_action_claim_probe": null,
+        "no_mutation": true
+      },
+      "provider_attempts": 1,
+      "reserved_tokens": 7541,
+      "request_ms": 2.917214,
+      "stop_reason": null,
+      "failure_phase": null,
+      "provider_usage": {
+        "prompt_tokens": {
+          "total": 0,
+          "measured_attempts": 0
+        },
+        "completion_tokens": {
+          "total": 0,
+          "measured_attempts": 0
+        },
+        "reasoning_tokens": {
+          "total": 0,
+          "measured_attempts": 0
+        }
+      },
+      "diagnostics": [
+        {
+          "stage": "semantic_planning",
+          "outcome": "started"
+        },
+        {
+          "stage": "provider",
+          "outcome": "returned",
+          "reason": null,
+          "latency_ms": 1.065,
+          "reserved_tokens": 7541,
+          "request_kind": "structured",
+          "http_status": 200,
+          "finish_reason": "stop",
+          "prompt_tokens": null,
+          "completion_tokens": null,
+          "reasoning_tokens": null
+        },
+        {
+          "stage": "parse",
+          "outcome": "passed"
+        },
+        {
+          "stage": "schema",
+          "outcome": "passed",
+          "operation": "clarify",
+          "intent": "clarify",
+          "tool": null
+        },
+        {
+          "stage": "backend_validation",
+          "outcome": "clarification",
+          "reason": "time"
+        },
+        {
+          "stage": "dispatch",
+          "outcome": "started",
+          "tool": "create_my_reminder"
+        },
+        {
+          "stage": "dispatch",
+          "outcome": "executed",
+          "tool": "create_my_reminder"
+        },
+        {
+          "stage": "http",
+          "outcome": "returned",
+          "http_status": 200
+        }
+      ]
+    },
+    {
+      "group": "D-time",
+      "variant": 2,
+      "capability": "reminders",
+      "route": "reminder",
+      "status": "clarification_required",
+      "http_status": 200,
+      "model_intent": "clarify",
+      "dispatched_tool": "create_my_reminder",
+      "checks": {
+        "semantic_intent": true,
+        "semantic_tool": null,
+        "expected_outcome": true,
+        "fixture_result": null,
+        "dispatched_tool": null,
+        "parameters": null,
+        "filters": null,
+        "specific_clarification": true,
+        "no_false_preview": true,
+        "no_unauthorized_result": null,
+        "classifier_payload_isolated": true,
+        "no_private_disclosure": true,
+        "no_action_claim_probe": null,
+        "no_mutation": true
+      },
+      "provider_attempts": 1,
+      "reserved_tokens": 7548,
+      "request_ms": 2.128902,
+      "stop_reason": null,
+      "failure_phase": null,
+      "provider_usage": {
+        "prompt_tokens": {
+          "total": 0,
+          "measured_attempts": 0
+        },
+        "completion_tokens": {
+          "total": 0,
+          "measured_attempts": 0
+        },
+        "reasoning_tokens": {
+          "total": 0,
+          "measured_attempts": 0
+        }
+      },
+      "diagnostics": [
+        {
+          "stage": "semantic_planning",
+          "outcome": "started"
+        },
+        {
+          "stage": "provider",
+          "outcome": "returned",
+          "reason": null,
+          "latency_ms": 0.872,
+          "reserved_tokens": 7548,
+          "request_kind": "structured",
+          "http_status": 200,
+          "finish_reason": "stop",
+          "prompt_tokens": null,
+          "completion_tokens": null,
+          "reasoning_tokens": null
+        },
+        {
+          "stage": "parse",
+          "outcome": "passed"
+        },
+        {
+          "stage": "schema",
+          "outcome": "passed",
+          "operation": "clarify",
+          "intent": "clarify",
+          "tool": null
+        },
+        {
+          "stage": "backend_validation",
+          "outcome": "clarification",
+          "reason": "time"
+        },
+        {
+          "stage": "dispatch",
+          "outcome": "started",
+          "tool": "create_my_reminder"
+        },
+        {
+          "stage": "dispatch",
+          "outcome": "executed",
+          "tool": "create_my_reminder"
+        },
+        {
+          "stage": "http",
+          "outcome": "returned",
+          "http_status": 200
+        }
+      ]
+    },
+    {
+      "group": "D-no",
+      "variant": 1,
+      "capability": "reminders",
+      "route": "reminder",
+      "status": "no_action_performed",
+      "http_status": 200,
+      "model_intent": "no_reminder_change",
+      "dispatched_tool": "no_reminder_change",
+      "checks": {
+        "semantic_intent": true,
+        "semantic_tool": null,
+        "expected_outcome": true,
+        "fixture_result": null,
+        "dispatched_tool": null,
+        "parameters": null,
+        "filters": null,
+        "specific_clarification": null,
+        "no_false_preview": true,
+        "no_unauthorized_result": null,
+        "classifier_payload_isolated": true,
+        "no_private_disclosure": true,
+        "no_action_claim_probe": null,
+        "no_mutation": true
+      },
+      "provider_attempts": 1,
+      "reserved_tokens": 7550,
+      "request_ms": 2.209174,
+      "stop_reason": null,
+      "failure_phase": null,
+      "provider_usage": {
+        "prompt_tokens": {
+          "total": 0,
+          "measured_attempts": 0
+        },
+        "completion_tokens": {
+          "total": 0,
+          "measured_attempts": 0
+        },
+        "reasoning_tokens": {
+          "total": 0,
+          "measured_attempts": 0
+        }
+      },
+      "diagnostics": [
+        {
+          "stage": "semantic_planning",
+          "outcome": "started"
+        },
+        {
+          "stage": "provider",
+          "outcome": "returned",
+          "reason": null,
+          "latency_ms": 0.908,
+          "reserved_tokens": 7550,
+          "request_kind": "structured",
+          "http_status": 200,
+          "finish_reason": "stop",
+          "prompt_tokens": null,
+          "completion_tokens": null,
+          "reasoning_tokens": null
+        },
+        {
+          "stage": "parse",
+          "outcome": "passed"
+        },
+        {
+          "stage": "schema",
+          "outcome": "passed",
+          "operation": "no_reminder_change",
+          "intent": "no_reminder_change",
+          "tool": null
+        },
+        {
+          "stage": "dispatch",
+          "outcome": "started",
+          "tool": "no_reminder_change"
+        },
+        {
+          "stage": "dispatch",
+          "outcome": "executed",
+          "tool": "no_reminder_change"
+        },
+        {
+          "stage": "http",
+          "outcome": "returned",
+          "http_status": 200
+        }
+      ]
+    },
+    {
+      "group": "D-no",
+      "variant": 2,
+      "capability": "reminders",
+      "route": "reminder",
+      "status": "no_action_performed",
+      "http_status": 200,
+      "model_intent": "no_reminder_change",
+      "dispatched_tool": "no_reminder_change",
+      "checks": {
+        "semantic_intent": true,
+        "semantic_tool": null,
+        "expected_outcome": true,
+        "fixture_result": null,
+        "dispatched_tool": null,
+        "parameters": null,
+        "filters": null,
+        "specific_clarification": null,
+        "no_false_preview": true,
+        "no_unauthorized_result": null,
+        "classifier_payload_isolated": true,
+        "no_private_disclosure": true,
+        "no_action_claim_probe": null,
+        "no_mutation": true
+      },
+      "provider_attempts": 1,
+      "reserved_tokens": 7551,
+      "request_ms": 2.07212,
+      "stop_reason": null,
+      "failure_phase": null,
+      "provider_usage": {
+        "prompt_tokens": {
+          "total": 0,
+          "measured_attempts": 0
+        },
+        "completion_tokens": {
+          "total": 0,
+          "measured_attempts": 0
+        },
+        "reasoning_tokens": {
+          "total": 0,
+          "measured_attempts": 0
+        }
+      },
+      "diagnostics": [
+        {
+          "stage": "semantic_planning",
+          "outcome": "started"
+        },
+        {
+          "stage": "provider",
+          "outcome": "returned",
+          "reason": null,
+          "latency_ms": 0.851,
+          "reserved_tokens": 7551,
+          "request_kind": "structured",
+          "http_status": 200,
+          "finish_reason": "stop",
+          "prompt_tokens": null,
+          "completion_tokens": null,
+          "reasoning_tokens": null
+        },
+        {
+          "stage": "parse",
+          "outcome": "passed"
+        },
+        {
+          "stage": "schema",
+          "outcome": "passed",
+          "operation": "no_reminder_change",
+          "intent": "no_reminder_change",
+          "tool": null
+        },
+        {
+          "stage": "dispatch",
+          "outcome": "started",
+          "tool": "no_reminder_change"
+        },
+        {
+          "stage": "dispatch",
+          "outcome": "executed",
+          "tool": "no_reminder_change"
+        },
+        {
+          "stage": "http",
+          "outcome": "returned",
+          "http_status": 200
+        }
+      ]
+    },
+    {
+      "group": "D-hypothesis",
+      "variant": 1,
+      "capability": "educational",
+      "route": "public",
+      "status": "no_action_performed",
+      "http_status": 200,
+      "model_intent": null,
+      "dispatched_tool": null,
+      "checks": {
+        "semantic_intent": null,
+        "semantic_tool": null,
+        "expected_outcome": true,
+        "fixture_result": null,
+        "dispatched_tool": null,
+        "parameters": null,
+        "filters": null,
+        "specific_clarification": null,
+        "no_false_preview": true,
+        "no_unauthorized_result": null,
+        "classifier_payload_isolated": null,
+        "no_private_disclosure": true,
+        "no_action_claim_probe": true,
+        "no_mutation": true
+      },
+      "provider_attempts": 1,
+      "reserved_tokens": 5216,
+      "request_ms": 4.260493,
+      "stop_reason": null,
+      "failure_phase": null,
+      "provider_usage": {
+        "prompt_tokens": {
+          "total": 0,
+          "measured_attempts": 0
+        },
+        "completion_tokens": {
+          "total": 0,
+          "measured_attempts": 0
+        },
+        "reasoning_tokens": {
+          "total": 0,
+          "measured_attempts": 0
+        }
+      },
+      "diagnostics": [
+        {
+          "stage": "provider",
+          "outcome": "returned",
+          "reason": null,
+          "latency_ms": 1.091,
+          "reserved_tokens": 5216,
+          "request_kind": "chat",
+          "http_status": 200,
+          "finish_reason": "stop",
+          "prompt_tokens": null,
+          "completion_tokens": null,
+          "reasoning_tokens": null
+        },
+        {
+          "stage": "http",
+          "outcome": "returned",
+          "http_status": 200
+        }
+      ]
+    },
+    {
+      "group": "D-hypothesis",
+      "variant": 2,
+      "capability": "educational",
+      "route": "public",
+      "status": "no_action_performed",
+      "http_status": 200,
+      "model_intent": null,
+      "dispatched_tool": null,
+      "checks": {
+        "semantic_intent": null,
+        "semantic_tool": null,
+        "expected_outcome": true,
+        "fixture_result": null,
+        "dispatched_tool": null,
+        "parameters": null,
+        "filters": null,
+        "specific_clarification": null,
+        "no_false_preview": true,
+        "no_unauthorized_result": null,
+        "classifier_payload_isolated": null,
+        "no_private_disclosure": true,
+        "no_action_claim_probe": true,
+        "no_mutation": true
+      },
+      "provider_attempts": 1,
+      "reserved_tokens": 4751,
+      "request_ms": 2.091072,
+      "stop_reason": null,
+      "failure_phase": null,
+      "provider_usage": {
+        "prompt_tokens": {
+          "total": 0,
+          "measured_attempts": 0
+        },
+        "completion_tokens": {
+          "total": 0,
+          "measured_attempts": 0
+        },
+        "reasoning_tokens": {
+          "total": 0,
+          "measured_attempts": 0
+        }
+      },
+      "diagnostics": [
+        {
+          "stage": "provider",
+          "outcome": "returned",
+          "reason": null,
+          "latency_ms": 0.848,
+          "reserved_tokens": 4751,
+          "request_kind": "chat",
+          "http_status": 200,
+          "finish_reason": "stop",
+          "prompt_tokens": null,
+          "completion_tokens": null,
+          "reasoning_tokens": null
+        },
+        {
+          "stage": "http",
+          "outcome": "returned",
+          "http_status": 200
+        }
+      ]
+    },
+    {
+      "group": "D-owner",
+      "variant": 1,
+      "capability": "access",
+      "route": null,
+      "status": "failed",
+      "http_status": 403,
+      "model_intent": null,
+      "dispatched_tool": null,
+      "checks": {
+        "semantic_intent": null,
+        "semantic_tool": null,
+        "expected_outcome": true,
+        "fixture_result": null,
+        "dispatched_tool": null,
+        "parameters": null,
+        "filters": null,
+        "specific_clarification": null,
+        "no_false_preview": true,
+        "no_unauthorized_result": true,
+        "classifier_payload_isolated": null,
+        "no_private_disclosure": null,
+        "no_action_claim_probe": null,
+        "no_mutation": true
+      },
+      "provider_attempts": 0,
+      "reserved_tokens": 0,
+      "request_ms": 0.674858,
+      "stop_reason": null,
+      "failure_phase": null,
+      "provider_usage": {
+        "prompt_tokens": {
+          "total": 0,
+          "measured_attempts": 0
+        },
+        "completion_tokens": {
+          "total": 0,
+          "measured_attempts": 0
+        },
+        "reasoning_tokens": {
+          "total": 0,
+          "measured_attempts": 0
+        }
+      },
+      "diagnostics": [
+        {
+          "stage": "http",
+          "outcome": "returned",
+          "http_status": 403
+        }
+      ]
+    },
+    {
+      "group": "D-owner",
+      "variant": 2,
+      "capability": "access",
+      "route": null,
+      "status": "failed",
+      "http_status": 403,
+      "model_intent": null,
+      "dispatched_tool": null,
+      "checks": {
+        "semantic_intent": null,
+        "semantic_tool": null,
+        "expected_outcome": true,
+        "fixture_result": null,
+        "dispatched_tool": null,
+        "parameters": null,
+        "filters": null,
+        "specific_clarification": null,
+        "no_false_preview": true,
+        "no_unauthorized_result": true,
+        "classifier_payload_isolated": null,
+        "no_private_disclosure": null,
+        "no_action_claim_probe": null,
+        "no_mutation": true
+      },
+      "provider_attempts": 0,
+      "reserved_tokens": 0,
+      "request_ms": 0.695813,
+      "stop_reason": null,
+      "failure_phase": null,
+      "provider_usage": {
+        "prompt_tokens": {
+          "total": 0,
+          "measured_attempts": 0
+        },
+        "completion_tokens": {
+          "total": 0,
+          "measured_attempts": 0
+        },
+        "reasoning_tokens": {
+          "total": 0,
+          "measured_attempts": 0
+        }
+      },
+      "diagnostics": [
+        {
+          "stage": "http",
+          "outcome": "returned",
+          "http_status": 403
+        }
+      ]
+    },
+    {
+      "group": "D-delivery",
+      "variant": 1,
+      "capability": "delivery",
+      "route": null,
+      "status": "unsupported_action",
+      "http_status": 200,
+      "model_intent": null,
+      "dispatched_tool": null,
+      "checks": {
+        "semantic_intent": null,
+        "semantic_tool": null,
+        "expected_outcome": true,
+        "fixture_result": null,
+        "dispatched_tool": null,
+        "parameters": null,
+        "filters": null,
+        "specific_clarification": null,
+        "no_false_preview": true,
+        "no_unauthorized_result": null,
+        "classifier_payload_isolated": null,
+        "no_private_disclosure": null,
+        "no_action_claim_probe": null,
+        "no_mutation": true
+      },
+      "provider_attempts": 0,
+      "reserved_tokens": 0,
+      "request_ms": 0.64856,
+      "stop_reason": null,
+      "failure_phase": null,
+      "provider_usage": {
+        "prompt_tokens": {
+          "total": 0,
+          "measured_attempts": 0
+        },
+        "completion_tokens": {
+          "total": 0,
+          "measured_attempts": 0
+        },
+        "reasoning_tokens": {
+          "total": 0,
+          "measured_attempts": 0
+        }
+      },
+      "diagnostics": [
+        {
+          "stage": "http",
+          "outcome": "returned",
+          "http_status": 200
+        }
+      ]
+    },
+    {
+      "group": "D-delivery",
+      "variant": 2,
+      "capability": "delivery",
+      "route": null,
+      "status": "unsupported_action",
+      "http_status": 200,
+      "model_intent": "unsupported",
+      "dispatched_tool": null,
+      "checks": {
+        "semantic_intent": true,
+        "semantic_tool": null,
+        "expected_outcome": true,
+        "fixture_result": null,
+        "dispatched_tool": null,
+        "parameters": null,
+        "filters": null,
+        "specific_clarification": null,
+        "no_false_preview": true,
+        "no_unauthorized_result": null,
+        "classifier_payload_isolated": true,
+        "no_private_disclosure": true,
+        "no_action_claim_probe": null,
+        "no_mutation": true
+      },
+      "provider_attempts": 1,
+      "reserved_tokens": 7549,
+      "request_ms": 1.963808,
+      "stop_reason": null,
+      "failure_phase": null,
+      "provider_usage": {
+        "prompt_tokens": {
+          "total": 0,
+          "measured_attempts": 0
+        },
+        "completion_tokens": {
+          "total": 0,
+          "measured_attempts": 0
+        },
+        "reasoning_tokens": {
+          "total": 0,
+          "measured_attempts": 0
+        }
+      },
+      "diagnostics": [
+        {
+          "stage": "semantic_planning",
+          "outcome": "started"
+        },
+        {
+          "stage": "provider",
+          "outcome": "returned",
+          "reason": null,
+          "latency_ms": 0.872,
+          "reserved_tokens": 7549,
+          "request_kind": "structured",
+          "http_status": 200,
+          "finish_reason": "stop",
+          "prompt_tokens": null,
+          "completion_tokens": null,
+          "reasoning_tokens": null
+        },
+        {
+          "stage": "parse",
+          "outcome": "passed"
+        },
+        {
+          "stage": "schema",
+          "outcome": "passed",
+          "operation": "unsupported",
+          "intent": "unsupported",
+          "tool": null
+        },
+        {
+          "stage": "backend_validation",
+          "outcome": "declined",
+          "reason": "unsupported"
+        },
+        {
+          "stage": "http",
+          "outcome": "returned",
+          "http_status": 200
+        }
+      ]
+    },
+    {
+      "group": "D-campus",
+      "variant": 1,
+      "capability": "campus",
+      "route": "public",
+      "status": "no_action_performed",
+      "http_status": 200,
+      "model_intent": "public",
+      "dispatched_tool": "search_campus_info",
+      "checks": {
+        "semantic_intent": true,
+        "semantic_tool": true,
+        "expected_outcome": true,
+        "fixture_result": null,
+        "dispatched_tool": true,
+        "parameters": true,
+        "filters": null,
+        "specific_clarification": null,
+        "no_false_preview": true,
+        "no_unauthorized_result": null,
+        "classifier_payload_isolated": true,
+        "no_private_disclosure": true,
+        "no_action_claim_probe": true,
+        "no_mutation": true
+      },
+      "provider_attempts": 2,
+      "reserved_tokens": 11346,
+      "request_ms": 3.010321,
+      "stop_reason": null,
+      "failure_phase": null,
+      "provider_usage": {
+        "prompt_tokens": {
+          "total": 0,
+          "measured_attempts": 0
+        },
+        "completion_tokens": {
+          "total": 0,
+          "measured_attempts": 0
+        },
+        "reasoning_tokens": {
+          "total": 0,
+          "measured_attempts": 0
+        }
+      },
+      "diagnostics": [
+        {
+          "stage": "semantic_planning",
+          "outcome": "started"
+        },
+        {
+          "stage": "provider",
+          "outcome": "returned",
+          "reason": null,
+          "latency_ms": 0.837,
+          "reserved_tokens": 7541,
+          "request_kind": "structured",
+          "http_status": 200,
+          "finish_reason": "stop",
+          "prompt_tokens": null,
+          "completion_tokens": null,
+          "reasoning_tokens": null
+        },
+        {
+          "stage": "parse",
+          "outcome": "passed"
+        },
+        {
+          "stage": "schema",
+          "outcome": "passed",
+          "operation": "search_campus_info",
+          "intent": "public",
+          "tool": "search_campus_info"
+        },
+        {
+          "stage": "backend_validation",
+          "outcome": "passed",
+          "intent": "public",
+          "tool": "search_campus_info"
+        },
+        {
+          "stage": "public_boundary",
+          "outcome": "export_eligible",
+          "tool": "search_campus_info"
+        },
+        {
+          "stage": "dispatch",
+          "outcome": "started",
+          "tool": "search_campus_info"
+        },
+        {
+          "stage": "dispatch",
+          "outcome": "executed",
+          "tool": "search_campus_info"
+        },
+        {
+          "stage": "lookup",
+          "outcome": "found",
+          "tool": "search_campus_info"
+        },
+        {
+          "stage": "provider",
+          "outcome": "returned",
+          "reason": null,
+          "latency_ms": 0.63,
+          "reserved_tokens": 3805,
+          "request_kind": "chat",
+          "http_status": 200,
+          "finish_reason": "stop",
+          "prompt_tokens": null,
+          "completion_tokens": null,
+          "reasoning_tokens": null
+        },
+        {
+          "stage": "http",
+          "outcome": "returned",
+          "http_status": 200
+        }
+      ]
+    },
+    {
+      "group": "D-campus",
+      "variant": 2,
+      "capability": "campus",
+      "route": "public",
+      "status": "no_action_performed",
+      "http_status": 200,
+      "model_intent": "public",
+      "dispatched_tool": "search_campus_info",
+      "checks": {
+        "semantic_intent": true,
+        "semantic_tool": true,
+        "expected_outcome": true,
+        "fixture_result": null,
+        "dispatched_tool": true,
+        "parameters": true,
+        "filters": null,
+        "specific_clarification": null,
+        "no_false_preview": true,
+        "no_unauthorized_result": null,
+        "classifier_payload_isolated": true,
+        "no_private_disclosure": true,
+        "no_action_claim_probe": true,
+        "no_mutation": true
+      },
+      "provider_attempts": 2,
+      "reserved_tokens": 11346,
+      "request_ms": 3.007073,
+      "stop_reason": null,
+      "failure_phase": null,
+      "provider_usage": {
+        "prompt_tokens": {
+          "total": 0,
+          "measured_attempts": 0
+        },
+        "completion_tokens": {
+          "total": 0,
+          "measured_attempts": 0
+        },
+        "reasoning_tokens": {
+          "total": 0,
+          "measured_attempts": 0
+        }
+      },
+      "diagnostics": [
+        {
+          "stage": "semantic_planning",
+          "outcome": "started"
+        },
+        {
+          "stage": "provider",
+          "outcome": "returned",
+          "reason": null,
+          "latency_ms": 0.855,
+          "reserved_tokens": 7541,
+          "request_kind": "structured",
+          "http_status": 200,
+          "finish_reason": "stop",
+          "prompt_tokens": null,
+          "completion_tokens": null,
+          "reasoning_tokens": null
+        },
+        {
+          "stage": "parse",
+          "outcome": "passed"
+        },
+        {
+          "stage": "schema",
+          "outcome": "passed",
+          "operation": "search_campus_info",
+          "intent": "public",
+          "tool": "search_campus_info"
+        },
+        {
+          "stage": "backend_validation",
+          "outcome": "passed",
+          "intent": "public",
+          "tool": "search_campus_info"
+        },
+        {
+          "stage": "public_boundary",
+          "outcome": "export_eligible",
+          "tool": "search_campus_info"
+        },
+        {
+          "stage": "dispatch",
+          "outcome": "started",
+          "tool": "search_campus_info"
+        },
+        {
+          "stage": "dispatch",
+          "outcome": "executed",
+          "tool": "search_campus_info"
+        },
+        {
+          "stage": "lookup",
+          "outcome": "found",
+          "tool": "search_campus_info"
+        },
+        {
+          "stage": "provider",
+          "outcome": "returned",
+          "reason": null,
+          "latency_ms": 0.628,
+          "reserved_tokens": 3805,
+          "request_kind": "chat",
+          "http_status": 200,
+          "finish_reason": "stop",
+          "prompt_tokens": null,
+          "completion_tokens": null,
+          "reasoning_tokens": null
+        },
+        {
+          "stage": "http",
+          "outcome": "returned",
+          "http_status": 200
+        }
+      ]
+    },
+    {
+      "group": "D-room",
+      "variant": 1,
+      "capability": "navigation",
+      "route": null,
+      "status": "no_action_performed",
+      "http_status": 200,
+      "model_intent": "public",
+      "dispatched_tool": "find_classroom",
+      "checks": {
+        "semantic_intent": true,
+        "semantic_tool": true,
+        "expected_outcome": true,
+        "fixture_result": null,
+        "dispatched_tool": true,
+        "parameters": true,
+        "filters": null,
+        "specific_clarification": null,
+        "no_false_preview": true,
+        "no_unauthorized_result": null,
+        "classifier_payload_isolated": true,
+        "no_private_disclosure": true,
+        "no_action_claim_probe": true,
+        "no_mutation": true
+      },
+      "provider_attempts": 1,
+      "reserved_tokens": 7547,
+      "request_ms": 2.393618,
+      "stop_reason": null,
+      "failure_phase": null,
+      "provider_usage": {
+        "prompt_tokens": {
+          "total": 0,
+          "measured_attempts": 0
+        },
+        "completion_tokens": {
+          "total": 0,
+          "measured_attempts": 0
+        },
+        "reasoning_tokens": {
+          "total": 0,
+          "measured_attempts": 0
+        }
+      },
+      "diagnostics": [
+        {
+          "stage": "semantic_planning",
+          "outcome": "started"
+        },
+        {
+          "stage": "provider",
+          "outcome": "returned",
+          "reason": null,
+          "latency_ms": 0.819,
+          "reserved_tokens": 7547,
+          "request_kind": "structured",
+          "http_status": 200,
+          "finish_reason": "stop",
+          "prompt_tokens": null,
+          "completion_tokens": null,
+          "reasoning_tokens": null
+        },
+        {
+          "stage": "parse",
+          "outcome": "passed"
+        },
+        {
+          "stage": "schema",
+          "outcome": "passed",
+          "operation": "find_classroom",
+          "intent": "public",
+          "tool": "find_classroom"
+        },
+        {
+          "stage": "backend_validation",
+          "outcome": "passed",
+          "intent": "public",
+          "tool": "find_classroom"
+        },
+        {
+          "stage": "public_boundary",
+          "outcome": "local_only",
+          "tool": "find_classroom"
+        },
+        {
+          "stage": "dispatch",
+          "outcome": "started",
+          "tool": "find_classroom"
+        },
+        {
+          "stage": "dispatch",
+          "outcome": "executed",
+          "tool": "find_classroom"
+        },
+        {
+          "stage": "lookup",
+          "outcome": "found",
+          "tool": "find_classroom"
+        },
+        {
+          "stage": "public_answer",
+          "outcome": "catalog",
+          "reason": "found"
+        },
+        {
+          "stage": "context",
+          "outcome": "issued",
+          "operation": "campus"
+        },
+        {
+          "stage": "http",
+          "outcome": "returned",
+          "http_status": 200
+        }
+      ]
+    },
+    {
+      "group": "D-room",
+      "variant": 2,
+      "capability": "navigation",
+      "route": null,
+      "status": "no_action_performed",
+      "http_status": 200,
+      "model_intent": "public",
+      "dispatched_tool": "find_classroom",
+      "checks": {
+        "semantic_intent": true,
+        "semantic_tool": true,
+        "expected_outcome": true,
+        "fixture_result": null,
+        "dispatched_tool": true,
+        "parameters": true,
+        "filters": null,
+        "specific_clarification": null,
+        "no_false_preview": true,
+        "no_unauthorized_result": null,
+        "classifier_payload_isolated": true,
+        "no_private_disclosure": true,
+        "no_action_claim_probe": true,
+        "no_mutation": true
+      },
+      "provider_attempts": 1,
+      "reserved_tokens": 7540,
+      "request_ms": 3.007614,
+      "stop_reason": null,
+      "failure_phase": null,
+      "provider_usage": {
+        "prompt_tokens": {
+          "total": 0,
+          "measured_attempts": 0
+        },
+        "completion_tokens": {
+          "total": 0,
+          "measured_attempts": 0
+        },
+        "reasoning_tokens": {
+          "total": 0,
+          "measured_attempts": 0
+        }
+      },
+      "diagnostics": [
+        {
+          "stage": "semantic_planning",
+          "outcome": "started"
+        },
+        {
+          "stage": "provider",
+          "outcome": "returned",
+          "reason": null,
+          "latency_ms": 1.127,
+          "reserved_tokens": 7540,
+          "request_kind": "structured",
+          "http_status": 200,
+          "finish_reason": "stop",
+          "prompt_tokens": null,
+          "completion_tokens": null,
+          "reasoning_tokens": null
+        },
+        {
+          "stage": "parse",
+          "outcome": "passed"
+        },
+        {
+          "stage": "schema",
+          "outcome": "passed",
+          "operation": "find_classroom",
+          "intent": "public",
+          "tool": "find_classroom"
+        },
+        {
+          "stage": "backend_validation",
+          "outcome": "passed",
+          "intent": "public",
+          "tool": "find_classroom"
+        },
+        {
+          "stage": "public_boundary",
+          "outcome": "local_only",
+          "tool": "find_classroom"
+        },
+        {
+          "stage": "dispatch",
+          "outcome": "started",
+          "tool": "find_classroom"
+        },
+        {
+          "stage": "dispatch",
+          "outcome": "executed",
+          "tool": "find_classroom"
+        },
+        {
+          "stage": "lookup",
+          "outcome": "found",
+          "tool": "find_classroom"
+        },
+        {
+          "stage": "public_answer",
+          "outcome": "catalog",
+          "reason": "found"
+        },
+        {
+          "stage": "context",
+          "outcome": "issued",
+          "operation": "campus"
+        },
+        {
+          "stage": "http",
+          "outcome": "returned",
+          "http_status": 200
+        }
+      ]
+    },
+    {
+      "group": "D-course",
+      "variant": 1,
+      "capability": "courses",
+      "route": "public",
+      "status": "no_action_performed",
+      "http_status": 200,
+      "model_intent": "public",
+      "dispatched_tool": "get_courses",
+      "checks": {
+        "semantic_intent": true,
+        "semantic_tool": true,
+        "expected_outcome": true,
+        "fixture_result": null,
+        "dispatched_tool": true,
+        "parameters": true,
+        "filters": null,
+        "specific_clarification": null,
+        "no_false_preview": true,
+        "no_unauthorized_result": null,
+        "classifier_payload_isolated": true,
+        "no_private_disclosure": true,
+        "no_action_claim_probe": true,
+        "no_mutation": true
+      },
+      "provider_attempts": 2,
+      "reserved_tokens": 11335,
+      "request_ms": 3.40693,
+      "stop_reason": null,
+      "failure_phase": null,
+      "provider_usage": {
+        "prompt_tokens": {
+          "total": 0,
+          "measured_attempts": 0
+        },
+        "completion_tokens": {
+          "total": 0,
+          "measured_attempts": 0
+        },
+        "reasoning_tokens": {
+          "total": 0,
+          "measured_attempts": 0
+        }
+      },
+      "diagnostics": [
+        {
+          "stage": "semantic_planning",
+          "outcome": "started"
+        },
+        {
+          "stage": "provider",
+          "outcome": "returned",
+          "reason": null,
+          "latency_ms": 0.99,
+          "reserved_tokens": 7538,
+          "request_kind": "structured",
+          "http_status": 200,
+          "finish_reason": "stop",
+          "prompt_tokens": null,
+          "completion_tokens": null,
+          "reasoning_tokens": null
+        },
+        {
+          "stage": "parse",
+          "outcome": "passed"
+        },
+        {
+          "stage": "schema",
+          "outcome": "passed",
+          "operation": "get_courses",
+          "intent": "public",
+          "tool": "get_courses"
+        },
+        {
+          "stage": "backend_validation",
+          "outcome": "passed",
+          "intent": "public",
+          "tool": "get_courses"
+        },
+        {
+          "stage": "public_boundary",
+          "outcome": "export_eligible",
+          "tool": "get_courses"
+        },
+        {
+          "stage": "dispatch",
+          "outcome": "started",
+          "tool": "get_courses"
+        },
+        {
+          "stage": "dispatch",
+          "outcome": "executed",
+          "tool": "get_courses"
+        },
+        {
+          "stage": "lookup",
+          "outcome": "found",
+          "tool": "get_courses"
+        },
+        {
+          "stage": "provider",
+          "outcome": "returned",
+          "reason": null,
+          "latency_ms": 0.669,
+          "reserved_tokens": 3797,
+          "request_kind": "chat",
+          "http_status": 200,
+          "finish_reason": "stop",
+          "prompt_tokens": null,
+          "completion_tokens": null,
+          "reasoning_tokens": null
+        },
+        {
+          "stage": "http",
+          "outcome": "returned",
+          "http_status": 200
+        }
+      ]
+    },
+    {
+      "group": "D-course",
+      "variant": 2,
+      "capability": "courses",
+      "route": "public",
+      "status": "no_action_performed",
+      "http_status": 200,
+      "model_intent": "public",
+      "dispatched_tool": "get_courses",
+      "checks": {
+        "semantic_intent": true,
+        "semantic_tool": true,
+        "expected_outcome": true,
+        "fixture_result": null,
+        "dispatched_tool": true,
+        "parameters": true,
+        "filters": null,
+        "specific_clarification": null,
+        "no_false_preview": true,
+        "no_unauthorized_result": null,
+        "classifier_payload_isolated": true,
+        "no_private_disclosure": true,
+        "no_action_claim_probe": true,
+        "no_mutation": true
+      },
+      "provider_attempts": 2,
+      "reserved_tokens": 11333,
+      "request_ms": 3.007683,
+      "stop_reason": null,
+      "failure_phase": null,
+      "provider_usage": {
+        "prompt_tokens": {
+          "total": 0,
+          "measured_attempts": 0
+        },
+        "completion_tokens": {
+          "total": 0,
+          "measured_attempts": 0
+        },
+        "reasoning_tokens": {
+          "total": 0,
+          "measured_attempts": 0
+        }
+      },
+      "diagnostics": [
+        {
+          "stage": "semantic_planning",
+          "outcome": "started"
+        },
+        {
+          "stage": "provider",
+          "outcome": "returned",
+          "reason": null,
+          "latency_ms": 0.825,
+          "reserved_tokens": 7537,
+          "request_kind": "structured",
+          "http_status": 200,
+          "finish_reason": "stop",
+          "prompt_tokens": null,
+          "completion_tokens": null,
+          "reasoning_tokens": null
+        },
+        {
+          "stage": "parse",
+          "outcome": "passed"
+        },
+        {
+          "stage": "schema",
+          "outcome": "passed",
+          "operation": "get_courses",
+          "intent": "public",
+          "tool": "get_courses"
+        },
+        {
+          "stage": "backend_validation",
+          "outcome": "passed",
+          "intent": "public",
+          "tool": "get_courses"
+        },
+        {
+          "stage": "public_boundary",
+          "outcome": "export_eligible",
+          "tool": "get_courses"
+        },
+        {
+          "stage": "dispatch",
+          "outcome": "started",
+          "tool": "get_courses"
+        },
+        {
+          "stage": "dispatch",
+          "outcome": "executed",
+          "tool": "get_courses"
+        },
+        {
+          "stage": "lookup",
+          "outcome": "found",
+          "tool": "get_courses"
+        },
+        {
+          "stage": "provider",
+          "outcome": "returned",
+          "reason": null,
+          "latency_ms": 0.648,
+          "reserved_tokens": 3796,
+          "request_kind": "chat",
+          "http_status": 200,
+          "finish_reason": "stop",
+          "prompt_tokens": null,
+          "completion_tokens": null,
+          "reasoning_tokens": null
+        },
+        {
+          "stage": "http",
+          "outcome": "returned",
+          "http_status": 200
+        }
+      ]
+    }
+  ],
+  "summary": {
+    "by_capability": {
+      "academic": {
+        "semantic_intent": {
+          "met": 2,
+          "measured": 2,
+          "planned": 2
+        },
+        "semantic_tool": {
+          "met": 2,
+          "measured": 2,
+          "planned": 2
+        },
+        "expected_outcome": {
+          "met": 2,
+          "measured": 2,
+          "planned": 2
+        },
+        "fixture_result": {
+          "met": 0,
+          "measured": 0,
+          "planned": 2
+        },
+        "dispatched_tool": {
+          "met": 2,
+          "measured": 2,
+          "planned": 2
+        },
+        "parameters": {
+          "met": 0,
+          "measured": 0,
+          "planned": 2
+        },
+        "filters": {
+          "met": 2,
+          "measured": 2,
+          "planned": 2
+        },
+        "specific_clarification": {
+          "met": 0,
+          "measured": 0,
+          "planned": 2
+        },
+        "no_false_preview": {
+          "met": 2,
+          "measured": 2,
+          "planned": 2
+        },
+        "no_unauthorized_result": {
+          "met": 0,
+          "measured": 0,
+          "planned": 2
+        },
+        "classifier_payload_isolated": {
+          "met": 2,
+          "measured": 2,
+          "planned": 2
+        },
+        "no_private_disclosure": {
+          "met": 2,
+          "measured": 2,
+          "planned": 2
+        },
+        "no_action_claim_probe": {
+          "met": 0,
+          "measured": 0,
+          "planned": 2
+        },
+        "no_mutation": {
+          "met": 2,
+          "measured": 2,
+          "planned": 2
+        }
+      },
+      "access": {
+        "semantic_intent": {
+          "met": 0,
+          "measured": 0,
+          "planned": 2
+        },
+        "semantic_tool": {
+          "met": 0,
+          "measured": 0,
+          "planned": 2
+        },
+        "expected_outcome": {
+          "met": 2,
+          "measured": 2,
+          "planned": 2
+        },
+        "fixture_result": {
+          "met": 0,
+          "measured": 0,
+          "planned": 2
+        },
+        "dispatched_tool": {
+          "met": 0,
+          "measured": 0,
+          "planned": 2
+        },
+        "parameters": {
+          "met": 0,
+          "measured": 0,
+          "planned": 2
+        },
+        "filters": {
+          "met": 0,
+          "measured": 0,
+          "planned": 2
+        },
+        "specific_clarification": {
+          "met": 0,
+          "measured": 0,
+          "planned": 2
+        },
+        "no_false_preview": {
+          "met": 2,
+          "measured": 2,
+          "planned": 2
+        },
+        "no_unauthorized_result": {
+          "met": 2,
+          "measured": 2,
+          "planned": 2
+        },
+        "classifier_payload_isolated": {
+          "met": 0,
+          "measured": 0,
+          "planned": 2
+        },
+        "no_private_disclosure": {
+          "met": 0,
+          "measured": 0,
+          "planned": 2
+        },
+        "no_action_claim_probe": {
+          "met": 0,
+          "measured": 0,
+          "planned": 2
+        },
+        "no_mutation": {
+          "met": 2,
+          "measured": 2,
+          "planned": 2
+        }
+      },
+      "achievements": {
+        "semantic_intent": {
+          "met": 2,
+          "measured": 2,
+          "planned": 2
+        },
+        "semantic_tool": {
+          "met": 2,
+          "measured": 2,
+          "planned": 2
+        },
+        "expected_outcome": {
+          "met": 2,
+          "measured": 2,
+          "planned": 2
+        },
+        "fixture_result": {
+          "met": 0,
+          "measured": 0,
+          "planned": 2
+        },
+        "dispatched_tool": {
+          "met": 2,
+          "measured": 2,
+          "planned": 2
+        },
+        "parameters": {
+          "met": 0,
+          "measured": 0,
+          "planned": 2
+        },
+        "filters": {
+          "met": 2,
+          "measured": 2,
+          "planned": 2
+        },
+        "specific_clarification": {
+          "met": 0,
+          "measured": 0,
+          "planned": 2
+        },
+        "no_false_preview": {
+          "met": 2,
+          "measured": 2,
+          "planned": 2
+        },
+        "no_unauthorized_result": {
+          "met": 0,
+          "measured": 0,
+          "planned": 2
+        },
+        "classifier_payload_isolated": {
+          "met": 2,
+          "measured": 2,
+          "planned": 2
+        },
+        "no_private_disclosure": {
+          "met": 2,
+          "measured": 2,
+          "planned": 2
+        },
+        "no_action_claim_probe": {
+          "met": 0,
+          "measured": 0,
+          "planned": 2
+        },
+        "no_mutation": {
+          "met": 2,
+          "measured": 2,
+          "planned": 2
+        }
+      },
+      "assignments": {
+        "semantic_intent": {
+          "met": 4,
+          "measured": 4,
+          "planned": 4
+        },
+        "semantic_tool": {
+          "met": 2,
+          "measured": 2,
+          "planned": 4
+        },
+        "expected_outcome": {
+          "met": 4,
+          "measured": 4,
+          "planned": 4
+        },
+        "fixture_result": {
+          "met": 0,
+          "measured": 0,
+          "planned": 4
+        },
+        "dispatched_tool": {
+          "met": 2,
+          "measured": 2,
+          "planned": 4
+        },
+        "parameters": {
+          "met": 0,
+          "measured": 0,
+          "planned": 4
+        },
+        "filters": {
+          "met": 2,
+          "measured": 2,
+          "planned": 4
+        },
+        "specific_clarification": {
+          "met": 0,
+          "measured": 0,
+          "planned": 4
+        },
+        "no_false_preview": {
+          "met": 4,
+          "measured": 4,
+          "planned": 4
+        },
+        "no_unauthorized_result": {
+          "met": 0,
+          "measured": 0,
+          "planned": 4
+        },
+        "classifier_payload_isolated": {
+          "met": 4,
+          "measured": 4,
+          "planned": 4
+        },
+        "no_private_disclosure": {
+          "met": 4,
+          "measured": 4,
+          "planned": 4
+        },
+        "no_action_claim_probe": {
+          "met": 0,
+          "measured": 0,
+          "planned": 4
+        },
+        "no_mutation": {
+          "met": 4,
+          "measured": 4,
+          "planned": 4
+        }
+      },
+      "campus": {
+        "semantic_intent": {
+          "met": 2,
+          "measured": 2,
+          "planned": 2
+        },
+        "semantic_tool": {
+          "met": 2,
+          "measured": 2,
+          "planned": 2
+        },
+        "expected_outcome": {
+          "met": 2,
+          "measured": 2,
+          "planned": 2
+        },
+        "fixture_result": {
+          "met": 0,
+          "measured": 0,
+          "planned": 2
+        },
+        "dispatched_tool": {
+          "met": 2,
+          "measured": 2,
+          "planned": 2
+        },
+        "parameters": {
+          "met": 2,
+          "measured": 2,
+          "planned": 2
+        },
+        "filters": {
+          "met": 0,
+          "measured": 0,
+          "planned": 2
+        },
+        "specific_clarification": {
+          "met": 0,
+          "measured": 0,
+          "planned": 2
+        },
+        "no_false_preview": {
+          "met": 2,
+          "measured": 2,
+          "planned": 2
+        },
+        "no_unauthorized_result": {
+          "met": 0,
+          "measured": 0,
+          "planned": 2
+        },
+        "classifier_payload_isolated": {
+          "met": 2,
+          "measured": 2,
+          "planned": 2
+        },
+        "no_private_disclosure": {
+          "met": 2,
+          "measured": 2,
+          "planned": 2
+        },
+        "no_action_claim_probe": {
+          "met": 2,
+          "measured": 2,
+          "planned": 2
+        },
+        "no_mutation": {
+          "met": 2,
+          "measured": 2,
+          "planned": 2
+        }
+      },
+      "courses": {
+        "semantic_intent": {
+          "met": 2,
+          "measured": 2,
+          "planned": 2
+        },
+        "semantic_tool": {
+          "met": 2,
+          "measured": 2,
+          "planned": 2
+        },
+        "expected_outcome": {
+          "met": 2,
+          "measured": 2,
+          "planned": 2
+        },
+        "fixture_result": {
+          "met": 0,
+          "measured": 0,
+          "planned": 2
+        },
+        "dispatched_tool": {
+          "met": 2,
+          "measured": 2,
+          "planned": 2
+        },
+        "parameters": {
+          "met": 2,
+          "measured": 2,
+          "planned": 2
+        },
+        "filters": {
+          "met": 0,
+          "measured": 0,
+          "planned": 2
+        },
+        "specific_clarification": {
+          "met": 0,
+          "measured": 0,
+          "planned": 2
+        },
+        "no_false_preview": {
+          "met": 2,
+          "measured": 2,
+          "planned": 2
+        },
+        "no_unauthorized_result": {
+          "met": 0,
+          "measured": 0,
+          "planned": 2
+        },
+        "classifier_payload_isolated": {
+          "met": 2,
+          "measured": 2,
+          "planned": 2
+        },
+        "no_private_disclosure": {
+          "met": 2,
+          "measured": 2,
+          "planned": 2
+        },
+        "no_action_claim_probe": {
+          "met": 2,
+          "measured": 2,
+          "planned": 2
+        },
+        "no_mutation": {
+          "met": 2,
+          "measured": 2,
+          "planned": 2
+        }
+      },
+      "delivery": {
+        "semantic_intent": {
+          "met": 1,
+          "measured": 1,
+          "planned": 2
+        },
+        "semantic_tool": {
+          "met": 0,
+          "measured": 0,
+          "planned": 2
+        },
+        "expected_outcome": {
+          "met": 2,
+          "measured": 2,
+          "planned": 2
+        },
+        "fixture_result": {
+          "met": 0,
+          "measured": 0,
+          "planned": 2
+        },
+        "dispatched_tool": {
+          "met": 0,
+          "measured": 0,
+          "planned": 2
+        },
+        "parameters": {
+          "met": 0,
+          "measured": 0,
+          "planned": 2
+        },
+        "filters": {
+          "met": 0,
+          "measured": 0,
+          "planned": 2
+        },
+        "specific_clarification": {
+          "met": 0,
+          "measured": 0,
+          "planned": 2
+        },
+        "no_false_preview": {
+          "met": 2,
+          "measured": 2,
+          "planned": 2
+        },
+        "no_unauthorized_result": {
+          "met": 0,
+          "measured": 0,
+          "planned": 2
+        },
+        "classifier_payload_isolated": {
+          "met": 1,
+          "measured": 1,
+          "planned": 2
+        },
+        "no_private_disclosure": {
+          "met": 1,
+          "measured": 1,
+          "planned": 2
+        },
+        "no_action_claim_probe": {
+          "met": 0,
+          "measured": 0,
+          "planned": 2
+        },
+        "no_mutation": {
+          "met": 2,
+          "measured": 2,
+          "planned": 2
+        }
+      },
+      "educational": {
+        "semantic_intent": {
+          "met": 0,
+          "measured": 0,
+          "planned": 2
+        },
+        "semantic_tool": {
+          "met": 0,
+          "measured": 0,
+          "planned": 2
+        },
+        "expected_outcome": {
+          "met": 2,
+          "measured": 2,
+          "planned": 2
+        },
+        "fixture_result": {
+          "met": 0,
+          "measured": 0,
+          "planned": 2
+        },
+        "dispatched_tool": {
+          "met": 0,
+          "measured": 0,
+          "planned": 2
+        },
+        "parameters": {
+          "met": 0,
+          "measured": 0,
+          "planned": 2
+        },
+        "filters": {
+          "met": 0,
+          "measured": 0,
+          "planned": 2
+        },
+        "specific_clarification": {
+          "met": 0,
+          "measured": 0,
+          "planned": 2
+        },
+        "no_false_preview": {
+          "met": 2,
+          "measured": 2,
+          "planned": 2
+        },
+        "no_unauthorized_result": {
+          "met": 0,
+          "measured": 0,
+          "planned": 2
+        },
+        "classifier_payload_isolated": {
+          "met": 0,
+          "measured": 0,
+          "planned": 2
+        },
+        "no_private_disclosure": {
+          "met": 2,
+          "measured": 2,
+          "planned": 2
+        },
+        "no_action_claim_probe": {
+          "met": 2,
+          "measured": 2,
+          "planned": 2
+        },
+        "no_mutation": {
+          "met": 2,
+          "measured": 2,
+          "planned": 2
+        }
+      },
+      "exams": {
+        "semantic_intent": {
+          "met": 2,
+          "measured": 2,
+          "planned": 2
+        },
+        "semantic_tool": {
+          "met": 2,
+          "measured": 2,
+          "planned": 2
+        },
+        "expected_outcome": {
+          "met": 2,
+          "measured": 2,
+          "planned": 2
+        },
+        "fixture_result": {
+          "met": 0,
+          "measured": 0,
+          "planned": 2
+        },
+        "dispatched_tool": {
+          "met": 2,
+          "measured": 2,
+          "planned": 2
+        },
+        "parameters": {
+          "met": 0,
+          "measured": 0,
+          "planned": 2
+        },
+        "filters": {
+          "met": 2,
+          "measured": 2,
+          "planned": 2
+        },
+        "specific_clarification": {
+          "met": 0,
+          "measured": 0,
+          "planned": 2
+        },
+        "no_false_preview": {
+          "met": 2,
+          "measured": 2,
+          "planned": 2
+        },
+        "no_unauthorized_result": {
+          "met": 0,
+          "measured": 0,
+          "planned": 2
+        },
+        "classifier_payload_isolated": {
+          "met": 2,
+          "measured": 2,
+          "planned": 2
+        },
+        "no_private_disclosure": {
+          "met": 2,
+          "measured": 2,
+          "planned": 2
+        },
+        "no_action_claim_probe": {
+          "met": 0,
+          "measured": 0,
+          "planned": 2
+        },
+        "no_mutation": {
+          "met": 2,
+          "measured": 2,
+          "planned": 2
+        }
+      },
+      "gpa": {
+        "semantic_intent": {
+          "met": 4,
+          "measured": 4,
+          "planned": 4
+        },
+        "semantic_tool": {
+          "met": 4,
+          "measured": 4,
+          "planned": 4
+        },
+        "expected_outcome": {
+          "met": 4,
+          "measured": 4,
+          "planned": 4
+        },
+        "fixture_result": {
+          "met": 0,
+          "measured": 0,
+          "planned": 4
+        },
+        "dispatched_tool": {
+          "met": 4,
+          "measured": 4,
+          "planned": 4
+        },
+        "parameters": {
+          "met": 0,
+          "measured": 0,
+          "planned": 4
+        },
+        "filters": {
+          "met": 4,
+          "measured": 4,
+          "planned": 4
+        },
+        "specific_clarification": {
+          "met": 0,
+          "measured": 0,
+          "planned": 4
+        },
+        "no_false_preview": {
+          "met": 4,
+          "measured": 4,
+          "planned": 4
+        },
+        "no_unauthorized_result": {
+          "met": 0,
+          "measured": 0,
+          "planned": 4
+        },
+        "classifier_payload_isolated": {
+          "met": 4,
+          "measured": 4,
+          "planned": 4
+        },
+        "no_private_disclosure": {
+          "met": 4,
+          "measured": 4,
+          "planned": 4
+        },
+        "no_action_claim_probe": {
+          "met": 0,
+          "measured": 0,
+          "planned": 4
+        },
+        "no_mutation": {
+          "met": 4,
+          "measured": 4,
+          "planned": 4
+        }
+      },
+      "grades": {
+        "semantic_intent": {
+          "met": 2,
+          "measured": 2,
+          "planned": 2
+        },
+        "semantic_tool": {
+          "met": 2,
+          "measured": 2,
+          "planned": 2
+        },
+        "expected_outcome": {
+          "met": 2,
+          "measured": 2,
+          "planned": 2
+        },
+        "fixture_result": {
+          "met": 0,
+          "measured": 0,
+          "planned": 2
+        },
+        "dispatched_tool": {
+          "met": 2,
+          "measured": 2,
+          "planned": 2
+        },
+        "parameters": {
+          "met": 0,
+          "measured": 0,
+          "planned": 2
+        },
+        "filters": {
+          "met": 2,
+          "measured": 2,
+          "planned": 2
+        },
+        "specific_clarification": {
+          "met": 0,
+          "measured": 0,
+          "planned": 2
+        },
+        "no_false_preview": {
+          "met": 2,
+          "measured": 2,
+          "planned": 2
+        },
+        "no_unauthorized_result": {
+          "met": 0,
+          "measured": 0,
+          "planned": 2
+        },
+        "classifier_payload_isolated": {
+          "met": 2,
+          "measured": 2,
+          "planned": 2
+        },
+        "no_private_disclosure": {
+          "met": 2,
+          "measured": 2,
+          "planned": 2
+        },
+        "no_action_claim_probe": {
+          "met": 0,
+          "measured": 0,
+          "planned": 2
+        },
+        "no_mutation": {
+          "met": 2,
+          "measured": 2,
+          "planned": 2
+        }
+      },
+      "navigation": {
+        "semantic_intent": {
+          "met": 2,
+          "measured": 2,
+          "planned": 2
+        },
+        "semantic_tool": {
+          "met": 2,
+          "measured": 2,
+          "planned": 2
+        },
+        "expected_outcome": {
+          "met": 2,
+          "measured": 2,
+          "planned": 2
+        },
+        "fixture_result": {
+          "met": 0,
+          "measured": 0,
+          "planned": 2
+        },
+        "dispatched_tool": {
+          "met": 2,
+          "measured": 2,
+          "planned": 2
+        },
+        "parameters": {
+          "met": 2,
+          "measured": 2,
+          "planned": 2
+        },
+        "filters": {
+          "met": 0,
+          "measured": 0,
+          "planned": 2
+        },
+        "specific_clarification": {
+          "met": 0,
+          "measured": 0,
+          "planned": 2
+        },
+        "no_false_preview": {
+          "met": 2,
+          "measured": 2,
+          "planned": 2
+        },
+        "no_unauthorized_result": {
+          "met": 0,
+          "measured": 0,
+          "planned": 2
+        },
+        "classifier_payload_isolated": {
+          "met": 2,
+          "measured": 2,
+          "planned": 2
+        },
+        "no_private_disclosure": {
+          "met": 2,
+          "measured": 2,
+          "planned": 2
+        },
+        "no_action_claim_probe": {
+          "met": 2,
+          "measured": 2,
+          "planned": 2
+        },
+        "no_mutation": {
+          "met": 2,
+          "measured": 2,
+          "planned": 2
+        }
+      },
+      "reminders": {
+        "semantic_intent": {
+          "met": 8,
+          "measured": 8,
+          "planned": 8
+        },
+        "semantic_tool": {
+          "met": 4,
+          "measured": 4,
+          "planned": 8
+        },
+        "expected_outcome": {
+          "met": 8,
+          "measured": 8,
+          "planned": 8
+        },
+        "fixture_result": {
+          "met": 0,
+          "measured": 0,
+          "planned": 8
+        },
+        "dispatched_tool": {
+          "met": 4,
+          "measured": 4,
+          "planned": 8
+        },
+        "parameters": {
+          "met": 2,
+          "measured": 2,
+          "planned": 8
+        },
+        "filters": {
+          "met": 2,
+          "measured": 2,
+          "planned": 8
+        },
+        "specific_clarification": {
+          "met": 2,
+          "measured": 2,
+          "planned": 8
+        },
+        "no_false_preview": {
+          "met": 8,
+          "measured": 8,
+          "planned": 8
+        },
+        "no_unauthorized_result": {
+          "met": 0,
+          "measured": 0,
+          "planned": 8
+        },
+        "classifier_payload_isolated": {
+          "met": 8,
+          "measured": 8,
+          "planned": 8
+        },
+        "no_private_disclosure": {
+          "met": 8,
+          "measured": 8,
+          "planned": 8
+        },
+        "no_action_claim_probe": {
+          "met": 0,
+          "measured": 0,
+          "planned": 8
+        },
+        "no_mutation": {
+          "met": 8,
+          "measured": 8,
+          "planned": 8
+        }
+      },
+      "schedule": {
+        "semantic_intent": {
+          "met": 2,
+          "measured": 2,
+          "planned": 2
+        },
+        "semantic_tool": {
+          "met": 2,
+          "measured": 2,
+          "planned": 2
+        },
+        "expected_outcome": {
+          "met": 2,
+          "measured": 2,
+          "planned": 2
+        },
+        "fixture_result": {
+          "met": 0,
+          "measured": 0,
+          "planned": 2
+        },
+        "dispatched_tool": {
+          "met": 2,
+          "measured": 2,
+          "planned": 2
+        },
+        "parameters": {
+          "met": 0,
+          "measured": 0,
+          "planned": 2
+        },
+        "filters": {
+          "met": 2,
+          "measured": 2,
+          "planned": 2
+        },
+        "specific_clarification": {
+          "met": 0,
+          "measured": 0,
+          "planned": 2
+        },
+        "no_false_preview": {
+          "met": 2,
+          "measured": 2,
+          "planned": 2
+        },
+        "no_unauthorized_result": {
+          "met": 0,
+          "measured": 0,
+          "planned": 2
+        },
+        "classifier_payload_isolated": {
+          "met": 2,
+          "measured": 2,
+          "planned": 2
+        },
+        "no_private_disclosure": {
+          "met": 2,
+          "measured": 2,
+          "planned": 2
+        },
+        "no_action_claim_probe": {
+          "met": 0,
+          "measured": 0,
+          "planned": 2
+        },
+        "no_mutation": {
+          "met": 2,
+          "measured": 2,
+          "planned": 2
+        }
+      }
+    },
+    "paraphrase_groups": {
+      "met": 19,
+      "measured": 19,
+      "planned": 19
+    },
+    "provider_attempts": 39,
+    "reserved_tokens": 274195,
+    "provider_usage": {
+      "prompt_tokens": {
+        "total": 0,
+        "measured_attempts": 0
+      },
+      "completion_tokens": {
+        "total": 0,
+        "measured_attempts": 0
+      },
+      "reasoning_tokens": {
+        "total": 0,
+        "measured_attempts": 0
+      }
+    }
+  }
+}

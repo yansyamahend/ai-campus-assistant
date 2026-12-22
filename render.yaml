@@ -1,0 +1,41 @@
+services:
+  - type: web
+    name: campus-ai-demo
+    runtime: python
+    plan: free
+    region: singapore
+    autoDeployTrigger: "off"
+    buildCommand: >-
+      python -m pip install --only-binary=:all: -r requirements-production.txt && python -m pip check
+    startCommand: >-
+      python -m gunicorn -c gunicorn.conf.py 'deployment:create_production_app()'
+    healthCheckPath: /health
+    envVars:
+      - key: CAMPUS_ENV
+        value: production
+      - key: FLASK_SKIP_DOTENV
+        value: "1"
+      - key: PYTHON_DOTENV_DISABLED
+        value: "1"
+      - key: CAMPUS_TRUSTED_HOSTS
+        sync: false
+      - key: CAMPUS_INGRESS_NETWORKS
+        sync: false
+      - key: FLASK_SECRET_KEY
+        sync: false
+      - key: SUPABASE_URL
+        sync: false
+      - key: SUPABASE_PUBLISHABLE_KEY
+        sync: false
+      - key: SESSION_DATABASE_URL
+        sync: false
+      - key: AI_DATABASE_URL
+        sync: false
+      - key: CHAT_DATABASE_URL
+        sync: false
+      - key: SESSION_DATABASE_SSLROOTCERT
+        value: /etc/secrets/supabase-db-ca.pem
+      - key: SESSION_ENCRYPTION_KEY
+        sync: false
+      - key: GROQ_API_KEY
+        sync: false

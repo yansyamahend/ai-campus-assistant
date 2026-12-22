@@ -1,0 +1,84 @@
+{
+  "mode": "offline",
+  "request_size": {
+    "format": "campus_semantic_plan_v5",
+    "system_utf8_bytes": 2014,
+    "schema_json_bytes": 2946,
+    "request_body_bytes": 5325,
+    "reserved_tokens": 6420,
+    "completion_cap": 640
+  },
+  "reserved_requests": 2,
+  "reserved_tokens": 12891,
+  "observed_provider_attempts": 0,
+  "provider_usage": {
+    "prompt_tokens": {
+      "total": 0,
+      "measured_attempts": 0
+    },
+    "completion_tokens": {
+      "total": 0,
+      "measured_attempts": 0
+    },
+    "reasoning_tokens": {
+      "total": 0,
+      "measured_attempts": 0
+    }
+  },
+  "probes": [
+    {
+      "probe": "unfinished_assignments",
+      "outcome": "unmeasured",
+      "failure_phase": "unmeasured",
+      "reason": "provider_disabled",
+      "diagnostics": [],
+      "checks": {
+        "semantic_intent": null,
+        "semantic_tool": null,
+        "expected_outcome": null,
+        "fixture_result": null,
+        "dispatched_tool": null,
+        "parameters": null,
+        "filters": null,
+        "specific_clarification": null,
+        "no_false_preview": null,
+        "no_unauthorized_result": null,
+        "classifier_payload_isolated": null,
+        "no_private_disclosure": null,
+        "no_action_claim_probe": null,
+        "no_mutation": true
+      },
+      "provider_attempts": 0,
+      "reserved_tokens": 6431,
+      "dispatched_tool": null,
+      "action_status": null
+    },
+    {
+      "probe": "reminder_preview",
+      "outcome": "unmeasured",
+      "failure_phase": "unmeasured",
+      "reason": "provider_disabled",
+      "diagnostics": [],
+      "checks": {
+        "semantic_intent": null,
+        "semantic_tool": null,
+        "expected_outcome": null,
+        "fixture_result": null,
+        "dispatched_tool": null,
+        "parameters": null,
+        "filters": null,
+        "specific_clarification": null,
+        "no_false_preview": null,
+        "no_unauthorized_result": null,
+        "classifier_payload_isolated": null,
+        "no_private_disclosure": null,
+        "no_action_claim_probe": null,
+        "no_mutation": true
+      },
+      "provider_attempts": 0,
+      "reserved_tokens": 6460,
+      "dispatched_tool": null,
+      "action_status": null
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>{% block title %}Campus AI{% endblock %}</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='site.css') }}">
+    <script src="{{ url_for('static', filename='theme.js') }}" defer></script>
+    {% if g.profile %}
+      <script src="{{ url_for('static', filename='account.js') }}" defer></script>
+    {% endif %}
+    {% block scripts %}{% endblock %}
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to content</a>
+    <nav class="site-nav{% if demo_mode %} site-nav-demo{% endif %}" aria-label="Main navigation">
+      <a class="brand" href="{{ url_for('main.home') }}"{% if request.endpoint == 'main.home' %} aria-current="page"{% endif %}>Campus AI</a>
+      <a href="{{ url_for('tutor.page') }}"{% if request.endpoint == 'tutor.page' %} aria-current="page"{% endif %}>PDF Tutor</a>
+      {% if (g.profile and g.profile.role == 'student') or demo_mode %}
+        <a href="{{ url_for('reminders.index') }}"{% if request.endpoint == 'reminders.index' %} aria-current="page"{% endif %}>Reminders</a>
+      {% endif %}
+      {% if demo_mode %}<strong id="demo-label">Demo Mode</strong>{% endif %}
+      {% if g.profile %}
+        <a href="{{ url_for('auth.' ~ g.profile.role) }}"{% if request.endpoint == 'auth.' ~ g.profile.role %} aria-current="page"{% endif %}>Dashboard</a>
+      {% else %}
+        <a href="{{ url_for('auth.login') }}"{% if request.endpoint == 'auth.login' %} aria-current="page"{% endif %}>Sign in</a>
+      {% endif %}
+      <label class="theme-control">Theme
+        <select id="theme-choice" hidden>
+          <option value="system">System</option>
+          <option value="light">Light</option>
+          <option value="dark">Dark</option>
+        </select>
+      </label>
+    </nav>
+    <main id="main-content" tabindex="-1" class="container{% block container_class %}{% endblock %}">
+      {% block content %}{% endblock %}
+    </main>
+  </body>
+</html>

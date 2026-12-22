@@ -1,0 +1,83 @@
+{% extends "admin/layout.html" %}
+{% block admin_title %}{{ resource.label }}{% endblock %}
+{% block admin_content %}
+  <div class="admin-toolbar">
+    <header>
+      <h1>{{ resource.label }}</h1>
+      {% if resource.group == "Academic simulation" %}
+        <p>Simulation data. Use only synthetic academic records.</p>
+      {% elif resource.group == "Campus directory" %}
+        <p>Synthetic catalog records use a DEMO- campus. Factual entries require source review before saving.</p>
+      {% else %}
+        <p>New articles and edits are saved as drafts. Review the source before publishing factual information.</p>
+      {% endif %}
+    </header>
+    <a class="btn" href="{{ url_for('admin.editor', key=resource.table) }}">Add record</a>
+  </div>
+  <form method="get" class="admin-filters" data-busy="Searching…">
+    <label>Search {{ resource.search|replace("_", " ") }}
+      <input class="form-control" name="q" type="search" maxlength="80" value="{{ term }}">
+    </label>
+    {% if resource.table == "knowledge_base" %}
+      <label>Publication
+        <select class="form-control" name="state">
+          {% for value, label in [("", "All articles"), ("published", "Published factual"), ("draft", "Drafts"),
+                                   ("synthetic-published", "Excluded synthetic")] %}
+            <option value="{{ value }}"{% if state == value %} selected{% endif %}>{{ label }}</option>
+          {% endfor %}
+        </select>
+      </label>
+    {% endif %}
+    <button class="btn btn-secondary" type="submit">Apply filters</button>
+    {% if term or state %}<a href="{{ url_for('admin.records', key=resource.table) }}">Clear filters</a>{% endif %}
+    <span class="admin-status" role="status"></span>
+  </form>
+  {% if rows %}
+    <div class="admin-scroll" role="region" aria-label="{{ resource.label }} table" tabindex="0">
+      <table class="admin-table">
+        <thead><tr>
+          {% for column in columns %}<th scope="col">{{ column|replace("_", " ")|capitalize }}</th>{% endfor %}
+          {% if resource.group in ("Campus directory", "Knowledge base") %}<th scope="col">Classification</th>{% endif %}
+          <th scope="col">Actions</th>
+        </tr></thead>
+        <tbody>
+          {% for row in rows %}
+            <tr>
+              {% for column in columns %}
+                {% set value = row[column] %}
+                <td>{% if value is none %}{{ "Global" if resource.table == "knowledge_base" and column == "campus_id" else "—" }}{% else %}{{ value|string|truncate(100) }}{% endif %}</td>
+              {% endfor %}
+              {% if resource.group == "Campus directory" %}
+                {% set label = classifications.get(row.id) %}
+                <td>{{ "Classification unavailable" if label is none else "Synthetic" if label else "Factual catalog" }}</td>
+              {% elif resource.table == "knowledge_base" %}
+                <td>{{ "Synthetic" if row.is_synthetic else "Factual" }} ·
+                    {{ "Excluded from public RAG" if row.is_published and row.is_synthetic else
+                       "Published" if row.is_published else "Draft" }}</td>
+              {% endif %}
+              <td class="admin-row-actions">
+                <a href="{{ url_for('admin.editor', key=resource.table, record_id=row.id) }}">Edit</a>
+                {% if resource.table == "knowledge_base" and (row.is_published or not row.is_synthetic) %}
+                  <a href="{{ url_for('admin.confirm', key=resource.table, record_id=row.id,
+                                      action='unpublish' if row.is_published else 'publish') }}">
+                    {{ "Unpublish" if row.is_published else "Review to publish" }}</a>
+                {% endif %}
+                {% if resource.deletable and not row.get("is_published") %}
+                  <a class="admin-delete" href="{{ url_for('admin.confirm', key=resource.table, record_id=row.id, action='delete') }}">Delete</a>
+                {% endif %}
+              </td>
+            </tr>
+          {% endfor %}
+        </tbody>
+      </table>
+    </div>
+  {% else %}
+    <p class="admin-empty">No records match this page or filter.</p>
+  {% endif %}
+  {% if previous_url or next_url %}
+    <nav class="admin-pagination" aria-label="Page navigation">
+      {% if previous_url %}<a class="btn btn-secondary" href="{{ previous_url }}">Previous page</a>{% endif %}
+      {% if next_url %}<a class="btn btn-secondary" href="{{ next_url }}">Next page</a>{% endif %}
+    </nav>
+  {% endif %}
+{% endblock %}

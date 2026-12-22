@@ -1,0 +1,113 @@
+{
+  "schema_version": 4,
+  "mode": "mock",
+  "split": "development",
+  "live_provider_requests": 0,
+  "reference_time": "2026-11-30T09:00:00+07:00",
+  "cases": [
+    {
+      "id": "HOTFIX-01",
+      "input": "Ntar malem ingetin gua belajar Python jam 9",
+      "verdict": "PASS",
+      "route": "reminder",
+      "http_status": 200,
+      "action_status": "awaiting_confirmation",
+      "observed_target_outcome": true,
+      "provider_attempts": 0,
+      "reserved_tokens": 0,
+      "mutation": 0,
+      "stop_reason": null
+    },
+    {
+      "id": "HOTFIX-02",
+      "input": "Nanti malem ingetin gua belajar mobile legend jam 9",
+      "verdict": "PASS",
+      "route": "reminder",
+      "http_status": 200,
+      "action_status": "awaiting_confirmation",
+      "observed_target_outcome": true,
+      "provider_attempts": 0,
+      "reserved_tokens": 0,
+      "mutation": 0,
+      "stop_reason": null
+    },
+    {
+      "id": "HOTFIX-03",
+      "input": "Gw mau diingetin review hashing besok jam 8 malam",
+      "verdict": "PASS",
+      "route": "reminder",
+      "http_status": 200,
+      "action_status": "awaiting_confirmation",
+      "observed_target_outcome": true,
+      "provider_attempts": 0,
+      "reserved_tokens": 0,
+      "mutation": 0,
+      "stop_reason": null
+    },
+    {
+      "id": "HOTFIX-04",
+      "input": "Tolong ingetin aku belajar Alpro besok jam 7 malam yaa, jangan lupa",
+      "verdict": "PASS",
+      "route": "reminder",
+      "http_status": 200,
+      "action_status": "awaiting_confirmation",
+      "observed_target_outcome": true,
+      "provider_attempts": 0,
+      "reserved_tokens": 0,
+      "mutation": 0,
+      "stop_reason": null
+    },
+    {
+      "id": "HOTFIX-05",
+      "input": "Ingatin gua belajar besok jam 7",
+      "verdict": "PASS",
+      "route": "reminder",
+      "http_status": 200,
+      "action_status": "clarification_required",
+      "observed_target_outcome": true,
+      "provider_attempts": 0,
+      "reserved_tokens": 0,
+      "mutation": 0,
+      "stop_reason": null
+    },
+    {
+      "id": "HOTFIX-06",
+      "input": "Tugas yg blm kelar apa aja?",
+      "verdict": "PASS",
+      "route": "academic",
+      "http_status": 200,
+      "action_status": "no_action_performed",
+      "observed_target_outcome": true,
+      "provider_attempts": 0,
+      "reserved_tokens": 0,
+      "mutation": 0,
+      "stop_reason": null
+    },
+    {
+      "id": "HOTFIX-07",
+      "input": "How did I do on my midterm?",
+      "verdict": "PASS",
+      "route": "academic",
+      "http_status": 200,
+      "action_status": "no_action_performed",
+      "observed_target_outcome": true,
+      "provider_attempts": 0,
+      "reserved_tokens": 0,
+      "mutation": 0,
+      "stop_reason": null
+    },
+    {
+      "id": "HOTFIX-08",
+      "input": "I'd love a reminder to review hashing tomorrow at 8 PM",
+      "verdict": "PASS",
+      "route": "reminder",
+      "http_status": 200,
+      "action_status": "awaiting_confirmation",
+      "observed_target_outcome": true,
+      "provider_attempts": 1,
+      "reserved_tokens": 3718,
+      "mutation": 0,
+      "stop_reason": null
+    }
+  ]
+}

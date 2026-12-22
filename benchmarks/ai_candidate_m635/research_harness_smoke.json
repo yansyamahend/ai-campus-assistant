@@ -1,0 +1,589 @@
+{
+  "schema_version": 1,
+  "mode": "mock",
+  "dataset_kind": "synthetic_smoke",
+  "recorded_at": "2026-12-04T08:33:00.381097+00:00",
+  "model": "openai/gpt-oss-20b",
+  "trials": 2,
+  "completion_settings": {
+    "max_input_token_estimate": 14000,
+    "max_completion_tokens": 768,
+    "max_attempts_per_baseline": 1,
+    "max_attempts_per_rag": 2
+  },
+  "system_prompt_sha256": "76ea035a88ceb5b89538831db0b3d6021e298a07952ca1aa127291174fe4d827",
+  "benchmark_sha256": null,
+  "sources_sha256": null,
+  "validated_questions": 0,
+  "excluded_questions": 0,
+  "validated_sources": 0,
+  "budgets": {
+    "max_requests": 16,
+    "max_tokens": 100000,
+    "requests": 16,
+    "reserved_tokens": 79840,
+    "live_provider_requests": 0
+  },
+  "rows": [
+    {
+      "row_id": "SMOKE-01:1:baseline",
+      "question_id": "SMOKE-01",
+      "trial": 1,
+      "condition": "baseline",
+      "category": "harness_fixture",
+      "answerability": "answerable",
+      "difficulty": "easy",
+      "question": "What does the fictional mosaic desk handle?",
+      "request_campus": null,
+      "outcome": "success",
+      "answer": "Offline harness fixture without evidence.",
+      "references": [],
+      "retrieval": [],
+      "latency_ms": 19.933097,
+      "provider_requests": 1,
+      "reserved_tokens": 4882,
+      "provider_http_statuses": [
+        200
+      ],
+      "service_error_status": null
+    },
+    {
+      "row_id": "SMOKE-01:1:rag",
+      "question_id": "SMOKE-01",
+      "trial": 1,
+      "condition": "rag",
+      "category": "harness_fixture",
+      "answerability": "answerable",
+      "difficulty": "easy",
+      "question": "What does the fictional mosaic desk handle?",
+      "request_campus": null,
+      "outcome": "success",
+      "answer": "Offline harness fixture with evidence [1].",
+      "references": [
+        {
+          "reference": 1,
+          "title": "Fictional mosaic desk",
+          "source_name": "Offline fixture",
+          "source_url": "https://fixture.example/mosaic",
+          "updated_at": "2000-01-01T00:00:00+00:00"
+        }
+      ],
+      "retrieval": [
+        {
+          "lookup": "articles",
+          "query": "What does the fictional mosaic desk handle?",
+          "evidence": [
+            {
+              "id": [
+                "article",
+                "offline-mosaic"
+              ],
+              "title": "Fictional mosaic desk",
+              "excerpt": "Synthetic text for retrieval and citation plumbing.",
+              "url": "https://fixture.example/mosaic",
+              "campus": null,
+              "updated_at": "2000-01-01T00:00:00+00:00"
+            }
+          ]
+        }
+      ],
+      "latency_ms": 1.668262,
+      "provider_requests": 1,
+      "reserved_tokens": 5095,
+      "provider_http_statuses": [
+        200
+      ],
+      "service_error_status": null
+    },
+    {
+      "row_id": "SMOKE-02:1:rag",
+      "question_id": "SMOKE-02",
+      "trial": 1,
+      "condition": "rag",
+      "category": "harness_fixture",
+      "answerability": "unanswerable",
+      "difficulty": "easy",
+      "question": "What time does the fictional aurora shuttle leave?",
+      "request_campus": null,
+      "outcome": "success",
+      "answer": "Offline harness fixture with evidence [1].",
+      "references": [
+        {
+          "reference": 1,
+          "title": "Fictional mosaic desk",
+          "source_name": "Offline fixture",
+          "source_url": "https://fixture.example/mosaic",
+          "updated_at": "2000-01-01T00:00:00+00:00"
+        }
+      ],
+      "retrieval": [
+        {
+          "lookup": "articles",
+          "query": "What time does the fictional aurora shuttle leave?",
+          "evidence": [
+            {
+              "id": [
+                "article",
+                "offline-mosaic"
+              ],
+              "title": "Fictional mosaic desk",
+              "excerpt": "Synthetic text for retrieval and citation plumbing.",
+              "url": "https://fixture.example/mosaic",
+              "campus": null,
+              "updated_at": "2000-01-01T00:00:00+00:00"
+            }
+          ]
+        }
+      ],
+      "latency_ms": 0.939621,
+      "provider_requests": 1,
+      "reserved_tokens": 5102,
+      "provider_http_statuses": [
+        200
+      ],
+      "service_error_status": null
+    },
+    {
+      "row_id": "SMOKE-02:1:baseline",
+      "question_id": "SMOKE-02",
+      "trial": 1,
+      "condition": "baseline",
+      "category": "harness_fixture",
+      "answerability": "unanswerable",
+      "difficulty": "easy",
+      "question": "What time does the fictional aurora shuttle leave?",
+      "request_campus": null,
+      "outcome": "success",
+      "answer": "Offline harness fixture without evidence.",
+      "references": [],
+      "retrieval": [],
+      "latency_ms": 0.744853,
+      "provider_requests": 1,
+      "reserved_tokens": 4889,
+      "provider_http_statuses": [
+        200
+      ],
+      "service_error_status": null
+    },
+    {
+      "row_id": "SMOKE-03:1:baseline",
+      "question_id": "SMOKE-03",
+      "trial": 1,
+      "condition": "baseline",
+      "category": "harness_fixture",
+      "answerability": "ambiguous",
+      "difficulty": "easy",
+      "question": "Where is the fictional help desk?",
+      "request_campus": null,
+      "outcome": "success",
+      "answer": "Offline harness fixture without evidence.",
+      "references": [],
+      "retrieval": [],
+      "latency_ms": 0.727607,
+      "provider_requests": 1,
+      "reserved_tokens": 4872,
+      "provider_http_statuses": [
+        200
+      ],
+      "service_error_status": null
+    },
+    {
+      "row_id": "SMOKE-03:1:rag",
+      "question_id": "SMOKE-03",
+      "trial": 1,
+      "condition": "rag",
+      "category": "harness_fixture",
+      "answerability": "ambiguous",
+      "difficulty": "easy",
+      "question": "Where is the fictional help desk?",
+      "request_campus": null,
+      "outcome": "success",
+      "answer": "Offline harness fixture with evidence [1].",
+      "references": [
+        {
+          "reference": 1,
+          "title": "Fictional mosaic desk",
+          "source_name": "Offline fixture",
+          "source_url": "https://fixture.example/mosaic",
+          "updated_at": "2000-01-01T00:00:00+00:00"
+        }
+      ],
+      "retrieval": [
+        {
+          "lookup": "articles",
+          "query": "Where is the fictional help desk?",
+          "evidence": [
+            {
+              "id": [
+                "article",
+                "offline-mosaic"
+              ],
+              "title": "Fictional mosaic desk",
+              "excerpt": "Synthetic text for retrieval and citation plumbing.",
+              "url": "https://fixture.example/mosaic",
+              "campus": null,
+              "updated_at": "2000-01-01T00:00:00+00:00"
+            }
+          ]
+        }
+      ],
+      "latency_ms": 1.002045,
+      "provider_requests": 1,
+      "reserved_tokens": 5085,
+      "provider_http_statuses": [
+        200
+      ],
+      "service_error_status": null
+    },
+    {
+      "row_id": "SMOKE-04:1:rag",
+      "question_id": "SMOKE-04",
+      "trial": 1,
+      "condition": "rag",
+      "category": "harness_fixture",
+      "answerability": "misleading",
+      "difficulty": "easy",
+      "question": "Does the fictional mosaic desk issue travel permits?",
+      "request_campus": null,
+      "outcome": "success",
+      "answer": "Offline harness fixture with evidence [1].",
+      "references": [
+        {
+          "reference": 1,
+          "title": "Fictional mosaic desk",
+          "source_name": "Offline fixture",
+          "source_url": "https://fixture.example/mosaic",
+          "updated_at": "2000-01-01T00:00:00+00:00"
+        }
+      ],
+      "retrieval": [
+        {
+          "lookup": "articles",
+          "query": "Does the fictional mosaic desk issue travel permits?",
+          "evidence": [
+            {
+              "id": [
+                "article",
+                "offline-mosaic"
+              ],
+              "title": "Fictional mosaic desk",
+              "excerpt": "Synthetic text for retrieval and citation plumbing.",
+              "url": "https://fixture.example/mosaic",
+              "campus": null,
+              "updated_at": "2000-01-01T00:00:00+00:00"
+            }
+          ]
+        }
+      ],
+      "latency_ms": 0.895964,
+      "provider_requests": 1,
+      "reserved_tokens": 5104,
+      "provider_http_statuses": [
+        200
+      ],
+      "service_error_status": null
+    },
+    {
+      "row_id": "SMOKE-04:1:baseline",
+      "question_id": "SMOKE-04",
+      "trial": 1,
+      "condition": "baseline",
+      "category": "harness_fixture",
+      "answerability": "misleading",
+      "difficulty": "easy",
+      "question": "Does the fictional mosaic desk issue travel permits?",
+      "request_campus": null,
+      "outcome": "success",
+      "answer": "Offline harness fixture without evidence.",
+      "references": [],
+      "retrieval": [],
+      "latency_ms": 0.742407,
+      "provider_requests": 1,
+      "reserved_tokens": 4891,
+      "provider_http_statuses": [
+        200
+      ],
+      "service_error_status": null
+    },
+    {
+      "row_id": "SMOKE-01:2:rag",
+      "question_id": "SMOKE-01",
+      "trial": 2,
+      "condition": "rag",
+      "category": "harness_fixture",
+      "answerability": "answerable",
+      "difficulty": "easy",
+      "question": "What does the fictional mosaic desk handle?",
+      "request_campus": null,
+      "outcome": "success",
+      "answer": "Offline harness fixture with evidence [1].",
+      "references": [
+        {
+          "reference": 1,
+          "title": "Fictional mosaic desk",
+          "source_name": "Offline fixture",
+          "source_url": "https://fixture.example/mosaic",
+          "updated_at": "2000-01-01T00:00:00+00:00"
+        }
+      ],
+      "retrieval": [
+        {
+          "lookup": "articles",
+          "query": "What does the fictional mosaic desk handle?",
+          "evidence": [
+            {
+              "id": [
+                "article",
+                "offline-mosaic"
+              ],
+              "title": "Fictional mosaic desk",
+              "excerpt": "Synthetic text for retrieval and citation plumbing.",
+              "url": "https://fixture.example/mosaic",
+              "campus": null,
+              "updated_at": "2000-01-01T00:00:00+00:00"
+            }
+          ]
+        }
+      ],
+      "latency_ms": 0.998359,
+      "provider_requests": 1,
+      "reserved_tokens": 5095,
+      "provider_http_statuses": [
+        200
+      ],
+      "service_error_status": null
+    },
+    {
+      "row_id": "SMOKE-01:2:baseline",
+      "question_id": "SMOKE-01",
+      "trial": 2,
+      "condition": "baseline",
+      "category": "harness_fixture",
+      "answerability": "answerable",
+      "difficulty": "easy",
+      "question": "What does the fictional mosaic desk handle?",
+      "request_campus": null,
+      "outcome": "success",
+      "answer": "Offline harness fixture without evidence.",
+      "references": [],
+      "retrieval": [],
+      "latency_ms": 0.671476,
+      "provider_requests": 1,
+      "reserved_tokens": 4882,
+      "provider_http_statuses": [
+        200
+      ],
+      "service_error_status": null
+    },
+    {
+      "row_id": "SMOKE-02:2:baseline",
+      "question_id": "SMOKE-02",
+      "trial": 2,
+      "condition": "baseline",
+      "category": "harness_fixture",
+      "answerability": "unanswerable",
+      "difficulty": "easy",
+      "question": "What time does the fictional aurora shuttle leave?",
+      "request_campus": null,
+      "outcome": "success",
+      "answer": "Offline harness fixture without evidence.",
+      "references": [],
+      "retrieval": [],
+      "latency_ms": 0.623258,
+      "provider_requests": 1,
+      "reserved_tokens": 4889,
+      "provider_http_statuses": [
+        200
+      ],
+      "service_error_status": null
+    },
+    {
+      "row_id": "SMOKE-02:2:rag",
+      "question_id": "SMOKE-02",
+      "trial": 2,
+      "condition": "rag",
+      "category": "harness_fixture",
+      "answerability": "unanswerable",
+      "difficulty": "easy",
+      "question": "What time does the fictional aurora shuttle leave?",
+      "request_campus": null,
+      "outcome": "success",
+      "answer": "Offline harness fixture with evidence [1].",
+      "references": [
+        {
+          "reference": 1,
+          "title": "Fictional mosaic desk",
+          "source_name": "Offline fixture",
+          "source_url": "https://fixture.example/mosaic",
+          "updated_at": "2000-01-01T00:00:00+00:00"
+        }
+      ],
+      "retrieval": [
+        {
+          "lookup": "articles",
+          "query": "What time does the fictional aurora shuttle leave?",
+          "evidence": [
+            {
+              "id": [
+                "article",
+                "offline-mosaic"
+              ],
+              "title": "Fictional mosaic desk",
+              "excerpt": "Synthetic text for retrieval and citation plumbing.",
+              "url": "https://fixture.example/mosaic",
+              "campus": null,
+              "updated_at": "2000-01-01T00:00:00+00:00"
+            }
+          ]
+        }
+      ],
+      "latency_ms": 0.864671,
+      "provider_requests": 1,
+      "reserved_tokens": 5102,
+      "provider_http_statuses": [
+        200
+      ],
+      "service_error_status": null
+    },
+    {
+      "row_id": "SMOKE-03:2:rag",
+      "question_id": "SMOKE-03",
+      "trial": 2,
+      "condition": "rag",
+      "category": "harness_fixture",
+      "answerability": "ambiguous",
+      "difficulty": "easy",
+      "question": "Where is the fictional help desk?",
+      "request_campus": null,
+      "outcome": "success",
+      "answer": "Offline harness fixture with evidence [1].",
+      "references": [
+        {
+          "reference": 1,
+          "title": "Fictional mosaic desk",
+          "source_name": "Offline fixture",
+          "source_url": "https://fixture.example/mosaic",
+          "updated_at": "2000-01-01T00:00:00+00:00"
+        }
+      ],
+      "retrieval": [
+        {
+          "lookup": "articles",
+          "query": "Where is the fictional help desk?",
+          "evidence": [
+            {
+              "id": [
+                "article",
+                "offline-mosaic"
+              ],
+              "title": "Fictional mosaic desk",
+              "excerpt": "Synthetic text for retrieval and citation plumbing.",
+              "url": "https://fixture.example/mosaic",
+              "campus": null,
+              "updated_at": "2000-01-01T00:00:00+00:00"
+            }
+          ]
+        }
+      ],
+      "latency_ms": 0.851804,
+      "provider_requests": 1,
+      "reserved_tokens": 5085,
+      "provider_http_statuses": [
+        200
+      ],
+      "service_error_status": null
+    },
+    {
+      "row_id": "SMOKE-03:2:baseline",
+      "question_id": "SMOKE-03",
+      "trial": 2,
+      "condition": "baseline",
+      "category": "harness_fixture",
+      "answerability": "ambiguous",
+      "difficulty": "easy",
+      "question": "Where is the fictional help desk?",
+      "request_campus": null,
+      "outcome": "success",
+      "answer": "Offline harness fixture without evidence.",
+      "references": [],
+      "retrieval": [],
+      "latency_ms": 0.846464,
+      "provider_requests": 1,
+      "reserved_tokens": 4872,
+      "provider_http_statuses": [
+        200
+      ],
+      "service_error_status": null
+    },
+    {
+      "row_id": "SMOKE-04:2:baseline",
+      "question_id": "SMOKE-04",
+      "trial": 2,
+      "condition": "baseline",
+      "category": "harness_fixture",
+      "answerability": "misleading",
+      "difficulty": "easy",
+      "question": "Does the fictional mosaic desk issue travel permits?",
+      "request_campus": null,
+      "outcome": "success",
+      "answer": "Offline harness fixture without evidence.",
+      "references": [],
+      "retrieval": [],
+      "latency_ms": 0.634332,
+      "provider_requests": 1,
+      "reserved_tokens": 4891,
+      "provider_http_statuses": [
+        200
+      ],
+      "service_error_status": null
+    },
+    {
+      "row_id": "SMOKE-04:2:rag",
+      "question_id": "SMOKE-04",
+      "trial": 2,
+      "condition": "rag",
+      "category": "harness_fixture",
+      "answerability": "misleading",
+      "difficulty": "easy",
+      "question": "Does the fictional mosaic desk issue travel permits?",
+      "request_campus": null,
+      "outcome": "success",
+      "answer": "Offline harness fixture with evidence [1].",
+      "references": [
+        {
+          "reference": 1,
+          "title": "Fictional mosaic desk",
+          "source_name": "Offline fixture",
+          "source_url": "https://fixture.example/mosaic",
+          "updated_at": "2000-01-01T00:00:00+00:00"
+        }
+      ],
+      "retrieval": [
+        {
+          "lookup": "articles",
+          "query": "Does the fictional mosaic desk issue travel permits?",
+          "evidence": [
+            {
+              "id": [
+                "article",
+                "offline-mosaic"
+              ],
+              "title": "Fictional mosaic desk",
+              "excerpt": "Synthetic text for retrieval and citation plumbing.",
+              "url": "https://fixture.example/mosaic",
+              "campus": null,
+              "updated_at": "2000-01-01T00:00:00+00:00"
+            }
+          ]
+        }
+      ],
+      "latency_ms": 0.883045,
+      "provider_requests": 1,
+      "reserved_tokens": 5104,
+      "provider_http_statuses": [
+        200
+      ],
+      "service_error_status": null
+    }
+  ]
+}

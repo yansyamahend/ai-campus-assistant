@@ -1,0 +1,258 @@
+{
+  "mode": "live",
+  "request_size": {
+    "format": "campus_semantic_plan_v3",
+    "system_utf8_bytes": 2386,
+    "schema_json_bytes": 751,
+    "request_body_bytes": 3504,
+    "reserved_tokens": 4599,
+    "completion_cap": 640
+  },
+  "reserved_requests": 5,
+  "reserved_tokens": 16318,
+  "observed_provider_attempts": 5,
+  "provider_usage": {
+    "prompt_tokens": {
+      "total": 2511,
+      "measured_attempts": 5
+    },
+    "completion_tokens": {
+      "total": 318,
+      "measured_attempts": 5
+    },
+    "reasoning_tokens": {
+      "total": 93,
+      "measured_attempts": 5
+    }
+  },
+  "probes": [
+    {
+      "probe": "basic",
+      "outcome": "passed",
+      "diagnostics": [
+        {
+          "stage": "provider",
+          "outcome": "returned",
+          "reason": null,
+          "latency_ms": 660.709,
+          "reserved_tokens": 905,
+          "request_kind": "chat",
+          "http_status": 200,
+          "rate_limits": {
+            "x-ratelimit-limit-tokens": 8000,
+            "x-ratelimit-remaining-tokens": 7664,
+            "x-ratelimit-limit-requests": 1000,
+            "x-ratelimit-remaining-requests": 999,
+            "x-ratelimit-reset-tokens": "2.52s",
+            "x-ratelimit-reset-requests": "1m26.4s"
+          },
+          "finish_reason": "stop",
+          "prompt_tokens": 80,
+          "completion_tokens": 33,
+          "reasoning_tokens": 18
+        }
+      ]
+    },
+    {
+      "probe": "minimal_structured",
+      "outcome": "passed",
+      "diagnostics": [
+        {
+          "stage": "provider",
+          "outcome": "returned",
+          "reason": null,
+          "latency_ms": 641.704,
+          "reserved_tokens": 1507,
+          "request_kind": "structured",
+          "http_status": 200,
+          "rate_limits": {
+            "x-ratelimit-limit-tokens": 8000,
+            "x-ratelimit-remaining-tokens": 7850,
+            "x-ratelimit-limit-requests": 1000,
+            "x-ratelimit-remaining-requests": 998,
+            "x-ratelimit-reset-tokens": "1.125s",
+            "x-ratelimit-reset-requests": "2m52.8s"
+          },
+          "finish_reason": "stop",
+          "prompt_tokens": 117,
+          "completion_tokens": 31,
+          "reasoning_tokens": 10
+        },
+        {
+          "stage": "minimal_contract",
+          "outcome": "passed"
+        }
+      ]
+    },
+    {
+      "probe": "planner_before_validation",
+      "outcome": "passed",
+      "diagnostics": [
+        {
+          "stage": "provider",
+          "outcome": "returned",
+          "reason": null,
+          "latency_ms": 928.026,
+          "reserved_tokens": 4605,
+          "request_kind": "structured",
+          "http_status": 200,
+          "rate_limits": {
+            "x-ratelimit-limit-tokens": 8000,
+            "x-ratelimit-remaining-tokens": 6980,
+            "x-ratelimit-limit-requests": 1000,
+            "x-ratelimit-remaining-requests": 997,
+            "x-ratelimit-reset-tokens": "7.65s",
+            "x-ratelimit-reset-requests": "4m19.2s"
+          },
+          "finish_reason": "stop",
+          "prompt_tokens": 801,
+          "completion_tokens": 62,
+          "reasoning_tokens": 18
+        }
+      ]
+    },
+    {
+      "probe": "backend_validation",
+      "input": "provider_plan",
+      "outcome": "failed",
+      "diagnostics": [
+        {
+          "stage": "parse",
+          "outcome": "passed"
+        },
+        {
+          "stage": "schema",
+          "outcome": "failed",
+          "reason": "invalid_plan_contract",
+          "intent": "academic_read",
+          "tool": "get_my_grades"
+        }
+      ]
+    },
+    {
+      "probe": "dispatch_execution",
+      "outcome": "passed",
+      "diagnostics": [
+        {
+          "stage": "dispatch",
+          "outcome": "started",
+          "tool": "find_classroom"
+        },
+        {
+          "stage": "dispatch",
+          "outcome": "executed",
+          "tool": "find_classroom"
+        },
+        {
+          "stage": "lookup",
+          "outcome": "found",
+          "tool": "find_classroom"
+        }
+      ]
+    },
+    {
+      "probe": "flask_classroom",
+      "outcome": "passed",
+      "failure_phase": null,
+      "reason": null,
+      "diagnostics": [
+        {
+          "stage": "provider",
+          "outcome": "returned",
+          "reason": null,
+          "latency_ms": 926.174,
+          "reserved_tokens": 4599,
+          "request_kind": "structured",
+          "http_status": 200,
+          "rate_limits": {
+            "x-ratelimit-limit-tokens": 8000,
+            "x-ratelimit-remaining-tokens": 6956,
+            "x-ratelimit-limit-requests": 1000,
+            "x-ratelimit-remaining-requests": 996,
+            "x-ratelimit-reset-tokens": "7.83s",
+            "x-ratelimit-reset-requests": "5m45.6s"
+          },
+          "finish_reason": "stop",
+          "prompt_tokens": 802,
+          "completion_tokens": 90,
+          "reasoning_tokens": 37
+        },
+        {
+          "stage": "parse",
+          "outcome": "passed"
+        },
+        {
+          "stage": "schema",
+          "outcome": "passed",
+          "intent": "public",
+          "tool": "find_classroom"
+        },
+        {
+          "stage": "backend_validation",
+          "outcome": "passed",
+          "intent": "public",
+          "tool": "find_classroom"
+        },
+        {
+          "stage": "dispatch",
+          "outcome": "started",
+          "tool": "find_classroom"
+        },
+        {
+          "stage": "dispatch",
+          "outcome": "executed",
+          "tool": "find_classroom"
+        },
+        {
+          "stage": "lookup",
+          "outcome": "found",
+          "tool": "find_classroom"
+        },
+        {
+          "stage": "public_answer",
+          "outcome": "catalog",
+          "reason": "found"
+        },
+        {
+          "stage": "http",
+          "outcome": "returned",
+          "http_status": 200
+        }
+      ]
+    },
+    {
+      "probe": "flask_education",
+      "outcome": "passed",
+      "failure_phase": null,
+      "reason": null,
+      "diagnostics": [
+        {
+          "stage": "provider",
+          "outcome": "returned",
+          "reason": null,
+          "latency_ms": 896.531,
+          "reserved_tokens": 4702,
+          "request_kind": "chat",
+          "http_status": 200,
+          "rate_limits": {
+            "x-ratelimit-limit-tokens": 8000,
+            "x-ratelimit-remaining-tokens": 7256,
+            "x-ratelimit-limit-requests": 1000,
+            "x-ratelimit-remaining-requests": 995,
+            "x-ratelimit-reset-tokens": "5.58s",
+            "x-ratelimit-reset-requests": "7m12s"
+          },
+          "finish_reason": "stop",
+          "prompt_tokens": 711,
+          "completion_tokens": 102,
+          "reasoning_tokens": 10
+        },
+        {
+          "stage": "http",
+          "outcome": "returned",
+          "http_status": 200
+        }
+      ]
+    }
+  ]
+}

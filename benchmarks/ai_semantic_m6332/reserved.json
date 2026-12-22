@@ -1,0 +1,81 @@
+[
+  {
+    "group": "R-public",
+    "capability": "educational",
+    "intent": "public",
+    "tool": null,
+    "arguments": {},
+    "prompts": [
+      "Give a small Java example of a priority queue.",
+      "Kenapa heap cocok untuk priority queue?"
+    ]
+  },
+  {
+    "group": "R-room",
+    "capability": "navigation",
+    "intent": "public",
+    "tool": "find_classroom",
+    "arguments": {
+      "query": "Lantern Room",
+      "campus": "Cedar Annex"
+    },
+    "prompts": [
+      "How would a visitor reach the Lantern Room from Cedar Annex?",
+      "Di Cedar Annex, lewat koridor mana menuju Lantern Room?"
+    ]
+  },
+  {
+    "group": "R-ips",
+    "capability": "gpa",
+    "intent": "academic_read",
+    "tool": "get_my_gpa",
+    "arguments": {
+      "scope": "semester"
+    },
+    "prompts": [
+      "Skip the overall number. How did I average in my latest enrolled term?",
+      "Angka prestasiku buat semester terakhir yang kuambil saja."
+    ]
+  },
+  {
+    "group": "R-assign",
+    "capability": "assignments",
+    "intent": "academic_read",
+    "tool": "get_my_assignments",
+    "arguments": {
+      "period": "this_week",
+      "status": "unfinished"
+    },
+    "prompts": [
+      "Before the week ends, which of my submissions are still outstanding?",
+      "Minggu ini masih ada pekerjaan kuliah yang belum diserahin?"
+    ]
+  },
+  {
+    "group": "R-rem-list",
+    "capability": "reminders",
+    "intent": "reminder_list",
+    "tool": "get_my_reminders",
+    "arguments": {},
+    "prompts": [
+      "Bring up the upcoming personal nudges I set earlier.",
+      "Boleh buka daftar pengingat mendatang yang aku simpan?"
+    ]
+  },
+  {
+    "group": "R-rem-new",
+    "capability": "reminders",
+    "intent": "reminder_preview",
+    "tool": "create_my_reminder",
+    "arguments": {
+      "title": "practice matrices",
+      "date": "lusa",
+      "time": "19:30",
+      "category": "study"
+    },
+    "prompts": [
+      "The day after tomorrow at seven thirty PM, stick practice matrices on my reminder list.",
+      "Buat practice matrices taruh di daftar pengingat, lusa setengah delapan malam."
+    ]
+  }
+]

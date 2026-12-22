@@ -1,0 +1,15 @@
+{% extends "admin/layout.html" %}
+{% block admin_content %}
+  <header>
+    <h1>Administrator dashboard</h1>
+    <p>Manage the campus directory, simulated academic records and public knowledge articles.</p>
+  </header>
+  <dl class="admin-counts">
+    {% for label, key, state, count in counts %}
+      <div>
+        <dt><a href="{{ url_for('admin.records', key=key, state=state) }}">{{ label }}</a></dt>
+        <dd>{{ "Unavailable" if count is none else count }}</dd>
+      </div>
+    {% endfor %}
+  </dl>
+{% endblock %}

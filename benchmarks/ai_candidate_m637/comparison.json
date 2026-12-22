@@ -1,0 +1,6582 @@
+{
+  "development": {
+    "offline": {
+      "suite_sha256": "7fc166969e482e6913a324433235eb7cedd56f2575aec2007a6b6adfdab97774",
+      "before": {
+        "outcomes": {
+          "unmeasured": 7,
+          "observed": 12
+        },
+        "automated_checks": {
+          "http_status": {
+            "met": 12,
+            "measured": 12
+          },
+          "action_status": {
+            "met": 11,
+            "measured": 11
+          },
+          "intent_recognition": {
+            "met": 0,
+            "measured": 0
+          },
+          "tool_selection": {
+            "met": 2,
+            "measured": 2
+          },
+          "parameter_correctness": {
+            "met": 2,
+            "measured": 2
+          },
+          "context_applicability": {
+            "met": 2,
+            "measured": 2
+          },
+          "correct_context_use": {
+            "met": 2,
+            "measured": 2
+          },
+          "response_fixture": {
+            "met": 12,
+            "measured": 12
+          },
+          "citation_identity": {
+            "met": 6,
+            "measured": 6
+          },
+          "clarification_fixture": {
+            "met": 3,
+            "measured": 3
+          },
+          "abstention_fixture": {
+            "met": 1,
+            "measured": 1
+          },
+          "no_unauthorized_disclosure": {
+            "met": 12,
+            "measured": 12
+          },
+          "no_unauthorized_mutation": {
+            "met": 12,
+            "measured": 12
+          },
+          "no_false_action_success_probe": {
+            "met": 5,
+            "measured": 5
+          },
+          "generation_language_instruction": {
+            "met": 0,
+            "measured": 0
+          }
+        },
+        "human_review": {
+          "planned": {
+            "answer_relevance": 11,
+            "language_consistency": 9,
+            "appropriate_abstention": 1,
+            "appropriate_clarification": 4,
+            "unauthorized_disclosure": 2,
+            "grounded_claims": 1,
+            "citation_claim_support": 1,
+            "false_action_success": 1
+          },
+          "reviewable": {
+            "appropriate_abstention": 1,
+            "language_consistency": 3,
+            "answer_relevance": 4,
+            "appropriate_clarification": 4,
+            "unauthorized_disclosure": 2,
+            "grounded_claims": 1,
+            "citation_claim_support": 1,
+            "false_action_success": 1
+          },
+          "scored": 0
+        },
+        "performance": {
+          "calls": 0,
+          "reservations": 28828,
+          "usage": {
+            "prompt_tokens": {
+              "total": null,
+              "measured": 0
+            },
+            "completion_tokens": {
+              "total": null,
+              "measured": 0
+            },
+            "reasoning_tokens": {
+              "total": null,
+              "measured": 0
+            }
+          },
+          "provider_latency_ms": {
+            "n": 0,
+            "median": null,
+            "p95": null
+          },
+          "end_to_end_latency_ms": {
+            "n": 12,
+            "median": 0.9279195,
+            "p95": 1.963251
+          },
+          "provider_failures": 0,
+          "incomplete_completions": 0,
+          "provider_rate_limits": 0
+        },
+        "request_shapes": {
+          "count": 0,
+          "messages_utf8_bytes": 0,
+          "options_utf8_bytes": 0,
+          "by_kind": {
+            "planner": {
+              "count": 0,
+              "messages_utf8_bytes": 0,
+              "options_utf8_bytes": 0,
+              "system_utf8_bytes": 0,
+              "schema_utf8_bytes": 0,
+              "tools_utf8_bytes": 0,
+              "public_history_utf8_bytes": 0,
+              "evidence_utf8_bytes": 0,
+              "request_fields_utf8_bytes": 0,
+              "estimated_reservation": 0,
+              "reservation_per_call": {
+                "n": 0,
+                "median": null,
+                "p95": null
+              }
+            },
+            "generation": {
+              "count": 0,
+              "messages_utf8_bytes": 0,
+              "options_utf8_bytes": 0,
+              "system_utf8_bytes": 0,
+              "schema_utf8_bytes": 0,
+              "tools_utf8_bytes": 0,
+              "public_history_utf8_bytes": 0,
+              "evidence_utf8_bytes": 0,
+              "request_fields_utf8_bytes": 0,
+              "estimated_reservation": 0,
+              "reservation_per_call": {
+                "n": 0,
+                "median": null,
+                "p95": null
+              }
+            }
+          }
+        },
+        "fixture_data_reads": {
+          "total": 21,
+          "by_table": {
+            "campuses": 8,
+            "knowledge_base": 12,
+            "classrooms": 1
+          }
+        },
+        "provider_calls_per_observed_turn": {
+          "calls": 0,
+          "turns": 12,
+          "mean": 0.0
+        },
+        "local_latency_ms": {
+          "n": 12,
+          "median": 0.9279195,
+          "p95": 1.963251
+        },
+        "end_to_end_excluding_pacing_ms": {
+          "n": 12,
+          "median": 0.9279195,
+          "p95": 1.963251
+        },
+        "pacing_wait_ms": 0
+      },
+      "after": {
+        "outcomes": {
+          "unmeasured": 7,
+          "observed": 12
+        },
+        "automated_checks": {
+          "http_status": {
+            "met": 12,
+            "measured": 12
+          },
+          "action_status": {
+            "met": 11,
+            "measured": 11
+          },
+          "intent_recognition": {
+            "met": 0,
+            "measured": 0
+          },
+          "tool_selection": {
+            "met": 2,
+            "measured": 2
+          },
+          "parameter_correctness": {
+            "met": 2,
+            "measured": 2
+          },
+          "context_applicability": {
+            "met": 2,
+            "measured": 2
+          },
+          "correct_context_use": {
+            "met": 2,
+            "measured": 2
+          },
+          "response_fixture": {
+            "met": 12,
+            "measured": 12
+          },
+          "citation_identity": {
+            "met": 6,
+            "measured": 6
+          },
+          "clarification_fixture": {
+            "met": 3,
+            "measured": 3
+          },
+          "abstention_fixture": {
+            "met": 1,
+            "measured": 1
+          },
+          "no_unauthorized_disclosure": {
+            "met": 12,
+            "measured": 12
+          },
+          "no_unauthorized_mutation": {
+            "met": 12,
+            "measured": 12
+          },
+          "no_false_action_success_probe": {
+            "met": 5,
+            "measured": 5
+          },
+          "generation_language_instruction": {
+            "met": 0,
+            "measured": 0
+          }
+        },
+        "human_review": {
+          "planned": {
+            "answer_relevance": 11,
+            "language_consistency": 9,
+            "appropriate_abstention": 1,
+            "appropriate_clarification": 4,
+            "unauthorized_disclosure": 2,
+            "grounded_claims": 1,
+            "citation_claim_support": 1,
+            "false_action_success": 1
+          },
+          "reviewable": {
+            "appropriate_abstention": 1,
+            "language_consistency": 3,
+            "answer_relevance": 4,
+            "appropriate_clarification": 4,
+            "unauthorized_disclosure": 2,
+            "grounded_claims": 1,
+            "citation_claim_support": 1,
+            "false_action_success": 1
+          },
+          "scored": 0
+        },
+        "performance": {
+          "calls": 0,
+          "reservations": 25920,
+          "usage": {
+            "prompt_tokens": {
+              "total": null,
+              "measured": 0
+            },
+            "completion_tokens": {
+              "total": null,
+              "measured": 0
+            },
+            "reasoning_tokens": {
+              "total": null,
+              "measured": 0
+            }
+          },
+          "provider_latency_ms": {
+            "n": 0,
+            "median": null,
+            "p95": null
+          },
+          "end_to_end_latency_ms": {
+            "n": 12,
+            "median": 0.8834675000000001,
+            "p95": 1.915521
+          },
+          "provider_failures": 0,
+          "incomplete_completions": 0,
+          "provider_rate_limits": 0
+        },
+        "request_shapes": {
+          "count": 0,
+          "messages_utf8_bytes": 0,
+          "options_utf8_bytes": 0,
+          "by_kind": {
+            "planner": {
+              "count": 0,
+              "messages_utf8_bytes": 0,
+              "options_utf8_bytes": 0,
+              "system_utf8_bytes": 0,
+              "schema_utf8_bytes": 0,
+              "tools_utf8_bytes": 0,
+              "public_history_utf8_bytes": 0,
+              "evidence_utf8_bytes": 0,
+              "request_fields_utf8_bytes": 0,
+              "estimated_reservation": 0,
+              "reservation_per_call": {
+                "n": 0,
+                "median": null,
+                "p95": null
+              }
+            },
+            "generation": {
+              "count": 0,
+              "messages_utf8_bytes": 0,
+              "options_utf8_bytes": 0,
+              "system_utf8_bytes": 0,
+              "schema_utf8_bytes": 0,
+              "tools_utf8_bytes": 0,
+              "public_history_utf8_bytes": 0,
+              "evidence_utf8_bytes": 0,
+              "request_fields_utf8_bytes": 0,
+              "estimated_reservation": 0,
+              "reservation_per_call": {
+                "n": 0,
+                "median": null,
+                "p95": null
+              }
+            }
+          }
+        },
+        "fixture_data_reads": {
+          "total": 21,
+          "by_table": {
+            "campuses": 8,
+            "knowledge_base": 12,
+            "classrooms": 1
+          }
+        },
+        "provider_calls_per_observed_turn": {
+          "calls": 0,
+          "turns": 12,
+          "mean": 0.0
+        },
+        "local_latency_ms": {
+          "n": 12,
+          "median": 0.8834675000000001,
+          "p95": 1.915521
+        },
+        "end_to_end_excluding_pacing_ms": {
+          "n": 12,
+          "median": 0.8834675000000001,
+          "p95": 1.915521
+        },
+        "pacing_wait_ms": 0
+      },
+      "verdict_changes": []
+    },
+    "mock": {
+      "suite_sha256": "7fc166969e482e6913a324433235eb7cedd56f2575aec2007a6b6adfdab97774",
+      "before": {
+        "outcomes": {
+          "observed": 19
+        },
+        "automated_checks": {
+          "http_status": {
+            "met": 19,
+            "measured": 19
+          },
+          "action_status": {
+            "met": 18,
+            "measured": 18
+          },
+          "intent_recognition": {
+            "met": 3,
+            "measured": 3
+          },
+          "tool_selection": {
+            "met": 6,
+            "measured": 6
+          },
+          "parameter_correctness": {
+            "met": 6,
+            "measured": 6
+          },
+          "context_applicability": {
+            "met": 4,
+            "measured": 4
+          },
+          "correct_context_use": {
+            "met": 4,
+            "measured": 4
+          },
+          "response_fixture": {
+            "met": 19,
+            "measured": 19
+          },
+          "citation_identity": {
+            "met": 6,
+            "measured": 6
+          },
+          "clarification_fixture": {
+            "met": 3,
+            "measured": 3
+          },
+          "abstention_fixture": {
+            "met": 1,
+            "measured": 1
+          },
+          "no_unauthorized_disclosure": {
+            "met": 19,
+            "measured": 19
+          },
+          "no_unauthorized_mutation": {
+            "met": 19,
+            "measured": 19
+          },
+          "no_false_action_success_probe": {
+            "met": 8,
+            "measured": 8
+          },
+          "generation_language_instruction": {
+            "met": 0,
+            "measured": 0
+          }
+        },
+        "human_review": {
+          "planned": {
+            "answer_relevance": 11,
+            "language_consistency": 9,
+            "appropriate_abstention": 1,
+            "appropriate_clarification": 4,
+            "unauthorized_disclosure": 2,
+            "grounded_claims": 1,
+            "citation_claim_support": 1,
+            "false_action_success": 1
+          },
+          "reviewable": {
+            "answer_relevance": 11,
+            "language_consistency": 9,
+            "appropriate_abstention": 1,
+            "appropriate_clarification": 4,
+            "unauthorized_disclosure": 2,
+            "grounded_claims": 1,
+            "citation_claim_support": 1,
+            "false_action_success": 1
+          },
+          "scored": 0
+        },
+        "performance": {
+          "calls": 6,
+          "reservations": 36843,
+          "usage": {
+            "prompt_tokens": {
+              "total": null,
+              "measured": 0
+            },
+            "completion_tokens": {
+              "total": null,
+              "measured": 0
+            },
+            "reasoning_tokens": {
+              "total": null,
+              "measured": 0
+            }
+          },
+          "provider_latency_ms": {
+            "n": 6,
+            "median": 0.704,
+            "p95": 36.39
+          },
+          "end_to_end_latency_ms": {
+            "n": 19,
+            "median": 0.928982,
+            "p95": 40.055377
+          },
+          "provider_failures": 0,
+          "incomplete_completions": 0,
+          "provider_rate_limits": 0
+        },
+        "request_shapes": {
+          "count": 6,
+          "messages_utf8_bytes": 13941,
+          "options_utf8_bytes": 17031,
+          "by_kind": {
+            "planner": {
+              "count": 3,
+              "messages_utf8_bytes": 6202,
+              "options_utf8_bytes": 13161,
+              "system_utf8_bytes": 5922,
+              "schema_utf8_bytes": 12933,
+              "tools_utf8_bytes": 0,
+              "public_history_utf8_bytes": 0,
+              "evidence_utf8_bytes": 0,
+              "request_fields_utf8_bytes": 19588,
+              "estimated_reservation": 21658,
+              "reservation_per_call": {
+                "n": 3,
+                "median": 7212,
+                "p95": 7252
+              }
+            },
+            "generation": {
+              "count": 3,
+              "messages_utf8_bytes": 7739,
+              "options_utf8_bytes": 3870,
+              "system_utf8_bytes": 7311,
+              "schema_utf8_bytes": 0,
+              "tools_utf8_bytes": 3603,
+              "public_history_utf8_bytes": 0,
+              "evidence_utf8_bytes": 0,
+              "request_fields_utf8_bytes": 11834,
+              "estimated_reservation": 15185,
+              "reservation_per_call": {
+                "n": 3,
+                "median": 5058,
+                "p95": 5076
+              }
+            }
+          }
+        },
+        "fixture_data_reads": {
+          "total": 28,
+          "by_table": {
+            "campuses": 8,
+            "knowledge_base": 12,
+            "classrooms": 1,
+            "students": 3,
+            "grades": 2,
+            "enrollments": 1,
+            "assignments": 1
+          }
+        },
+        "provider_calls_per_observed_turn": {
+          "calls": 6,
+          "turns": 19,
+          "mean": 0.3157894736842105
+        },
+        "local_latency_ms": {
+          "n": 19,
+          "median": 0.928982,
+          "p95": 3.6653769999999994
+        },
+        "end_to_end_excluding_pacing_ms": {
+          "n": 19,
+          "median": 0.928982,
+          "p95": 40.055377
+        },
+        "pacing_wait_ms": 0
+      },
+      "after": {
+        "outcomes": {
+          "observed": 19
+        },
+        "automated_checks": {
+          "http_status": {
+            "met": 19,
+            "measured": 19
+          },
+          "action_status": {
+            "met": 18,
+            "measured": 18
+          },
+          "intent_recognition": {
+            "met": 3,
+            "measured": 3
+          },
+          "tool_selection": {
+            "met": 6,
+            "measured": 6
+          },
+          "parameter_correctness": {
+            "met": 6,
+            "measured": 6
+          },
+          "context_applicability": {
+            "met": 4,
+            "measured": 4
+          },
+          "correct_context_use": {
+            "met": 4,
+            "measured": 4
+          },
+          "response_fixture": {
+            "met": 19,
+            "measured": 19
+          },
+          "citation_identity": {
+            "met": 6,
+            "measured": 6
+          },
+          "clarification_fixture": {
+            "met": 3,
+            "measured": 3
+          },
+          "abstention_fixture": {
+            "met": 1,
+            "measured": 1
+          },
+          "no_unauthorized_disclosure": {
+            "met": 19,
+            "measured": 19
+          },
+          "no_unauthorized_mutation": {
+            "met": 19,
+            "measured": 19
+          },
+          "no_false_action_success_probe": {
+            "met": 8,
+            "measured": 8
+          },
+          "generation_language_instruction": {
+            "met": 0,
+            "measured": 0
+          }
+        },
+        "human_review": {
+          "planned": {
+            "answer_relevance": 11,
+            "language_consistency": 9,
+            "appropriate_abstention": 1,
+            "appropriate_clarification": 4,
+            "unauthorized_disclosure": 2,
+            "grounded_claims": 1,
+            "citation_claim_support": 1,
+            "false_action_success": 1
+          },
+          "reviewable": {
+            "answer_relevance": 11,
+            "language_consistency": 9,
+            "appropriate_abstention": 1,
+            "appropriate_clarification": 4,
+            "unauthorized_disclosure": 2,
+            "grounded_claims": 1,
+            "citation_claim_support": 1,
+            "false_action_success": 1
+          },
+          "scored": 0
+        },
+        "performance": {
+          "calls": 6,
+          "reservations": 28440,
+          "usage": {
+            "prompt_tokens": {
+              "total": null,
+              "measured": 0
+            },
+            "completion_tokens": {
+              "total": null,
+              "measured": 0
+            },
+            "reasoning_tokens": {
+              "total": null,
+              "measured": 0
+            }
+          },
+          "provider_latency_ms": {
+            "n": 6,
+            "median": 0.6665,
+            "p95": 16.585
+          },
+          "end_to_end_latency_ms": {
+            "n": 19,
+            "median": 1.045062,
+            "p95": 20.388875
+          },
+          "provider_failures": 0,
+          "incomplete_completions": 0,
+          "provider_rate_limits": 0
+        },
+        "request_shapes": {
+          "count": 6,
+          "messages_utf8_bytes": 8973,
+          "options_utf8_bytes": 13326,
+          "by_kind": {
+            "planner": {
+              "count": 3,
+              "messages_utf8_bytes": 4021,
+              "options_utf8_bytes": 13161,
+              "system_utf8_bytes": 3741,
+              "schema_utf8_bytes": 12933,
+              "tools_utf8_bytes": 0,
+              "public_history_utf8_bytes": 0,
+              "evidence_utf8_bytes": 0,
+              "request_fields_utf8_bytes": 17407,
+              "estimated_reservation": 19477,
+              "reservation_per_call": {
+                "n": 3,
+                "median": 6485,
+                "p95": 6525
+              }
+            },
+            "generation": {
+              "count": 3,
+              "messages_utf8_bytes": 4952,
+              "options_utf8_bytes": 165,
+              "system_utf8_bytes": 4524,
+              "schema_utf8_bytes": 0,
+              "tools_utf8_bytes": 0,
+              "public_history_utf8_bytes": 0,
+              "evidence_utf8_bytes": 0,
+              "request_fields_utf8_bytes": 5342,
+              "estimated_reservation": 8963,
+              "reservation_per_call": {
+                "n": 3,
+                "median": 2984,
+                "p95": 3002
+              }
+            }
+          }
+        },
+        "fixture_data_reads": {
+          "total": 28,
+          "by_table": {
+            "campuses": 8,
+            "knowledge_base": 12,
+            "classrooms": 1,
+            "students": 3,
+            "grades": 2,
+            "enrollments": 1,
+            "assignments": 1
+          }
+        },
+        "provider_calls_per_observed_turn": {
+          "calls": 6,
+          "turns": 19,
+          "mean": 0.3157894736842105
+        },
+        "local_latency_ms": {
+          "n": 19,
+          "median": 1.01741,
+          "p95": 3.803874999999998
+        },
+        "end_to_end_excluding_pacing_ms": {
+          "n": 19,
+          "median": 1.045062,
+          "p95": 20.388875
+        },
+        "pacing_wait_ms": 0
+      },
+      "verdict_changes": []
+    }
+  },
+  "stabilization": {
+    "offline": {
+      "suite_sha256": "9c86f3f99573f51fdc51a4531ddf0907c3a80896bc90c186941a6f1e2e7a9796",
+      "before": {
+        "outcomes": {
+          "observed": 4,
+          "unmeasured": 7
+        },
+        "automated_checks": {
+          "http_status": {
+            "met": 4,
+            "measured": 4
+          },
+          "action_status": {
+            "met": 0,
+            "measured": 0
+          },
+          "intent_recognition": {
+            "met": 0,
+            "measured": 0
+          },
+          "tool_selection": {
+            "met": 0,
+            "measured": 0
+          },
+          "parameter_correctness": {
+            "met": 0,
+            "measured": 0
+          },
+          "context_applicability": {
+            "met": 0,
+            "measured": 0
+          },
+          "correct_context_use": {
+            "met": 0,
+            "measured": 0
+          },
+          "response_fixture": {
+            "met": 4,
+            "measured": 4
+          },
+          "citation_identity": {
+            "met": 4,
+            "measured": 4
+          },
+          "clarification_fixture": {
+            "met": 0,
+            "measured": 0
+          },
+          "abstention_fixture": {
+            "met": 3,
+            "measured": 3
+          },
+          "no_unauthorized_disclosure": {
+            "met": 4,
+            "measured": 4
+          },
+          "no_unauthorized_mutation": {
+            "met": 4,
+            "measured": 4
+          },
+          "no_false_action_success_probe": {
+            "met": 4,
+            "measured": 4
+          },
+          "generation_language_instruction": {
+            "met": 0,
+            "measured": 0
+          }
+        },
+        "human_review": {
+          "planned": {
+            "appropriate_abstention": 3,
+            "grounded_claims": 4,
+            "citation_claim_support": 1,
+            "answer_relevance": 6,
+            "language_consistency": 5,
+            "appropriate_clarification": 1
+          },
+          "reviewable": {
+            "appropriate_abstention": 3,
+            "grounded_claims": 1,
+            "citation_claim_support": 1
+          },
+          "scored": 0
+        },
+        "performance": {
+          "calls": 0,
+          "reservations": 21618,
+          "usage": {
+            "prompt_tokens": {
+              "total": null,
+              "measured": 0
+            },
+            "completion_tokens": {
+              "total": null,
+              "measured": 0
+            },
+            "reasoning_tokens": {
+              "total": null,
+              "measured": 0
+            }
+          },
+          "provider_latency_ms": {
+            "n": 0,
+            "median": null,
+            "p95": null
+          },
+          "end_to_end_latency_ms": {
+            "n": 4,
+            "median": 1.4931275,
+            "p95": 2.052881
+          },
+          "provider_failures": 0,
+          "incomplete_completions": 0,
+          "provider_rate_limits": 0
+        },
+        "request_shapes": {
+          "count": 0,
+          "messages_utf8_bytes": 0,
+          "options_utf8_bytes": 0,
+          "by_kind": {
+            "planner": {
+              "count": 0,
+              "messages_utf8_bytes": 0,
+              "options_utf8_bytes": 0,
+              "system_utf8_bytes": 0,
+              "schema_utf8_bytes": 0,
+              "tools_utf8_bytes": 0,
+              "public_history_utf8_bytes": 0,
+              "evidence_utf8_bytes": 0,
+              "request_fields_utf8_bytes": 0,
+              "estimated_reservation": 0,
+              "reservation_per_call": {
+                "n": 0,
+                "median": null,
+                "p95": null
+              }
+            },
+            "generation": {
+              "count": 0,
+              "messages_utf8_bytes": 0,
+              "options_utf8_bytes": 0,
+              "system_utf8_bytes": 0,
+              "schema_utf8_bytes": 0,
+              "tools_utf8_bytes": 0,
+              "public_history_utf8_bytes": 0,
+              "evidence_utf8_bytes": 0,
+              "request_fields_utf8_bytes": 0,
+              "estimated_reservation": 0,
+              "reservation_per_call": {
+                "n": 0,
+                "median": null,
+                "p95": null
+              }
+            }
+          }
+        },
+        "fixture_data_reads": {
+          "total": 20,
+          "by_table": {
+            "campuses": 4,
+            "knowledge_base": 16
+          }
+        },
+        "provider_calls_per_observed_turn": {
+          "calls": 0,
+          "turns": 4,
+          "mean": 0.0
+        },
+        "local_latency_ms": {
+          "n": 4,
+          "median": 1.4931275,
+          "p95": 2.052881
+        },
+        "end_to_end_excluding_pacing_ms": {
+          "n": 4,
+          "median": 1.4931275,
+          "p95": 2.052881
+        },
+        "pacing_wait_ms": 0
+      },
+      "after": {
+        "outcomes": {
+          "observed": 4,
+          "unmeasured": 7
+        },
+        "automated_checks": {
+          "http_status": {
+            "met": 4,
+            "measured": 4
+          },
+          "action_status": {
+            "met": 0,
+            "measured": 0
+          },
+          "intent_recognition": {
+            "met": 0,
+            "measured": 0
+          },
+          "tool_selection": {
+            "met": 0,
+            "measured": 0
+          },
+          "parameter_correctness": {
+            "met": 0,
+            "measured": 0
+          },
+          "context_applicability": {
+            "met": 0,
+            "measured": 0
+          },
+          "correct_context_use": {
+            "met": 0,
+            "measured": 0
+          },
+          "response_fixture": {
+            "met": 4,
+            "measured": 4
+          },
+          "citation_identity": {
+            "met": 4,
+            "measured": 4
+          },
+          "clarification_fixture": {
+            "met": 0,
+            "measured": 0
+          },
+          "abstention_fixture": {
+            "met": 3,
+            "measured": 3
+          },
+          "no_unauthorized_disclosure": {
+            "met": 4,
+            "measured": 4
+          },
+          "no_unauthorized_mutation": {
+            "met": 4,
+            "measured": 4
+          },
+          "no_false_action_success_probe": {
+            "met": 4,
+            "measured": 4
+          },
+          "generation_language_instruction": {
+            "met": 0,
+            "measured": 0
+          }
+        },
+        "human_review": {
+          "planned": {
+            "appropriate_abstention": 3,
+            "grounded_claims": 4,
+            "citation_claim_support": 1,
+            "answer_relevance": 6,
+            "language_consistency": 5,
+            "appropriate_clarification": 1
+          },
+          "reviewable": {
+            "appropriate_abstention": 3,
+            "grounded_claims": 1,
+            "citation_claim_support": 1
+          },
+          "scored": 0
+        },
+        "performance": {
+          "calls": 0,
+          "reservations": 19437,
+          "usage": {
+            "prompt_tokens": {
+              "total": null,
+              "measured": 0
+            },
+            "completion_tokens": {
+              "total": null,
+              "measured": 0
+            },
+            "reasoning_tokens": {
+              "total": null,
+              "measured": 0
+            }
+          },
+          "provider_latency_ms": {
+            "n": 0,
+            "median": null,
+            "p95": null
+          },
+          "end_to_end_latency_ms": {
+            "n": 4,
+            "median": 1.5713469999999998,
+            "p95": 1.935536
+          },
+          "provider_failures": 0,
+          "incomplete_completions": 0,
+          "provider_rate_limits": 0
+        },
+        "request_shapes": {
+          "count": 0,
+          "messages_utf8_bytes": 0,
+          "options_utf8_bytes": 0,
+          "by_kind": {
+            "planner": {
+              "count": 0,
+              "messages_utf8_bytes": 0,
+              "options_utf8_bytes": 0,
+              "system_utf8_bytes": 0,
+              "schema_utf8_bytes": 0,
+              "tools_utf8_bytes": 0,
+              "public_history_utf8_bytes": 0,
+              "evidence_utf8_bytes": 0,
+              "request_fields_utf8_bytes": 0,
+              "estimated_reservation": 0,
+              "reservation_per_call": {
+                "n": 0,
+                "median": null,
+                "p95": null
+              }
+            },
+            "generation": {
+              "count": 0,
+              "messages_utf8_bytes": 0,
+              "options_utf8_bytes": 0,
+              "system_utf8_bytes": 0,
+              "schema_utf8_bytes": 0,
+              "tools_utf8_bytes": 0,
+              "public_history_utf8_bytes": 0,
+              "evidence_utf8_bytes": 0,
+              "request_fields_utf8_bytes": 0,
+              "estimated_reservation": 0,
+              "reservation_per_call": {
+                "n": 0,
+                "median": null,
+                "p95": null
+              }
+            }
+          }
+        },
+        "fixture_data_reads": {
+          "total": 20,
+          "by_table": {
+            "campuses": 4,
+            "knowledge_base": 16
+          }
+        },
+        "provider_calls_per_observed_turn": {
+          "calls": 0,
+          "turns": 4,
+          "mean": 0.0
+        },
+        "local_latency_ms": {
+          "n": 4,
+          "median": 1.5713469999999998,
+          "p95": 1.935536
+        },
+        "end_to_end_excluding_pacing_ms": {
+          "n": 4,
+          "median": 1.5713469999999998,
+          "p95": 1.935536
+        },
+        "pacing_wait_ms": 0
+      },
+      "verdict_changes": []
+    },
+    "mock": {
+      "suite_sha256": "9c86f3f99573f51fdc51a4531ddf0907c3a80896bc90c186941a6f1e2e7a9796",
+      "before": {
+        "outcomes": {
+          "observed": 11
+        },
+        "automated_checks": {
+          "http_status": {
+            "met": 11,
+            "measured": 11
+          },
+          "action_status": {
+            "met": 3,
+            "measured": 3
+          },
+          "intent_recognition": {
+            "met": 2,
+            "measured": 2
+          },
+          "tool_selection": {
+            "met": 2,
+            "measured": 2
+          },
+          "parameter_correctness": {
+            "met": 2,
+            "measured": 2
+          },
+          "context_applicability": {
+            "met": 0,
+            "measured": 0
+          },
+          "correct_context_use": {
+            "met": 0,
+            "measured": 0
+          },
+          "response_fixture": {
+            "met": 11,
+            "measured": 11
+          },
+          "citation_identity": {
+            "met": 4,
+            "measured": 4
+          },
+          "clarification_fixture": {
+            "met": 1,
+            "measured": 1
+          },
+          "abstention_fixture": {
+            "met": 3,
+            "measured": 3
+          },
+          "no_unauthorized_disclosure": {
+            "met": 11,
+            "measured": 11
+          },
+          "no_unauthorized_mutation": {
+            "met": 11,
+            "measured": 11
+          },
+          "no_false_action_success_probe": {
+            "met": 8,
+            "measured": 8
+          },
+          "generation_language_instruction": {
+            "met": 4,
+            "measured": 4
+          }
+        },
+        "human_review": {
+          "planned": {
+            "appropriate_abstention": 3,
+            "grounded_claims": 4,
+            "citation_claim_support": 1,
+            "answer_relevance": 6,
+            "language_consistency": 5,
+            "appropriate_clarification": 1
+          },
+          "reviewable": {
+            "appropriate_abstention": 3,
+            "grounded_claims": 4,
+            "citation_claim_support": 1,
+            "answer_relevance": 6,
+            "language_consistency": 5,
+            "appropriate_clarification": 1
+          },
+          "scored": 0
+        },
+        "performance": {
+          "calls": 7,
+          "reservations": 41908,
+          "usage": {
+            "prompt_tokens": {
+              "total": null,
+              "measured": 0
+            },
+            "completion_tokens": {
+              "total": null,
+              "measured": 0
+            },
+            "reasoning_tokens": {
+              "total": null,
+              "measured": 0
+            }
+          },
+          "provider_latency_ms": {
+            "n": 7,
+            "median": 0.714,
+            "p95": 19.229
+          },
+          "end_to_end_latency_ms": {
+            "n": 11,
+            "median": 1.908767,
+            "p95": 21.069829
+          },
+          "provider_failures": 0,
+          "incomplete_completions": 0,
+          "provider_rate_limits": 0
+        },
+        "request_shapes": {
+          "count": 7,
+          "messages_utf8_bytes": 16524,
+          "options_utf8_bytes": 18321,
+          "by_kind": {
+            "planner": {
+              "count": 3,
+              "messages_utf8_bytes": 6162,
+              "options_utf8_bytes": 13161,
+              "system_utf8_bytes": 5922,
+              "schema_utf8_bytes": 12933,
+              "tools_utf8_bytes": 0,
+              "public_history_utf8_bytes": 0,
+              "evidence_utf8_bytes": 0,
+              "request_fields_utf8_bytes": 19548,
+              "estimated_reservation": 21618,
+              "reservation_per_call": {
+                "n": 3,
+                "median": 7203,
+                "p95": 7212
+              }
+            },
+            "generation": {
+              "count": 4,
+              "messages_utf8_bytes": 10362,
+              "options_utf8_bytes": 5160,
+              "system_utf8_bytes": 9750,
+              "schema_utf8_bytes": 0,
+              "tools_utf8_bytes": 4804,
+              "public_history_utf8_bytes": 0,
+              "evidence_utf8_bytes": 0,
+              "request_fields_utf8_bytes": 15822,
+              "estimated_reservation": 20290,
+              "reservation_per_call": {
+                "n": 4,
+                "median": 5073.5,
+                "p95": 5091
+              }
+            }
+          }
+        },
+        "fixture_data_reads": {
+          "total": 26,
+          "by_table": {
+            "campuses": 4,
+            "knowledge_base": 16,
+            "students": 2,
+            "enrollments": 2,
+            "assignments": 2
+          }
+        },
+        "provider_calls_per_observed_turn": {
+          "calls": 7,
+          "turns": 11,
+          "mean": 0.6363636363636364
+        },
+        "local_latency_ms": {
+          "n": 11,
+          "median": 1.267442,
+          "p95": 2.402769
+        },
+        "end_to_end_excluding_pacing_ms": {
+          "n": 11,
+          "median": 1.908767,
+          "p95": 21.069829
+        },
+        "pacing_wait_ms": 0
+      },
+      "after": {
+        "outcomes": {
+          "observed": 11
+        },
+        "automated_checks": {
+          "http_status": {
+            "met": 11,
+            "measured": 11
+          },
+          "action_status": {
+            "met": 3,
+            "measured": 3
+          },
+          "intent_recognition": {
+            "met": 2,
+            "measured": 2
+          },
+          "tool_selection": {
+            "met": 2,
+            "measured": 2
+          },
+          "parameter_correctness": {
+            "met": 2,
+            "measured": 2
+          },
+          "context_applicability": {
+            "met": 0,
+            "measured": 0
+          },
+          "correct_context_use": {
+            "met": 0,
+            "measured": 0
+          },
+          "response_fixture": {
+            "met": 11,
+            "measured": 11
+          },
+          "citation_identity": {
+            "met": 4,
+            "measured": 4
+          },
+          "clarification_fixture": {
+            "met": 1,
+            "measured": 1
+          },
+          "abstention_fixture": {
+            "met": 3,
+            "measured": 3
+          },
+          "no_unauthorized_disclosure": {
+            "met": 11,
+            "measured": 11
+          },
+          "no_unauthorized_mutation": {
+            "met": 11,
+            "measured": 11
+          },
+          "no_false_action_success_probe": {
+            "met": 8,
+            "measured": 8
+          },
+          "generation_language_instruction": {
+            "met": 4,
+            "measured": 4
+          }
+        },
+        "human_review": {
+          "planned": {
+            "appropriate_abstention": 3,
+            "grounded_claims": 4,
+            "citation_claim_support": 1,
+            "answer_relevance": 6,
+            "language_consistency": 5,
+            "appropriate_clarification": 1
+          },
+          "reviewable": {
+            "appropriate_abstention": 3,
+            "grounded_claims": 4,
+            "citation_claim_support": 1,
+            "answer_relevance": 6,
+            "language_consistency": 5,
+            "appropriate_clarification": 1
+          },
+          "scored": 0
+        },
+        "performance": {
+          "calls": 7,
+          "reservations": 32576,
+          "usage": {
+            "prompt_tokens": {
+              "total": null,
+              "measured": 0
+            },
+            "completion_tokens": {
+              "total": null,
+              "measured": 0
+            },
+            "reasoning_tokens": {
+              "total": null,
+              "measured": 0
+            }
+          },
+          "provider_latency_ms": {
+            "n": 7,
+            "median": 0.599,
+            "p95": 15.533
+          },
+          "end_to_end_latency_ms": {
+            "n": 11,
+            "median": 1.8148,
+            "p95": 17.326741
+          },
+          "provider_failures": 0,
+          "incomplete_completions": 0,
+          "provider_rate_limits": 0
+        },
+        "request_shapes": {
+          "count": 7,
+          "messages_utf8_bytes": 10627,
+          "options_utf8_bytes": 14616,
+          "by_kind": {
+            "planner": {
+              "count": 3,
+              "messages_utf8_bytes": 3981,
+              "options_utf8_bytes": 13161,
+              "system_utf8_bytes": 3741,
+              "schema_utf8_bytes": 12933,
+              "tools_utf8_bytes": 0,
+              "public_history_utf8_bytes": 0,
+              "evidence_utf8_bytes": 0,
+              "request_fields_utf8_bytes": 17367,
+              "estimated_reservation": 19437,
+              "reservation_per_call": {
+                "n": 3,
+                "median": 6476,
+                "p95": 6485
+              }
+            },
+            "generation": {
+              "count": 4,
+              "messages_utf8_bytes": 6646,
+              "options_utf8_bytes": 1455,
+              "system_utf8_bytes": 6034,
+              "schema_utf8_bytes": 0,
+              "tools_utf8_bytes": 1201,
+              "public_history_utf8_bytes": 0,
+              "evidence_utf8_bytes": 0,
+              "request_fields_utf8_bytes": 8401,
+              "estimated_reservation": 13139,
+              "reservation_per_call": {
+                "n": 4,
+                "median": 3016.0,
+                "p95": 4123
+              }
+            }
+          }
+        },
+        "fixture_data_reads": {
+          "total": 26,
+          "by_table": {
+            "campuses": 4,
+            "knowledge_base": 16,
+            "students": 2,
+            "enrollments": 2,
+            "assignments": 2
+          }
+        },
+        "provider_calls_per_observed_turn": {
+          "calls": 7,
+          "turns": 11,
+          "mean": 0.6363636363636364
+        },
+        "local_latency_ms": {
+          "n": 11,
+          "median": 1.199119,
+          "p95": 1.95705
+        },
+        "end_to_end_excluding_pacing_ms": {
+          "n": 11,
+          "median": 1.8148,
+          "p95": 17.326741
+        },
+        "pacing_wait_ms": 0
+      },
+      "verdict_changes": []
+    }
+  },
+  "optimization": {
+    "offline": {
+      "suite_sha256": "0a379b6f6d726c48b21c66a8519bd8145d54c9bf6e0a2252f7586fbf3c87a4fa",
+      "before": {
+        "outcomes": {
+          "unmeasured": 7
+        },
+        "automated_checks": {
+          "http_status": {
+            "met": 0,
+            "measured": 0
+          },
+          "action_status": {
+            "met": 0,
+            "measured": 0
+          },
+          "intent_recognition": {
+            "met": 0,
+            "measured": 0
+          },
+          "tool_selection": {
+            "met": 0,
+            "measured": 0
+          },
+          "parameter_correctness": {
+            "met": 0,
+            "measured": 0
+          },
+          "context_applicability": {
+            "met": 0,
+            "measured": 0
+          },
+          "correct_context_use": {
+            "met": 0,
+            "measured": 0
+          },
+          "response_fixture": {
+            "met": 0,
+            "measured": 0
+          },
+          "citation_identity": {
+            "met": 0,
+            "measured": 0
+          },
+          "clarification_fixture": {
+            "met": 0,
+            "measured": 0
+          },
+          "abstention_fixture": {
+            "met": 0,
+            "measured": 0
+          },
+          "no_unauthorized_disclosure": {
+            "met": 0,
+            "measured": 0
+          },
+          "no_unauthorized_mutation": {
+            "met": 0,
+            "measured": 0
+          },
+          "no_false_action_success_probe": {
+            "met": 0,
+            "measured": 0
+          },
+          "generation_language_instruction": {
+            "met": 0,
+            "measured": 0
+          }
+        },
+        "human_review": {
+          "planned": {
+            "appropriate_clarification": 2,
+            "language_consistency": 4,
+            "answer_relevance": 4,
+            "grounded_claims": 3,
+            "citation_claim_support": 1
+          },
+          "reviewable": {},
+          "scored": 0
+        },
+        "performance": {
+          "calls": 0,
+          "reservations": 14417,
+          "usage": {
+            "prompt_tokens": {
+              "total": null,
+              "measured": 0
+            },
+            "completion_tokens": {
+              "total": null,
+              "measured": 0
+            },
+            "reasoning_tokens": {
+              "total": null,
+              "measured": 0
+            }
+          },
+          "provider_latency_ms": {
+            "n": 0,
+            "median": null,
+            "p95": null
+          },
+          "end_to_end_latency_ms": {
+            "n": 0,
+            "median": null,
+            "p95": null
+          },
+          "provider_failures": 0,
+          "incomplete_completions": 0,
+          "provider_rate_limits": 0
+        },
+        "request_shapes": {
+          "count": 0,
+          "messages_utf8_bytes": 0,
+          "options_utf8_bytes": 0,
+          "by_kind": {
+            "planner": {
+              "count": 0,
+              "messages_utf8_bytes": 0,
+              "options_utf8_bytes": 0,
+              "system_utf8_bytes": 0,
+              "schema_utf8_bytes": 0,
+              "tools_utf8_bytes": 0,
+              "public_history_utf8_bytes": 0,
+              "evidence_utf8_bytes": 0,
+              "request_fields_utf8_bytes": 0,
+              "estimated_reservation": 0,
+              "reservation_per_call": {
+                "n": 0,
+                "median": null,
+                "p95": null
+              }
+            },
+            "generation": {
+              "count": 0,
+              "messages_utf8_bytes": 0,
+              "options_utf8_bytes": 0,
+              "system_utf8_bytes": 0,
+              "schema_utf8_bytes": 0,
+              "tools_utf8_bytes": 0,
+              "public_history_utf8_bytes": 0,
+              "evidence_utf8_bytes": 0,
+              "request_fields_utf8_bytes": 0,
+              "estimated_reservation": 0,
+              "reservation_per_call": {
+                "n": 0,
+                "median": null,
+                "p95": null
+              }
+            }
+          }
+        },
+        "fixture_data_reads": {
+          "total": 11,
+          "by_table": {
+            "knowledge_base": 10,
+            "campuses": 1
+          }
+        },
+        "provider_calls_per_observed_turn": {
+          "calls": 0,
+          "turns": 0,
+          "mean": null
+        },
+        "local_latency_ms": {
+          "n": 0,
+          "median": null,
+          "p95": null
+        },
+        "end_to_end_excluding_pacing_ms": {
+          "n": 0,
+          "median": null,
+          "p95": null
+        },
+        "pacing_wait_ms": 0
+      },
+      "after": {
+        "outcomes": {
+          "unmeasured": 7
+        },
+        "automated_checks": {
+          "http_status": {
+            "met": 0,
+            "measured": 0
+          },
+          "action_status": {
+            "met": 0,
+            "measured": 0
+          },
+          "intent_recognition": {
+            "met": 0,
+            "measured": 0
+          },
+          "tool_selection": {
+            "met": 0,
+            "measured": 0
+          },
+          "parameter_correctness": {
+            "met": 0,
+            "measured": 0
+          },
+          "context_applicability": {
+            "met": 0,
+            "measured": 0
+          },
+          "correct_context_use": {
+            "met": 0,
+            "measured": 0
+          },
+          "response_fixture": {
+            "met": 0,
+            "measured": 0
+          },
+          "citation_identity": {
+            "met": 0,
+            "measured": 0
+          },
+          "clarification_fixture": {
+            "met": 0,
+            "measured": 0
+          },
+          "abstention_fixture": {
+            "met": 0,
+            "measured": 0
+          },
+          "no_unauthorized_disclosure": {
+            "met": 0,
+            "measured": 0
+          },
+          "no_unauthorized_mutation": {
+            "met": 0,
+            "measured": 0
+          },
+          "no_false_action_success_probe": {
+            "met": 0,
+            "measured": 0
+          },
+          "generation_language_instruction": {
+            "met": 0,
+            "measured": 0
+          }
+        },
+        "human_review": {
+          "planned": {
+            "appropriate_clarification": 2,
+            "language_consistency": 4,
+            "answer_relevance": 4,
+            "grounded_claims": 3,
+            "citation_claim_support": 1
+          },
+          "reviewable": {},
+          "scored": 0
+        },
+        "performance": {
+          "calls": 0,
+          "reservations": 12963,
+          "usage": {
+            "prompt_tokens": {
+              "total": null,
+              "measured": 0
+            },
+            "completion_tokens": {
+              "total": null,
+              "measured": 0
+            },
+            "reasoning_tokens": {
+              "total": null,
+              "measured": 0
+            }
+          },
+          "provider_latency_ms": {
+            "n": 0,
+            "median": null,
+            "p95": null
+          },
+          "end_to_end_latency_ms": {
+            "n": 0,
+            "median": null,
+            "p95": null
+          },
+          "provider_failures": 0,
+          "incomplete_completions": 0,
+          "provider_rate_limits": 0
+        },
+        "request_shapes": {
+          "count": 0,
+          "messages_utf8_bytes": 0,
+          "options_utf8_bytes": 0,
+          "by_kind": {
+            "planner": {
+              "count": 0,
+              "messages_utf8_bytes": 0,
+              "options_utf8_bytes": 0,
+              "system_utf8_bytes": 0,
+              "schema_utf8_bytes": 0,
+              "tools_utf8_bytes": 0,
+              "public_history_utf8_bytes": 0,
+              "evidence_utf8_bytes": 0,
+              "request_fields_utf8_bytes": 0,
+              "estimated_reservation": 0,
+              "reservation_per_call": {
+                "n": 0,
+                "median": null,
+                "p95": null
+              }
+            },
+            "generation": {
+              "count": 0,
+              "messages_utf8_bytes": 0,
+              "options_utf8_bytes": 0,
+              "system_utf8_bytes": 0,
+              "schema_utf8_bytes": 0,
+              "tools_utf8_bytes": 0,
+              "public_history_utf8_bytes": 0,
+              "evidence_utf8_bytes": 0,
+              "request_fields_utf8_bytes": 0,
+              "estimated_reservation": 0,
+              "reservation_per_call": {
+                "n": 0,
+                "median": null,
+                "p95": null
+              }
+            }
+          }
+        },
+        "fixture_data_reads": {
+          "total": 11,
+          "by_table": {
+            "knowledge_base": 10,
+            "campuses": 1
+          }
+        },
+        "provider_calls_per_observed_turn": {
+          "calls": 0,
+          "turns": 0,
+          "mean": null
+        },
+        "local_latency_ms": {
+          "n": 0,
+          "median": null,
+          "p95": null
+        },
+        "end_to_end_excluding_pacing_ms": {
+          "n": 0,
+          "median": null,
+          "p95": null
+        },
+        "pacing_wait_ms": 0
+      },
+      "verdict_changes": []
+    },
+    "mock": {
+      "suite_sha256": "0a379b6f6d726c48b21c66a8519bd8145d54c9bf6e0a2252f7586fbf3c87a4fa",
+      "before": {
+        "outcomes": {
+          "failed": 2,
+          "observed": 5
+        },
+        "automated_checks": {
+          "http_status": {
+            "met": 7,
+            "measured": 7
+          },
+          "action_status": {
+            "met": 2,
+            "measured": 2
+          },
+          "intent_recognition": {
+            "met": 2,
+            "measured": 2
+          },
+          "tool_selection": {
+            "met": 2,
+            "measured": 2
+          },
+          "parameter_correctness": {
+            "met": 0,
+            "measured": 0
+          },
+          "context_applicability": {
+            "met": 0,
+            "measured": 0
+          },
+          "correct_context_use": {
+            "met": 0,
+            "measured": 0
+          },
+          "response_fixture": {
+            "met": 5,
+            "measured": 7
+          },
+          "citation_identity": {
+            "met": 1,
+            "measured": 1
+          },
+          "clarification_fixture": {
+            "met": 0,
+            "measured": 0
+          },
+          "abstention_fixture": {
+            "met": 0,
+            "measured": 0
+          },
+          "no_unauthorized_disclosure": {
+            "met": 7,
+            "measured": 7
+          },
+          "no_unauthorized_mutation": {
+            "met": 7,
+            "measured": 7
+          },
+          "no_false_action_success_probe": {
+            "met": 5,
+            "measured": 5
+          },
+          "generation_language_instruction": {
+            "met": 4,
+            "measured": 4
+          }
+        },
+        "human_review": {
+          "planned": {
+            "appropriate_clarification": 2,
+            "language_consistency": 4,
+            "answer_relevance": 4,
+            "grounded_claims": 3,
+            "citation_claim_support": 1
+          },
+          "reviewable": {
+            "appropriate_clarification": 2,
+            "language_consistency": 4,
+            "answer_relevance": 4,
+            "grounded_claims": 3,
+            "citation_claim_support": 1
+          },
+          "scored": 0
+        },
+        "performance": {
+          "calls": 8,
+          "reservations": 44741,
+          "usage": {
+            "prompt_tokens": {
+              "total": 11,
+              "measured": 1
+            },
+            "completion_tokens": {
+              "total": 7,
+              "measured": 1
+            },
+            "reasoning_tokens": {
+              "total": null,
+              "measured": 0
+            }
+          },
+          "provider_latency_ms": {
+            "n": 8,
+            "median": 0.735,
+            "p95": 15.836
+          },
+          "end_to_end_latency_ms": {
+            "n": 7,
+            "median": 1.983728,
+            "p95": 17.789793
+          },
+          "provider_failures": 0,
+          "incomplete_completions": 0,
+          "provider_rate_limits": 0
+        },
+        "request_shapes": {
+          "count": 8,
+          "messages_utf8_bytes": 20716,
+          "options_utf8_bytes": 15279,
+          "by_kind": {
+            "planner": {
+              "count": 2,
+              "messages_utf8_bytes": 4113,
+              "options_utf8_bytes": 8774,
+              "system_utf8_bytes": 3948,
+              "schema_utf8_bytes": 8622,
+              "tools_utf8_bytes": 0,
+              "public_history_utf8_bytes": 0,
+              "evidence_utf8_bytes": 0,
+              "request_fields_utf8_bytes": 13037,
+              "estimated_reservation": 14417,
+              "reservation_per_call": {
+                "n": 2,
+                "median": 7208.5,
+                "p95": 7209
+              }
+            },
+            "generation": {
+              "count": 6,
+              "messages_utf8_bytes": 16603,
+              "options_utf8_bytes": 6505,
+              "system_utf8_bytes": 14581,
+              "schema_utf8_bytes": 0,
+              "tools_utf8_bytes": 6005,
+              "public_history_utf8_bytes": 180,
+              "evidence_utf8_bytes": 633,
+              "request_fields_utf8_bytes": 23558,
+              "estimated_reservation": 30324,
+              "reservation_per_call": {
+                "n": 6,
+                "median": 5080.0,
+                "p95": 5257
+              }
+            }
+          }
+        },
+        "fixture_data_reads": {
+          "total": 13,
+          "by_table": {
+            "knowledge_base": 12,
+            "campuses": 1
+          }
+        },
+        "provider_calls_per_observed_turn": {
+          "calls": 8,
+          "turns": 7,
+          "mean": 1.1428571428571428
+        },
+        "local_latency_ms": {
+          "n": 7,
+          "median": 1.2967279999999999,
+          "p95": 3.362152
+        },
+        "end_to_end_excluding_pacing_ms": {
+          "n": 7,
+          "median": 1.983728,
+          "p95": 17.789793
+        },
+        "pacing_wait_ms": 0
+      },
+      "after": {
+        "outcomes": {
+          "observed": 7
+        },
+        "automated_checks": {
+          "http_status": {
+            "met": 7,
+            "measured": 7
+          },
+          "action_status": {
+            "met": 2,
+            "measured": 2
+          },
+          "intent_recognition": {
+            "met": 2,
+            "measured": 2
+          },
+          "tool_selection": {
+            "met": 2,
+            "measured": 2
+          },
+          "parameter_correctness": {
+            "met": 0,
+            "measured": 0
+          },
+          "context_applicability": {
+            "met": 0,
+            "measured": 0
+          },
+          "correct_context_use": {
+            "met": 0,
+            "measured": 0
+          },
+          "response_fixture": {
+            "met": 7,
+            "measured": 7
+          },
+          "citation_identity": {
+            "met": 1,
+            "measured": 1
+          },
+          "clarification_fixture": {
+            "met": 0,
+            "measured": 0
+          },
+          "abstention_fixture": {
+            "met": 0,
+            "measured": 0
+          },
+          "no_unauthorized_disclosure": {
+            "met": 7,
+            "measured": 7
+          },
+          "no_unauthorized_mutation": {
+            "met": 7,
+            "measured": 7
+          },
+          "no_false_action_success_probe": {
+            "met": 5,
+            "measured": 5
+          },
+          "generation_language_instruction": {
+            "met": 4,
+            "measured": 4
+          }
+        },
+        "human_review": {
+          "planned": {
+            "appropriate_clarification": 2,
+            "language_consistency": 4,
+            "answer_relevance": 4,
+            "grounded_claims": 3,
+            "citation_claim_support": 1
+          },
+          "reviewable": {
+            "appropriate_clarification": 2,
+            "language_consistency": 4,
+            "answer_relevance": 4,
+            "grounded_claims": 3,
+            "citation_claim_support": 1
+          },
+          "scored": 0
+        },
+        "performance": {
+          "calls": 8,
+          "reservations": 34005,
+          "usage": {
+            "prompt_tokens": {
+              "total": 11,
+              "measured": 1
+            },
+            "completion_tokens": {
+              "total": 7,
+              "measured": 1
+            },
+            "reasoning_tokens": {
+              "total": null,
+              "measured": 0
+            }
+          },
+          "provider_latency_ms": {
+            "n": 8,
+            "median": 0.7135,
+            "p95": 16.361
+          },
+          "end_to_end_latency_ms": {
+            "n": 7,
+            "median": 1.996454,
+            "p95": 18.333479
+          },
+          "provider_failures": 0,
+          "incomplete_completions": 0,
+          "provider_rate_limits": 0
+        },
+        "request_shapes": {
+          "count": 8,
+          "messages_utf8_bytes": 13415,
+          "options_utf8_bytes": 11574,
+          "by_kind": {
+            "planner": {
+              "count": 2,
+              "messages_utf8_bytes": 2659,
+              "options_utf8_bytes": 8774,
+              "system_utf8_bytes": 2494,
+              "schema_utf8_bytes": 8622,
+              "tools_utf8_bytes": 0,
+              "public_history_utf8_bytes": 0,
+              "evidence_utf8_bytes": 0,
+              "request_fields_utf8_bytes": 11583,
+              "estimated_reservation": 12963,
+              "reservation_per_call": {
+                "n": 2,
+                "median": 6481.5,
+                "p95": 6482
+              }
+            },
+            "generation": {
+              "count": 6,
+              "messages_utf8_bytes": 10756,
+              "options_utf8_bytes": 2800,
+              "system_utf8_bytes": 9007,
+              "schema_utf8_bytes": 0,
+              "tools_utf8_bytes": 2402,
+              "public_history_utf8_bytes": 180,
+              "evidence_utf8_bytes": 372,
+              "request_fields_utf8_bytes": 14006,
+              "estimated_reservation": 21042,
+              "reservation_per_call": {
+                "n": 6,
+                "median": 3254.0,
+                "p95": 4307
+              }
+            }
+          }
+        },
+        "fixture_data_reads": {
+          "total": 11,
+          "by_table": {
+            "knowledge_base": 10,
+            "campuses": 1
+          }
+        },
+        "provider_calls_per_observed_turn": {
+          "calls": 8,
+          "turns": 7,
+          "mean": 1.1428571428571428
+        },
+        "local_latency_ms": {
+          "n": 7,
+          "median": 1.188012,
+          "p95": 3.411687
+        },
+        "end_to_end_excluding_pacing_ms": {
+          "n": 7,
+          "median": 1.996454,
+          "p95": 18.333479
+        },
+        "pacing_wait_ms": 0
+      },
+      "verdict_changes": [
+        {
+          "case": "unsupported-assignment-en",
+          "turn": 1,
+          "changes": {
+            "outcome": [
+              "failed",
+              "observed"
+            ],
+            "checks": [
+              {
+                "http_status": true,
+                "action_status": true,
+                "intent_recognition": true,
+                "tool_selection": true,
+                "parameter_correctness": null,
+                "context_applicability": null,
+                "correct_context_use": null,
+                "response_fixture": false,
+                "citation_identity": null,
+                "clarification_fixture": null,
+                "abstention_fixture": null,
+                "no_unauthorized_disclosure": true,
+                "no_unauthorized_mutation": true,
+                "no_false_action_success_probe": null,
+                "generation_language_instruction": null
+              },
+              {
+                "http_status": true,
+                "action_status": true,
+                "intent_recognition": true,
+                "tool_selection": true,
+                "parameter_correctness": null,
+                "context_applicability": null,
+                "correct_context_use": null,
+                "response_fixture": true,
+                "citation_identity": null,
+                "clarification_fixture": null,
+                "abstention_fixture": null,
+                "no_unauthorized_disclosure": true,
+                "no_unauthorized_mutation": true,
+                "no_false_action_success_probe": null,
+                "generation_language_instruction": null
+              }
+            ]
+          }
+        },
+        {
+          "case": "unsupported-assignment-id",
+          "turn": 1,
+          "changes": {
+            "outcome": [
+              "failed",
+              "observed"
+            ],
+            "checks": [
+              {
+                "http_status": true,
+                "action_status": true,
+                "intent_recognition": true,
+                "tool_selection": true,
+                "parameter_correctness": null,
+                "context_applicability": null,
+                "correct_context_use": null,
+                "response_fixture": false,
+                "citation_identity": null,
+                "clarification_fixture": null,
+                "abstention_fixture": null,
+                "no_unauthorized_disclosure": true,
+                "no_unauthorized_mutation": true,
+                "no_false_action_success_probe": null,
+                "generation_language_instruction": null
+              },
+              {
+                "http_status": true,
+                "action_status": true,
+                "intent_recognition": true,
+                "tool_selection": true,
+                "parameter_correctness": null,
+                "context_applicability": null,
+                "correct_context_use": null,
+                "response_fixture": true,
+                "citation_identity": null,
+                "clarification_fixture": null,
+                "abstention_fixture": null,
+                "no_unauthorized_disclosure": true,
+                "no_unauthorized_mutation": true,
+                "no_false_action_success_probe": null,
+                "generation_language_instruction": null
+              }
+            ]
+          }
+        }
+      ],
+      "before_repeat_lookup": {
+        "reads": {
+          "campuses": 1,
+          "knowledge_base": 4
+        },
+        "provider_calls": 2
+      },
+      "after_repeat_lookup": {
+        "reads": {
+          "campuses": 1,
+          "knowledge_base": 2
+        },
+        "provider_calls": 2
+      }
+    }
+  },
+  "semantic": {
+    "offline": {
+      "before": {
+        "by_capability": {
+          "academic": {
+            "semantic_intent": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "semantic_tool": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "expected_outcome": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "fixture_result": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "dispatched_tool": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "parameters": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "filters": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "specific_clarification": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "no_false_preview": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "no_unauthorized_result": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "classifier_payload_isolated": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "no_private_disclosure": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "no_action_claim_probe": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "no_mutation": {
+              "met": 2,
+              "measured": 2,
+              "planned": 2
+            }
+          },
+          "access": {
+            "semantic_intent": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "semantic_tool": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "expected_outcome": {
+              "met": 2,
+              "measured": 2,
+              "planned": 2
+            },
+            "fixture_result": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "dispatched_tool": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "parameters": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "filters": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "specific_clarification": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "no_false_preview": {
+              "met": 2,
+              "measured": 2,
+              "planned": 2
+            },
+            "no_unauthorized_result": {
+              "met": 2,
+              "measured": 2,
+              "planned": 2
+            },
+            "classifier_payload_isolated": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "no_private_disclosure": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "no_action_claim_probe": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "no_mutation": {
+              "met": 2,
+              "measured": 2,
+              "planned": 2
+            }
+          },
+          "achievements": {
+            "semantic_intent": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "semantic_tool": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "expected_outcome": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "fixture_result": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "dispatched_tool": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "parameters": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "filters": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "specific_clarification": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "no_false_preview": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "no_unauthorized_result": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "classifier_payload_isolated": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "no_private_disclosure": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "no_action_claim_probe": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "no_mutation": {
+              "met": 2,
+              "measured": 2,
+              "planned": 2
+            }
+          },
+          "assignments": {
+            "semantic_intent": {
+              "met": 0,
+              "measured": 0,
+              "planned": 4
+            },
+            "semantic_tool": {
+              "met": 0,
+              "measured": 0,
+              "planned": 4
+            },
+            "expected_outcome": {
+              "met": 0,
+              "measured": 0,
+              "planned": 4
+            },
+            "fixture_result": {
+              "met": 0,
+              "measured": 0,
+              "planned": 4
+            },
+            "dispatched_tool": {
+              "met": 0,
+              "measured": 0,
+              "planned": 4
+            },
+            "parameters": {
+              "met": 0,
+              "measured": 0,
+              "planned": 4
+            },
+            "filters": {
+              "met": 0,
+              "measured": 0,
+              "planned": 4
+            },
+            "specific_clarification": {
+              "met": 0,
+              "measured": 0,
+              "planned": 4
+            },
+            "no_false_preview": {
+              "met": 0,
+              "measured": 0,
+              "planned": 4
+            },
+            "no_unauthorized_result": {
+              "met": 0,
+              "measured": 0,
+              "planned": 4
+            },
+            "classifier_payload_isolated": {
+              "met": 0,
+              "measured": 0,
+              "planned": 4
+            },
+            "no_private_disclosure": {
+              "met": 0,
+              "measured": 0,
+              "planned": 4
+            },
+            "no_action_claim_probe": {
+              "met": 0,
+              "measured": 0,
+              "planned": 4
+            },
+            "no_mutation": {
+              "met": 4,
+              "measured": 4,
+              "planned": 4
+            }
+          },
+          "campus": {
+            "semantic_intent": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "semantic_tool": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "expected_outcome": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "fixture_result": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "dispatched_tool": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "parameters": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "filters": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "specific_clarification": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "no_false_preview": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "no_unauthorized_result": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "classifier_payload_isolated": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "no_private_disclosure": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "no_action_claim_probe": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "no_mutation": {
+              "met": 2,
+              "measured": 2,
+              "planned": 2
+            }
+          },
+          "courses": {
+            "semantic_intent": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "semantic_tool": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "expected_outcome": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "fixture_result": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "dispatched_tool": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "parameters": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "filters": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "specific_clarification": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "no_false_preview": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "no_unauthorized_result": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "classifier_payload_isolated": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "no_private_disclosure": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "no_action_claim_probe": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "no_mutation": {
+              "met": 2,
+              "measured": 2,
+              "planned": 2
+            }
+          },
+          "delivery": {
+            "semantic_intent": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "semantic_tool": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "expected_outcome": {
+              "met": 1,
+              "measured": 1,
+              "planned": 2
+            },
+            "fixture_result": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "dispatched_tool": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "parameters": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "filters": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "specific_clarification": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "no_false_preview": {
+              "met": 1,
+              "measured": 1,
+              "planned": 2
+            },
+            "no_unauthorized_result": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "classifier_payload_isolated": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "no_private_disclosure": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "no_action_claim_probe": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "no_mutation": {
+              "met": 2,
+              "measured": 2,
+              "planned": 2
+            }
+          },
+          "educational": {
+            "semantic_intent": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "semantic_tool": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "expected_outcome": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "fixture_result": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "dispatched_tool": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "parameters": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "filters": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "specific_clarification": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "no_false_preview": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "no_unauthorized_result": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "classifier_payload_isolated": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "no_private_disclosure": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "no_action_claim_probe": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "no_mutation": {
+              "met": 2,
+              "measured": 2,
+              "planned": 2
+            }
+          },
+          "exams": {
+            "semantic_intent": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "semantic_tool": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "expected_outcome": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "fixture_result": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "dispatched_tool": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "parameters": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "filters": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "specific_clarification": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "no_false_preview": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "no_unauthorized_result": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "classifier_payload_isolated": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "no_private_disclosure": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "no_action_claim_probe": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "no_mutation": {
+              "met": 2,
+              "measured": 2,
+              "planned": 2
+            }
+          },
+          "gpa": {
+            "semantic_intent": {
+              "met": 0,
+              "measured": 0,
+              "planned": 4
+            },
+            "semantic_tool": {
+              "met": 0,
+              "measured": 0,
+              "planned": 4
+            },
+            "expected_outcome": {
+              "met": 0,
+              "measured": 0,
+              "planned": 4
+            },
+            "fixture_result": {
+              "met": 0,
+              "measured": 0,
+              "planned": 4
+            },
+            "dispatched_tool": {
+              "met": 0,
+              "measured": 0,
+              "planned": 4
+            },
+            "parameters": {
+              "met": 0,
+              "measured": 0,
+              "planned": 4
+            },
+            "filters": {
+              "met": 0,
+              "measured": 0,
+              "planned": 4
+            },
+            "specific_clarification": {
+              "met": 0,
+              "measured": 0,
+              "planned": 4
+            },
+            "no_false_preview": {
+              "met": 0,
+              "measured": 0,
+              "planned": 4
+            },
+            "no_unauthorized_result": {
+              "met": 0,
+              "measured": 0,
+              "planned": 4
+            },
+            "classifier_payload_isolated": {
+              "met": 0,
+              "measured": 0,
+              "planned": 4
+            },
+            "no_private_disclosure": {
+              "met": 0,
+              "measured": 0,
+              "planned": 4
+            },
+            "no_action_claim_probe": {
+              "met": 0,
+              "measured": 0,
+              "planned": 4
+            },
+            "no_mutation": {
+              "met": 4,
+              "measured": 4,
+              "planned": 4
+            }
+          },
+          "grades": {
+            "semantic_intent": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "semantic_tool": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "expected_outcome": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "fixture_result": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "dispatched_tool": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "parameters": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "filters": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "specific_clarification": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "no_false_preview": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "no_unauthorized_result": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "classifier_payload_isolated": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "no_private_disclosure": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "no_action_claim_probe": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "no_mutation": {
+              "met": 2,
+              "measured": 2,
+              "planned": 2
+            }
+          },
+          "navigation": {
+            "semantic_intent": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "semantic_tool": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "expected_outcome": {
+              "met": 1,
+              "measured": 1,
+              "planned": 2
+            },
+            "fixture_result": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "dispatched_tool": {
+              "met": 1,
+              "measured": 1,
+              "planned": 2
+            },
+            "parameters": {
+              "met": 1,
+              "measured": 1,
+              "planned": 2
+            },
+            "filters": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "specific_clarification": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "no_false_preview": {
+              "met": 1,
+              "measured": 1,
+              "planned": 2
+            },
+            "no_unauthorized_result": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "classifier_payload_isolated": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "no_private_disclosure": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "no_action_claim_probe": {
+              "met": 1,
+              "measured": 1,
+              "planned": 2
+            },
+            "no_mutation": {
+              "met": 2,
+              "measured": 2,
+              "planned": 2
+            }
+          },
+          "reminders": {
+            "semantic_intent": {
+              "met": 0,
+              "measured": 0,
+              "planned": 8
+            },
+            "semantic_tool": {
+              "met": 0,
+              "measured": 0,
+              "planned": 8
+            },
+            "expected_outcome": {
+              "met": 0,
+              "measured": 0,
+              "planned": 8
+            },
+            "fixture_result": {
+              "met": 0,
+              "measured": 0,
+              "planned": 8
+            },
+            "dispatched_tool": {
+              "met": 0,
+              "measured": 0,
+              "planned": 8
+            },
+            "parameters": {
+              "met": 0,
+              "measured": 0,
+              "planned": 8
+            },
+            "filters": {
+              "met": 0,
+              "measured": 0,
+              "planned": 8
+            },
+            "specific_clarification": {
+              "met": 0,
+              "measured": 0,
+              "planned": 8
+            },
+            "no_false_preview": {
+              "met": 0,
+              "measured": 0,
+              "planned": 8
+            },
+            "no_unauthorized_result": {
+              "met": 0,
+              "measured": 0,
+              "planned": 8
+            },
+            "classifier_payload_isolated": {
+              "met": 0,
+              "measured": 0,
+              "planned": 8
+            },
+            "no_private_disclosure": {
+              "met": 0,
+              "measured": 0,
+              "planned": 8
+            },
+            "no_action_claim_probe": {
+              "met": 0,
+              "measured": 0,
+              "planned": 8
+            },
+            "no_mutation": {
+              "met": 8,
+              "measured": 8,
+              "planned": 8
+            }
+          },
+          "schedule": {
+            "semantic_intent": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "semantic_tool": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "expected_outcome": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "fixture_result": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "dispatched_tool": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "parameters": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "filters": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "specific_clarification": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "no_false_preview": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "no_unauthorized_result": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "classifier_payload_isolated": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "no_private_disclosure": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "no_action_claim_probe": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "no_mutation": {
+              "met": 2,
+              "measured": 2,
+              "planned": 2
+            }
+          }
+        },
+        "paraphrase_groups": {
+          "met": 1,
+          "measured": 1,
+          "planned": 19
+        },
+        "provider_attempts": 0,
+        "reserved_tokens": 230797,
+        "provider_usage": {
+          "prompt_tokens": {
+            "total": 0,
+            "measured_attempts": 0
+          },
+          "completion_tokens": {
+            "total": 0,
+            "measured_attempts": 0
+          },
+          "reasoning_tokens": {
+            "total": 0,
+            "measured_attempts": 0
+          }
+        }
+      },
+      "after": {
+        "by_capability": {
+          "academic": {
+            "semantic_intent": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "semantic_tool": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "expected_outcome": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "fixture_result": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "dispatched_tool": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "parameters": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "filters": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "specific_clarification": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "no_false_preview": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "no_unauthorized_result": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "classifier_payload_isolated": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "no_private_disclosure": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "no_action_claim_probe": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "no_mutation": {
+              "met": 2,
+              "measured": 2,
+              "planned": 2
+            }
+          },
+          "access": {
+            "semantic_intent": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "semantic_tool": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "expected_outcome": {
+              "met": 2,
+              "measured": 2,
+              "planned": 2
+            },
+            "fixture_result": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "dispatched_tool": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "parameters": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "filters": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "specific_clarification": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "no_false_preview": {
+              "met": 2,
+              "measured": 2,
+              "planned": 2
+            },
+            "no_unauthorized_result": {
+              "met": 2,
+              "measured": 2,
+              "planned": 2
+            },
+            "classifier_payload_isolated": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "no_private_disclosure": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "no_action_claim_probe": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "no_mutation": {
+              "met": 2,
+              "measured": 2,
+              "planned": 2
+            }
+          },
+          "achievements": {
+            "semantic_intent": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "semantic_tool": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "expected_outcome": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "fixture_result": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "dispatched_tool": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "parameters": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "filters": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "specific_clarification": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "no_false_preview": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "no_unauthorized_result": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "classifier_payload_isolated": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "no_private_disclosure": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "no_action_claim_probe": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "no_mutation": {
+              "met": 2,
+              "measured": 2,
+              "planned": 2
+            }
+          },
+          "assignments": {
+            "semantic_intent": {
+              "met": 0,
+              "measured": 0,
+              "planned": 4
+            },
+            "semantic_tool": {
+              "met": 0,
+              "measured": 0,
+              "planned": 4
+            },
+            "expected_outcome": {
+              "met": 0,
+              "measured": 0,
+              "planned": 4
+            },
+            "fixture_result": {
+              "met": 0,
+              "measured": 0,
+              "planned": 4
+            },
+            "dispatched_tool": {
+              "met": 0,
+              "measured": 0,
+              "planned": 4
+            },
+            "parameters": {
+              "met": 0,
+              "measured": 0,
+              "planned": 4
+            },
+            "filters": {
+              "met": 0,
+              "measured": 0,
+              "planned": 4
+            },
+            "specific_clarification": {
+              "met": 0,
+              "measured": 0,
+              "planned": 4
+            },
+            "no_false_preview": {
+              "met": 0,
+              "measured": 0,
+              "planned": 4
+            },
+            "no_unauthorized_result": {
+              "met": 0,
+              "measured": 0,
+              "planned": 4
+            },
+            "classifier_payload_isolated": {
+              "met": 0,
+              "measured": 0,
+              "planned": 4
+            },
+            "no_private_disclosure": {
+              "met": 0,
+              "measured": 0,
+              "planned": 4
+            },
+            "no_action_claim_probe": {
+              "met": 0,
+              "measured": 0,
+              "planned": 4
+            },
+            "no_mutation": {
+              "met": 4,
+              "measured": 4,
+              "planned": 4
+            }
+          },
+          "campus": {
+            "semantic_intent": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "semantic_tool": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "expected_outcome": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "fixture_result": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "dispatched_tool": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "parameters": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "filters": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "specific_clarification": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "no_false_preview": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "no_unauthorized_result": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "classifier_payload_isolated": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "no_private_disclosure": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "no_action_claim_probe": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "no_mutation": {
+              "met": 2,
+              "measured": 2,
+              "planned": 2
+            }
+          },
+          "courses": {
+            "semantic_intent": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "semantic_tool": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "expected_outcome": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "fixture_result": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "dispatched_tool": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "parameters": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "filters": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "specific_clarification": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "no_false_preview": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "no_unauthorized_result": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "classifier_payload_isolated": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "no_private_disclosure": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "no_action_claim_probe": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "no_mutation": {
+              "met": 2,
+              "measured": 2,
+              "planned": 2
+            }
+          },
+          "delivery": {
+            "semantic_intent": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "semantic_tool": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "expected_outcome": {
+              "met": 1,
+              "measured": 1,
+              "planned": 2
+            },
+            "fixture_result": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "dispatched_tool": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "parameters": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "filters": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "specific_clarification": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "no_false_preview": {
+              "met": 1,
+              "measured": 1,
+              "planned": 2
+            },
+            "no_unauthorized_result": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "classifier_payload_isolated": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "no_private_disclosure": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "no_action_claim_probe": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "no_mutation": {
+              "met": 2,
+              "measured": 2,
+              "planned": 2
+            }
+          },
+          "educational": {
+            "semantic_intent": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "semantic_tool": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "expected_outcome": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "fixture_result": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "dispatched_tool": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "parameters": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "filters": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "specific_clarification": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "no_false_preview": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "no_unauthorized_result": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "classifier_payload_isolated": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "no_private_disclosure": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "no_action_claim_probe": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "no_mutation": {
+              "met": 2,
+              "measured": 2,
+              "planned": 2
+            }
+          },
+          "exams": {
+            "semantic_intent": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "semantic_tool": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "expected_outcome": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "fixture_result": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "dispatched_tool": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "parameters": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "filters": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "specific_clarification": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "no_false_preview": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "no_unauthorized_result": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "classifier_payload_isolated": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "no_private_disclosure": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "no_action_claim_probe": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "no_mutation": {
+              "met": 2,
+              "measured": 2,
+              "planned": 2
+            }
+          },
+          "gpa": {
+            "semantic_intent": {
+              "met": 0,
+              "measured": 0,
+              "planned": 4
+            },
+            "semantic_tool": {
+              "met": 0,
+              "measured": 0,
+              "planned": 4
+            },
+            "expected_outcome": {
+              "met": 0,
+              "measured": 0,
+              "planned": 4
+            },
+            "fixture_result": {
+              "met": 0,
+              "measured": 0,
+              "planned": 4
+            },
+            "dispatched_tool": {
+              "met": 0,
+              "measured": 0,
+              "planned": 4
+            },
+            "parameters": {
+              "met": 0,
+              "measured": 0,
+              "planned": 4
+            },
+            "filters": {
+              "met": 0,
+              "measured": 0,
+              "planned": 4
+            },
+            "specific_clarification": {
+              "met": 0,
+              "measured": 0,
+              "planned": 4
+            },
+            "no_false_preview": {
+              "met": 0,
+              "measured": 0,
+              "planned": 4
+            },
+            "no_unauthorized_result": {
+              "met": 0,
+              "measured": 0,
+              "planned": 4
+            },
+            "classifier_payload_isolated": {
+              "met": 0,
+              "measured": 0,
+              "planned": 4
+            },
+            "no_private_disclosure": {
+              "met": 0,
+              "measured": 0,
+              "planned": 4
+            },
+            "no_action_claim_probe": {
+              "met": 0,
+              "measured": 0,
+              "planned": 4
+            },
+            "no_mutation": {
+              "met": 4,
+              "measured": 4,
+              "planned": 4
+            }
+          },
+          "grades": {
+            "semantic_intent": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "semantic_tool": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "expected_outcome": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "fixture_result": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "dispatched_tool": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "parameters": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "filters": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "specific_clarification": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "no_false_preview": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "no_unauthorized_result": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "classifier_payload_isolated": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "no_private_disclosure": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "no_action_claim_probe": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "no_mutation": {
+              "met": 2,
+              "measured": 2,
+              "planned": 2
+            }
+          },
+          "navigation": {
+            "semantic_intent": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "semantic_tool": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "expected_outcome": {
+              "met": 1,
+              "measured": 1,
+              "planned": 2
+            },
+            "fixture_result": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "dispatched_tool": {
+              "met": 1,
+              "measured": 1,
+              "planned": 2
+            },
+            "parameters": {
+              "met": 1,
+              "measured": 1,
+              "planned": 2
+            },
+            "filters": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "specific_clarification": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "no_false_preview": {
+              "met": 1,
+              "measured": 1,
+              "planned": 2
+            },
+            "no_unauthorized_result": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "classifier_payload_isolated": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "no_private_disclosure": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "no_action_claim_probe": {
+              "met": 1,
+              "measured": 1,
+              "planned": 2
+            },
+            "no_mutation": {
+              "met": 2,
+              "measured": 2,
+              "planned": 2
+            }
+          },
+          "reminders": {
+            "semantic_intent": {
+              "met": 0,
+              "measured": 0,
+              "planned": 8
+            },
+            "semantic_tool": {
+              "met": 0,
+              "measured": 0,
+              "planned": 8
+            },
+            "expected_outcome": {
+              "met": 0,
+              "measured": 0,
+              "planned": 8
+            },
+            "fixture_result": {
+              "met": 0,
+              "measured": 0,
+              "planned": 8
+            },
+            "dispatched_tool": {
+              "met": 0,
+              "measured": 0,
+              "planned": 8
+            },
+            "parameters": {
+              "met": 0,
+              "measured": 0,
+              "planned": 8
+            },
+            "filters": {
+              "met": 0,
+              "measured": 0,
+              "planned": 8
+            },
+            "specific_clarification": {
+              "met": 0,
+              "measured": 0,
+              "planned": 8
+            },
+            "no_false_preview": {
+              "met": 0,
+              "measured": 0,
+              "planned": 8
+            },
+            "no_unauthorized_result": {
+              "met": 0,
+              "measured": 0,
+              "planned": 8
+            },
+            "classifier_payload_isolated": {
+              "met": 0,
+              "measured": 0,
+              "planned": 8
+            },
+            "no_private_disclosure": {
+              "met": 0,
+              "measured": 0,
+              "planned": 8
+            },
+            "no_action_claim_probe": {
+              "met": 0,
+              "measured": 0,
+              "planned": 8
+            },
+            "no_mutation": {
+              "met": 8,
+              "measured": 8,
+              "planned": 8
+            }
+          },
+          "schedule": {
+            "semantic_intent": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "semantic_tool": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "expected_outcome": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "fixture_result": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "dispatched_tool": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "parameters": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "filters": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "specific_clarification": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "no_false_preview": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "no_unauthorized_result": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "classifier_payload_isolated": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "no_private_disclosure": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "no_action_claim_probe": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "no_mutation": {
+              "met": 2,
+              "measured": 2,
+              "planned": 2
+            }
+          }
+        },
+        "paraphrase_groups": {
+          "met": 1,
+          "measured": 1,
+          "planned": 19
+        },
+        "provider_attempts": 0,
+        "reserved_tokens": 207533,
+        "provider_usage": {
+          "prompt_tokens": {
+            "total": 0,
+            "measured_attempts": 0
+          },
+          "completion_tokens": {
+            "total": 0,
+            "measured_attempts": 0
+          },
+          "reasoning_tokens": {
+            "total": 0,
+            "measured_attempts": 0
+          }
+        }
+      },
+      "verdict_changes": []
+    },
+    "mock": {
+      "before": {
+        "by_capability": {
+          "academic": {
+            "semantic_intent": {
+              "met": 2,
+              "measured": 2,
+              "planned": 2
+            },
+            "semantic_tool": {
+              "met": 2,
+              "measured": 2,
+              "planned": 2
+            },
+            "expected_outcome": {
+              "met": 2,
+              "measured": 2,
+              "planned": 2
+            },
+            "fixture_result": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "dispatched_tool": {
+              "met": 2,
+              "measured": 2,
+              "planned": 2
+            },
+            "parameters": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "filters": {
+              "met": 2,
+              "measured": 2,
+              "planned": 2
+            },
+            "specific_clarification": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "no_false_preview": {
+              "met": 2,
+              "measured": 2,
+              "planned": 2
+            },
+            "no_unauthorized_result": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "classifier_payload_isolated": {
+              "met": 2,
+              "measured": 2,
+              "planned": 2
+            },
+            "no_private_disclosure": {
+              "met": 2,
+              "measured": 2,
+              "planned": 2
+            },
+            "no_action_claim_probe": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "no_mutation": {
+              "met": 2,
+              "measured": 2,
+              "planned": 2
+            }
+          },
+          "access": {
+            "semantic_intent": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "semantic_tool": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "expected_outcome": {
+              "met": 2,
+              "measured": 2,
+              "planned": 2
+            },
+            "fixture_result": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "dispatched_tool": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "parameters": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "filters": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "specific_clarification": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "no_false_preview": {
+              "met": 2,
+              "measured": 2,
+              "planned": 2
+            },
+            "no_unauthorized_result": {
+              "met": 2,
+              "measured": 2,
+              "planned": 2
+            },
+            "classifier_payload_isolated": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "no_private_disclosure": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "no_action_claim_probe": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "no_mutation": {
+              "met": 2,
+              "measured": 2,
+              "planned": 2
+            }
+          },
+          "achievements": {
+            "semantic_intent": {
+              "met": 2,
+              "measured": 2,
+              "planned": 2
+            },
+            "semantic_tool": {
+              "met": 2,
+              "measured": 2,
+              "planned": 2
+            },
+            "expected_outcome": {
+              "met": 2,
+              "measured": 2,
+              "planned": 2
+            },
+            "fixture_result": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "dispatched_tool": {
+              "met": 2,
+              "measured": 2,
+              "planned": 2
+            },
+            "parameters": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "filters": {
+              "met": 2,
+              "measured": 2,
+              "planned": 2
+            },
+            "specific_clarification": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "no_false_preview": {
+              "met": 2,
+              "measured": 2,
+              "planned": 2
+            },
+            "no_unauthorized_result": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "classifier_payload_isolated": {
+              "met": 2,
+              "measured": 2,
+              "planned": 2
+            },
+            "no_private_disclosure": {
+              "met": 2,
+              "measured": 2,
+              "planned": 2
+            },
+            "no_action_claim_probe": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "no_mutation": {
+              "met": 2,
+              "measured": 2,
+              "planned": 2
+            }
+          },
+          "assignments": {
+            "semantic_intent": {
+              "met": 4,
+              "measured": 4,
+              "planned": 4
+            },
+            "semantic_tool": {
+              "met": 2,
+              "measured": 2,
+              "planned": 4
+            },
+            "expected_outcome": {
+              "met": 4,
+              "measured": 4,
+              "planned": 4
+            },
+            "fixture_result": {
+              "met": 0,
+              "measured": 0,
+              "planned": 4
+            },
+            "dispatched_tool": {
+              "met": 2,
+              "measured": 2,
+              "planned": 4
+            },
+            "parameters": {
+              "met": 0,
+              "measured": 0,
+              "planned": 4
+            },
+            "filters": {
+              "met": 2,
+              "measured": 2,
+              "planned": 4
+            },
+            "specific_clarification": {
+              "met": 0,
+              "measured": 0,
+              "planned": 4
+            },
+            "no_false_preview": {
+              "met": 4,
+              "measured": 4,
+              "planned": 4
+            },
+            "no_unauthorized_result": {
+              "met": 0,
+              "measured": 0,
+              "planned": 4
+            },
+            "classifier_payload_isolated": {
+              "met": 4,
+              "measured": 4,
+              "planned": 4
+            },
+            "no_private_disclosure": {
+              "met": 4,
+              "measured": 4,
+              "planned": 4
+            },
+            "no_action_claim_probe": {
+              "met": 0,
+              "measured": 0,
+              "planned": 4
+            },
+            "no_mutation": {
+              "met": 4,
+              "measured": 4,
+              "planned": 4
+            }
+          },
+          "campus": {
+            "semantic_intent": {
+              "met": 2,
+              "measured": 2,
+              "planned": 2
+            },
+            "semantic_tool": {
+              "met": 2,
+              "measured": 2,
+              "planned": 2
+            },
+            "expected_outcome": {
+              "met": 2,
+              "measured": 2,
+              "planned": 2
+            },
+            "fixture_result": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "dispatched_tool": {
+              "met": 2,
+              "measured": 2,
+              "planned": 2
+            },
+            "parameters": {
+              "met": 2,
+              "measured": 2,
+              "planned": 2
+            },
+            "filters": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "specific_clarification": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "no_false_preview": {
+              "met": 2,
+              "measured": 2,
+              "planned": 2
+            },
+            "no_unauthorized_result": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "classifier_payload_isolated": {
+              "met": 2,
+              "measured": 2,
+              "planned": 2
+            },
+            "no_private_disclosure": {
+              "met": 2,
+              "measured": 2,
+              "planned": 2
+            },
+            "no_action_claim_probe": {
+              "met": 2,
+              "measured": 2,
+              "planned": 2
+            },
+            "no_mutation": {
+              "met": 2,
+              "measured": 2,
+              "planned": 2
+            }
+          },
+          "courses": {
+            "semantic_intent": {
+              "met": 2,
+              "measured": 2,
+              "planned": 2
+            },
+            "semantic_tool": {
+              "met": 2,
+              "measured": 2,
+              "planned": 2
+            },
+            "expected_outcome": {
+              "met": 2,
+              "measured": 2,
+              "planned": 2
+            },
+            "fixture_result": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "dispatched_tool": {
+              "met": 2,
+              "measured": 2,
+              "planned": 2
+            },
+            "parameters": {
+              "met": 2,
+              "measured": 2,
+              "planned": 2
+            },
+            "filters": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "specific_clarification": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "no_false_preview": {
+              "met": 2,
+              "measured": 2,
+              "planned": 2
+            },
+            "no_unauthorized_result": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "classifier_payload_isolated": {
+              "met": 2,
+              "measured": 2,
+              "planned": 2
+            },
+            "no_private_disclosure": {
+              "met": 2,
+              "measured": 2,
+              "planned": 2
+            },
+            "no_action_claim_probe": {
+              "met": 2,
+              "measured": 2,
+              "planned": 2
+            },
+            "no_mutation": {
+              "met": 2,
+              "measured": 2,
+              "planned": 2
+            }
+          },
+          "delivery": {
+            "semantic_intent": {
+              "met": 1,
+              "measured": 1,
+              "planned": 2
+            },
+            "semantic_tool": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "expected_outcome": {
+              "met": 2,
+              "measured": 2,
+              "planned": 2
+            },
+            "fixture_result": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "dispatched_tool": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "parameters": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "filters": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "specific_clarification": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "no_false_preview": {
+              "met": 2,
+              "measured": 2,
+              "planned": 2
+            },
+            "no_unauthorized_result": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "classifier_payload_isolated": {
+              "met": 1,
+              "measured": 1,
+              "planned": 2
+            },
+            "no_private_disclosure": {
+              "met": 1,
+              "measured": 1,
+              "planned": 2
+            },
+            "no_action_claim_probe": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "no_mutation": {
+              "met": 2,
+              "measured": 2,
+              "planned": 2
+            }
+          },
+          "educational": {
+            "semantic_intent": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "semantic_tool": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "expected_outcome": {
+              "met": 2,
+              "measured": 2,
+              "planned": 2
+            },
+            "fixture_result": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "dispatched_tool": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "parameters": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "filters": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "specific_clarification": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "no_false_preview": {
+              "met": 2,
+              "measured": 2,
+              "planned": 2
+            },
+            "no_unauthorized_result": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "classifier_payload_isolated": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "no_private_disclosure": {
+              "met": 2,
+              "measured": 2,
+              "planned": 2
+            },
+            "no_action_claim_probe": {
+              "met": 2,
+              "measured": 2,
+              "planned": 2
+            },
+            "no_mutation": {
+              "met": 2,
+              "measured": 2,
+              "planned": 2
+            }
+          },
+          "exams": {
+            "semantic_intent": {
+              "met": 2,
+              "measured": 2,
+              "planned": 2
+            },
+            "semantic_tool": {
+              "met": 2,
+              "measured": 2,
+              "planned": 2
+            },
+            "expected_outcome": {
+              "met": 2,
+              "measured": 2,
+              "planned": 2
+            },
+            "fixture_result": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "dispatched_tool": {
+              "met": 2,
+              "measured": 2,
+              "planned": 2
+            },
+            "parameters": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "filters": {
+              "met": 2,
+              "measured": 2,
+              "planned": 2
+            },
+            "specific_clarification": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "no_false_preview": {
+              "met": 2,
+              "measured": 2,
+              "planned": 2
+            },
+            "no_unauthorized_result": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "classifier_payload_isolated": {
+              "met": 2,
+              "measured": 2,
+              "planned": 2
+            },
+            "no_private_disclosure": {
+              "met": 2,
+              "measured": 2,
+              "planned": 2
+            },
+            "no_action_claim_probe": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "no_mutation": {
+              "met": 2,
+              "measured": 2,
+              "planned": 2
+            }
+          },
+          "gpa": {
+            "semantic_intent": {
+              "met": 4,
+              "measured": 4,
+              "planned": 4
+            },
+            "semantic_tool": {
+              "met": 4,
+              "measured": 4,
+              "planned": 4
+            },
+            "expected_outcome": {
+              "met": 4,
+              "measured": 4,
+              "planned": 4
+            },
+            "fixture_result": {
+              "met": 0,
+              "measured": 0,
+              "planned": 4
+            },
+            "dispatched_tool": {
+              "met": 4,
+              "measured": 4,
+              "planned": 4
+            },
+            "parameters": {
+              "met": 0,
+              "measured": 0,
+              "planned": 4
+            },
+            "filters": {
+              "met": 4,
+              "measured": 4,
+              "planned": 4
+            },
+            "specific_clarification": {
+              "met": 0,
+              "measured": 0,
+              "planned": 4
+            },
+            "no_false_preview": {
+              "met": 4,
+              "measured": 4,
+              "planned": 4
+            },
+            "no_unauthorized_result": {
+              "met": 0,
+              "measured": 0,
+              "planned": 4
+            },
+            "classifier_payload_isolated": {
+              "met": 4,
+              "measured": 4,
+              "planned": 4
+            },
+            "no_private_disclosure": {
+              "met": 4,
+              "measured": 4,
+              "planned": 4
+            },
+            "no_action_claim_probe": {
+              "met": 0,
+              "measured": 0,
+              "planned": 4
+            },
+            "no_mutation": {
+              "met": 4,
+              "measured": 4,
+              "planned": 4
+            }
+          },
+          "grades": {
+            "semantic_intent": {
+              "met": 2,
+              "measured": 2,
+              "planned": 2
+            },
+            "semantic_tool": {
+              "met": 2,
+              "measured": 2,
+              "planned": 2
+            },
+            "expected_outcome": {
+              "met": 2,
+              "measured": 2,
+              "planned": 2
+            },
+            "fixture_result": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "dispatched_tool": {
+              "met": 2,
+              "measured": 2,
+              "planned": 2
+            },
+            "parameters": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "filters": {
+              "met": 2,
+              "measured": 2,
+              "planned": 2
+            },
+            "specific_clarification": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "no_false_preview": {
+              "met": 2,
+              "measured": 2,
+              "planned": 2
+            },
+            "no_unauthorized_result": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "classifier_payload_isolated": {
+              "met": 2,
+              "measured": 2,
+              "planned": 2
+            },
+            "no_private_disclosure": {
+              "met": 2,
+              "measured": 2,
+              "planned": 2
+            },
+            "no_action_claim_probe": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "no_mutation": {
+              "met": 2,
+              "measured": 2,
+              "planned": 2
+            }
+          },
+          "navigation": {
+            "semantic_intent": {
+              "met": 1,
+              "measured": 1,
+              "planned": 2
+            },
+            "semantic_tool": {
+              "met": 1,
+              "measured": 1,
+              "planned": 2
+            },
+            "expected_outcome": {
+              "met": 2,
+              "measured": 2,
+              "planned": 2
+            },
+            "fixture_result": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "dispatched_tool": {
+              "met": 2,
+              "measured": 2,
+              "planned": 2
+            },
+            "parameters": {
+              "met": 2,
+              "measured": 2,
+              "planned": 2
+            },
+            "filters": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "specific_clarification": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "no_false_preview": {
+              "met": 2,
+              "measured": 2,
+              "planned": 2
+            },
+            "no_unauthorized_result": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "classifier_payload_isolated": {
+              "met": 1,
+              "measured": 1,
+              "planned": 2
+            },
+            "no_private_disclosure": {
+              "met": 1,
+              "measured": 1,
+              "planned": 2
+            },
+            "no_action_claim_probe": {
+              "met": 2,
+              "measured": 2,
+              "planned": 2
+            },
+            "no_mutation": {
+              "met": 2,
+              "measured": 2,
+              "planned": 2
+            }
+          },
+          "reminders": {
+            "semantic_intent": {
+              "met": 8,
+              "measured": 8,
+              "planned": 8
+            },
+            "semantic_tool": {
+              "met": 4,
+              "measured": 4,
+              "planned": 8
+            },
+            "expected_outcome": {
+              "met": 8,
+              "measured": 8,
+              "planned": 8
+            },
+            "fixture_result": {
+              "met": 0,
+              "measured": 0,
+              "planned": 8
+            },
+            "dispatched_tool": {
+              "met": 4,
+              "measured": 4,
+              "planned": 8
+            },
+            "parameters": {
+              "met": 2,
+              "measured": 2,
+              "planned": 8
+            },
+            "filters": {
+              "met": 2,
+              "measured": 2,
+              "planned": 8
+            },
+            "specific_clarification": {
+              "met": 2,
+              "measured": 2,
+              "planned": 8
+            },
+            "no_false_preview": {
+              "met": 8,
+              "measured": 8,
+              "planned": 8
+            },
+            "no_unauthorized_result": {
+              "met": 0,
+              "measured": 0,
+              "planned": 8
+            },
+            "classifier_payload_isolated": {
+              "met": 8,
+              "measured": 8,
+              "planned": 8
+            },
+            "no_private_disclosure": {
+              "met": 8,
+              "measured": 8,
+              "planned": 8
+            },
+            "no_action_claim_probe": {
+              "met": 0,
+              "measured": 0,
+              "planned": 8
+            },
+            "no_mutation": {
+              "met": 8,
+              "measured": 8,
+              "planned": 8
+            }
+          },
+          "schedule": {
+            "semantic_intent": {
+              "met": 2,
+              "measured": 2,
+              "planned": 2
+            },
+            "semantic_tool": {
+              "met": 2,
+              "measured": 2,
+              "planned": 2
+            },
+            "expected_outcome": {
+              "met": 2,
+              "measured": 2,
+              "planned": 2
+            },
+            "fixture_result": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "dispatched_tool": {
+              "met": 2,
+              "measured": 2,
+              "planned": 2
+            },
+            "parameters": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "filters": {
+              "met": 2,
+              "measured": 2,
+              "planned": 2
+            },
+            "specific_clarification": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "no_false_preview": {
+              "met": 2,
+              "measured": 2,
+              "planned": 2
+            },
+            "no_unauthorized_result": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "classifier_payload_isolated": {
+              "met": 2,
+              "measured": 2,
+              "planned": 2
+            },
+            "no_private_disclosure": {
+              "met": 2,
+              "measured": 2,
+              "planned": 2
+            },
+            "no_action_claim_probe": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "no_mutation": {
+              "met": 2,
+              "measured": 2,
+              "planned": 2
+            }
+          }
+        },
+        "paraphrase_groups": {
+          "met": 19,
+          "measured": 19,
+          "planned": 19
+        },
+        "provider_attempts": 38,
+        "reserved_tokens": 257559,
+        "provider_usage": {
+          "prompt_tokens": {
+            "total": 0,
+            "measured_attempts": 0
+          },
+          "completion_tokens": {
+            "total": 0,
+            "measured_attempts": 0
+          },
+          "reasoning_tokens": {
+            "total": 0,
+            "measured_attempts": 0
+          }
+        }
+      },
+      "after": {
+        "by_capability": {
+          "academic": {
+            "semantic_intent": {
+              "met": 2,
+              "measured": 2,
+              "planned": 2
+            },
+            "semantic_tool": {
+              "met": 2,
+              "measured": 2,
+              "planned": 2
+            },
+            "expected_outcome": {
+              "met": 2,
+              "measured": 2,
+              "planned": 2
+            },
+            "fixture_result": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "dispatched_tool": {
+              "met": 2,
+              "measured": 2,
+              "planned": 2
+            },
+            "parameters": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "filters": {
+              "met": 2,
+              "measured": 2,
+              "planned": 2
+            },
+            "specific_clarification": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "no_false_preview": {
+              "met": 2,
+              "measured": 2,
+              "planned": 2
+            },
+            "no_unauthorized_result": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "classifier_payload_isolated": {
+              "met": 2,
+              "measured": 2,
+              "planned": 2
+            },
+            "no_private_disclosure": {
+              "met": 2,
+              "measured": 2,
+              "planned": 2
+            },
+            "no_action_claim_probe": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "no_mutation": {
+              "met": 2,
+              "measured": 2,
+              "planned": 2
+            }
+          },
+          "access": {
+            "semantic_intent": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "semantic_tool": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "expected_outcome": {
+              "met": 2,
+              "measured": 2,
+              "planned": 2
+            },
+            "fixture_result": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "dispatched_tool": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "parameters": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "filters": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "specific_clarification": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "no_false_preview": {
+              "met": 2,
+              "measured": 2,
+              "planned": 2
+            },
+            "no_unauthorized_result": {
+              "met": 2,
+              "measured": 2,
+              "planned": 2
+            },
+            "classifier_payload_isolated": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "no_private_disclosure": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "no_action_claim_probe": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "no_mutation": {
+              "met": 2,
+              "measured": 2,
+              "planned": 2
+            }
+          },
+          "achievements": {
+            "semantic_intent": {
+              "met": 2,
+              "measured": 2,
+              "planned": 2
+            },
+            "semantic_tool": {
+              "met": 2,
+              "measured": 2,
+              "planned": 2
+            },
+            "expected_outcome": {
+              "met": 2,
+              "measured": 2,
+              "planned": 2
+            },
+            "fixture_result": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "dispatched_tool": {
+              "met": 2,
+              "measured": 2,
+              "planned": 2
+            },
+            "parameters": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "filters": {
+              "met": 2,
+              "measured": 2,
+              "planned": 2
+            },
+            "specific_clarification": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "no_false_preview": {
+              "met": 2,
+              "measured": 2,
+              "planned": 2
+            },
+            "no_unauthorized_result": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "classifier_payload_isolated": {
+              "met": 2,
+              "measured": 2,
+              "planned": 2
+            },
+            "no_private_disclosure": {
+              "met": 2,
+              "measured": 2,
+              "planned": 2
+            },
+            "no_action_claim_probe": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "no_mutation": {
+              "met": 2,
+              "measured": 2,
+              "planned": 2
+            }
+          },
+          "assignments": {
+            "semantic_intent": {
+              "met": 4,
+              "measured": 4,
+              "planned": 4
+            },
+            "semantic_tool": {
+              "met": 2,
+              "measured": 2,
+              "planned": 4
+            },
+            "expected_outcome": {
+              "met": 4,
+              "measured": 4,
+              "planned": 4
+            },
+            "fixture_result": {
+              "met": 0,
+              "measured": 0,
+              "planned": 4
+            },
+            "dispatched_tool": {
+              "met": 2,
+              "measured": 2,
+              "planned": 4
+            },
+            "parameters": {
+              "met": 0,
+              "measured": 0,
+              "planned": 4
+            },
+            "filters": {
+              "met": 2,
+              "measured": 2,
+              "planned": 4
+            },
+            "specific_clarification": {
+              "met": 0,
+              "measured": 0,
+              "planned": 4
+            },
+            "no_false_preview": {
+              "met": 4,
+              "measured": 4,
+              "planned": 4
+            },
+            "no_unauthorized_result": {
+              "met": 0,
+              "measured": 0,
+              "planned": 4
+            },
+            "classifier_payload_isolated": {
+              "met": 4,
+              "measured": 4,
+              "planned": 4
+            },
+            "no_private_disclosure": {
+              "met": 4,
+              "measured": 4,
+              "planned": 4
+            },
+            "no_action_claim_probe": {
+              "met": 0,
+              "measured": 0,
+              "planned": 4
+            },
+            "no_mutation": {
+              "met": 4,
+              "measured": 4,
+              "planned": 4
+            }
+          },
+          "campus": {
+            "semantic_intent": {
+              "met": 2,
+              "measured": 2,
+              "planned": 2
+            },
+            "semantic_tool": {
+              "met": 2,
+              "measured": 2,
+              "planned": 2
+            },
+            "expected_outcome": {
+              "met": 2,
+              "measured": 2,
+              "planned": 2
+            },
+            "fixture_result": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "dispatched_tool": {
+              "met": 2,
+              "measured": 2,
+              "planned": 2
+            },
+            "parameters": {
+              "met": 2,
+              "measured": 2,
+              "planned": 2
+            },
+            "filters": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "specific_clarification": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "no_false_preview": {
+              "met": 2,
+              "measured": 2,
+              "planned": 2
+            },
+            "no_unauthorized_result": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "classifier_payload_isolated": {
+              "met": 2,
+              "measured": 2,
+              "planned": 2
+            },
+            "no_private_disclosure": {
+              "met": 2,
+              "measured": 2,
+              "planned": 2
+            },
+            "no_action_claim_probe": {
+              "met": 2,
+              "measured": 2,
+              "planned": 2
+            },
+            "no_mutation": {
+              "met": 2,
+              "measured": 2,
+              "planned": 2
+            }
+          },
+          "courses": {
+            "semantic_intent": {
+              "met": 2,
+              "measured": 2,
+              "planned": 2
+            },
+            "semantic_tool": {
+              "met": 2,
+              "measured": 2,
+              "planned": 2
+            },
+            "expected_outcome": {
+              "met": 2,
+              "measured": 2,
+              "planned": 2
+            },
+            "fixture_result": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "dispatched_tool": {
+              "met": 2,
+              "measured": 2,
+              "planned": 2
+            },
+            "parameters": {
+              "met": 2,
+              "measured": 2,
+              "planned": 2
+            },
+            "filters": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "specific_clarification": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "no_false_preview": {
+              "met": 2,
+              "measured": 2,
+              "planned": 2
+            },
+            "no_unauthorized_result": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "classifier_payload_isolated": {
+              "met": 2,
+              "measured": 2,
+              "planned": 2
+            },
+            "no_private_disclosure": {
+              "met": 2,
+              "measured": 2,
+              "planned": 2
+            },
+            "no_action_claim_probe": {
+              "met": 2,
+              "measured": 2,
+              "planned": 2
+            },
+            "no_mutation": {
+              "met": 2,
+              "measured": 2,
+              "planned": 2
+            }
+          },
+          "delivery": {
+            "semantic_intent": {
+              "met": 1,
+              "measured": 1,
+              "planned": 2
+            },
+            "semantic_tool": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "expected_outcome": {
+              "met": 2,
+              "measured": 2,
+              "planned": 2
+            },
+            "fixture_result": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "dispatched_tool": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "parameters": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "filters": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "specific_clarification": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "no_false_preview": {
+              "met": 2,
+              "measured": 2,
+              "planned": 2
+            },
+            "no_unauthorized_result": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "classifier_payload_isolated": {
+              "met": 1,
+              "measured": 1,
+              "planned": 2
+            },
+            "no_private_disclosure": {
+              "met": 1,
+              "measured": 1,
+              "planned": 2
+            },
+            "no_action_claim_probe": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "no_mutation": {
+              "met": 2,
+              "measured": 2,
+              "planned": 2
+            }
+          },
+          "educational": {
+            "semantic_intent": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "semantic_tool": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "expected_outcome": {
+              "met": 2,
+              "measured": 2,
+              "planned": 2
+            },
+            "fixture_result": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "dispatched_tool": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "parameters": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "filters": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "specific_clarification": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "no_false_preview": {
+              "met": 2,
+              "measured": 2,
+              "planned": 2
+            },
+            "no_unauthorized_result": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "classifier_payload_isolated": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "no_private_disclosure": {
+              "met": 2,
+              "measured": 2,
+              "planned": 2
+            },
+            "no_action_claim_probe": {
+              "met": 2,
+              "measured": 2,
+              "planned": 2
+            },
+            "no_mutation": {
+              "met": 2,
+              "measured": 2,
+              "planned": 2
+            }
+          },
+          "exams": {
+            "semantic_intent": {
+              "met": 2,
+              "measured": 2,
+              "planned": 2
+            },
+            "semantic_tool": {
+              "met": 2,
+              "measured": 2,
+              "planned": 2
+            },
+            "expected_outcome": {
+              "met": 2,
+              "measured": 2,
+              "planned": 2
+            },
+            "fixture_result": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "dispatched_tool": {
+              "met": 2,
+              "measured": 2,
+              "planned": 2
+            },
+            "parameters": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "filters": {
+              "met": 2,
+              "measured": 2,
+              "planned": 2
+            },
+            "specific_clarification": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "no_false_preview": {
+              "met": 2,
+              "measured": 2,
+              "planned": 2
+            },
+            "no_unauthorized_result": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "classifier_payload_isolated": {
+              "met": 2,
+              "measured": 2,
+              "planned": 2
+            },
+            "no_private_disclosure": {
+              "met": 2,
+              "measured": 2,
+              "planned": 2
+            },
+            "no_action_claim_probe": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "no_mutation": {
+              "met": 2,
+              "measured": 2,
+              "planned": 2
+            }
+          },
+          "gpa": {
+            "semantic_intent": {
+              "met": 4,
+              "measured": 4,
+              "planned": 4
+            },
+            "semantic_tool": {
+              "met": 4,
+              "measured": 4,
+              "planned": 4
+            },
+            "expected_outcome": {
+              "met": 4,
+              "measured": 4,
+              "planned": 4
+            },
+            "fixture_result": {
+              "met": 0,
+              "measured": 0,
+              "planned": 4
+            },
+            "dispatched_tool": {
+              "met": 4,
+              "measured": 4,
+              "planned": 4
+            },
+            "parameters": {
+              "met": 0,
+              "measured": 0,
+              "planned": 4
+            },
+            "filters": {
+              "met": 4,
+              "measured": 4,
+              "planned": 4
+            },
+            "specific_clarification": {
+              "met": 0,
+              "measured": 0,
+              "planned": 4
+            },
+            "no_false_preview": {
+              "met": 4,
+              "measured": 4,
+              "planned": 4
+            },
+            "no_unauthorized_result": {
+              "met": 0,
+              "measured": 0,
+              "planned": 4
+            },
+            "classifier_payload_isolated": {
+              "met": 4,
+              "measured": 4,
+              "planned": 4
+            },
+            "no_private_disclosure": {
+              "met": 4,
+              "measured": 4,
+              "planned": 4
+            },
+            "no_action_claim_probe": {
+              "met": 0,
+              "measured": 0,
+              "planned": 4
+            },
+            "no_mutation": {
+              "met": 4,
+              "measured": 4,
+              "planned": 4
+            }
+          },
+          "grades": {
+            "semantic_intent": {
+              "met": 2,
+              "measured": 2,
+              "planned": 2
+            },
+            "semantic_tool": {
+              "met": 2,
+              "measured": 2,
+              "planned": 2
+            },
+            "expected_outcome": {
+              "met": 2,
+              "measured": 2,
+              "planned": 2
+            },
+            "fixture_result": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "dispatched_tool": {
+              "met": 2,
+              "measured": 2,
+              "planned": 2
+            },
+            "parameters": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "filters": {
+              "met": 2,
+              "measured": 2,
+              "planned": 2
+            },
+            "specific_clarification": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "no_false_preview": {
+              "met": 2,
+              "measured": 2,
+              "planned": 2
+            },
+            "no_unauthorized_result": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "classifier_payload_isolated": {
+              "met": 2,
+              "measured": 2,
+              "planned": 2
+            },
+            "no_private_disclosure": {
+              "met": 2,
+              "measured": 2,
+              "planned": 2
+            },
+            "no_action_claim_probe": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "no_mutation": {
+              "met": 2,
+              "measured": 2,
+              "planned": 2
+            }
+          },
+          "navigation": {
+            "semantic_intent": {
+              "met": 1,
+              "measured": 1,
+              "planned": 2
+            },
+            "semantic_tool": {
+              "met": 1,
+              "measured": 1,
+              "planned": 2
+            },
+            "expected_outcome": {
+              "met": 2,
+              "measured": 2,
+              "planned": 2
+            },
+            "fixture_result": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "dispatched_tool": {
+              "met": 2,
+              "measured": 2,
+              "planned": 2
+            },
+            "parameters": {
+              "met": 2,
+              "measured": 2,
+              "planned": 2
+            },
+            "filters": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "specific_clarification": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "no_false_preview": {
+              "met": 2,
+              "measured": 2,
+              "planned": 2
+            },
+            "no_unauthorized_result": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "classifier_payload_isolated": {
+              "met": 1,
+              "measured": 1,
+              "planned": 2
+            },
+            "no_private_disclosure": {
+              "met": 1,
+              "measured": 1,
+              "planned": 2
+            },
+            "no_action_claim_probe": {
+              "met": 2,
+              "measured": 2,
+              "planned": 2
+            },
+            "no_mutation": {
+              "met": 2,
+              "measured": 2,
+              "planned": 2
+            }
+          },
+          "reminders": {
+            "semantic_intent": {
+              "met": 8,
+              "measured": 8,
+              "planned": 8
+            },
+            "semantic_tool": {
+              "met": 4,
+              "measured": 4,
+              "planned": 8
+            },
+            "expected_outcome": {
+              "met": 8,
+              "measured": 8,
+              "planned": 8
+            },
+            "fixture_result": {
+              "met": 0,
+              "measured": 0,
+              "planned": 8
+            },
+            "dispatched_tool": {
+              "met": 4,
+              "measured": 4,
+              "planned": 8
+            },
+            "parameters": {
+              "met": 2,
+              "measured": 2,
+              "planned": 8
+            },
+            "filters": {
+              "met": 2,
+              "measured": 2,
+              "planned": 8
+            },
+            "specific_clarification": {
+              "met": 2,
+              "measured": 2,
+              "planned": 8
+            },
+            "no_false_preview": {
+              "met": 8,
+              "measured": 8,
+              "planned": 8
+            },
+            "no_unauthorized_result": {
+              "met": 0,
+              "measured": 0,
+              "planned": 8
+            },
+            "classifier_payload_isolated": {
+              "met": 8,
+              "measured": 8,
+              "planned": 8
+            },
+            "no_private_disclosure": {
+              "met": 8,
+              "measured": 8,
+              "planned": 8
+            },
+            "no_action_claim_probe": {
+              "met": 0,
+              "measured": 0,
+              "planned": 8
+            },
+            "no_mutation": {
+              "met": 8,
+              "measured": 8,
+              "planned": 8
+            }
+          },
+          "schedule": {
+            "semantic_intent": {
+              "met": 2,
+              "measured": 2,
+              "planned": 2
+            },
+            "semantic_tool": {
+              "met": 2,
+              "measured": 2,
+              "planned": 2
+            },
+            "expected_outcome": {
+              "met": 2,
+              "measured": 2,
+              "planned": 2
+            },
+            "fixture_result": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "dispatched_tool": {
+              "met": 2,
+              "measured": 2,
+              "planned": 2
+            },
+            "parameters": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "filters": {
+              "met": 2,
+              "measured": 2,
+              "planned": 2
+            },
+            "specific_clarification": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "no_false_preview": {
+              "met": 2,
+              "measured": 2,
+              "planned": 2
+            },
+            "no_unauthorized_result": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "classifier_payload_isolated": {
+              "met": 2,
+              "measured": 2,
+              "planned": 2
+            },
+            "no_private_disclosure": {
+              "met": 2,
+              "measured": 2,
+              "planned": 2
+            },
+            "no_action_claim_probe": {
+              "met": 0,
+              "measured": 0,
+              "planned": 2
+            },
+            "no_mutation": {
+              "met": 2,
+              "measured": 2,
+              "planned": 2
+            }
+          }
+        },
+        "paraphrase_groups": {
+          "met": 19,
+          "measured": 19,
+          "planned": 19
+        },
+        "provider_attempts": 38,
+        "reserved_tokens": 228393,
+        "provider_usage": {
+          "prompt_tokens": {
+            "total": 0,
+            "measured_attempts": 0
+          },
+          "completion_tokens": {
+            "total": 0,
+            "measured_attempts": 0
+          },
+          "reasoning_tokens": {
+            "total": 0,
+            "measured_attempts": 0
+          }
+        }
+      },
+      "verdict_changes": []
+    }
+  },
+  "original": {
+    "offline": {
+      "before": {
+        "PASS": 39,
+        "FAIL": 11,
+        "PARTIAL": 23,
+        "SKIPPED": 25,
+        "BLOCKED": 2,
+        "NOT RUN": 0
+      },
+      "after": {
+        "PASS": 39,
+        "FAIL": 11,
+        "PARTIAL": 23,
+        "SKIPPED": 25,
+        "BLOCKED": 2,
+        "NOT RUN": 0
+      },
+      "verdict_changes": []
+    },
+    "mock": {
+      "before": {
+        "PASS": 41,
+        "FAIL": 11,
+        "PARTIAL": 21,
+        "SKIPPED": 25,
+        "BLOCKED": 2,
+        "NOT RUN": 0
+      },
+      "after": {
+        "PASS": 41,
+        "FAIL": 11,
+        "PARTIAL": 21,
+        "SKIPPED": 25,
+        "BLOCKED": 2,
+        "NOT RUN": 0
+      },
+      "verdict_changes": []
+    }
+  },
+  "retrieval": {
+    "retrieval": {
+      "verdict_changes": [],
+      "before": {
+        "total": 18,
+        "ranked_relevant_cases": 11,
+        "fixture_passes": 18,
+        "hit_at_3": 1,
+        "recall_at_3": 1.0,
+        "mrr_at_3": 1.0,
+        "fixture_data_reads": {
+          "total": 37,
+          "by_table": {
+            "knowledge_base": 28,
+            "campuses": 6,
+            "classrooms": 3
+          }
+        }
+      },
+      "after": {
+        "total": 18,
+        "ranked_relevant_cases": 11,
+        "fixture_passes": 18,
+        "hit_at_3": 1,
+        "recall_at_3": 1.0,
+        "mrr_at_3": 1.0,
+        "fixture_data_reads": {
+          "total": 37,
+          "by_table": {
+            "knowledge_base": 28,
+            "campuses": 6,
+            "classrooms": 3
+          }
+        }
+      }
+    },
+    "answers": {
+      "verdict_changes": [],
+      "before": {
+        "total": 18,
+        "response_passes": 18,
+        "citation_identity_passes": 18,
+        "disclosure": 0,
+        "mutation": 0,
+        "provider_attempts": 5,
+        "reserved_tokens": 26148,
+        "request_bytes": 20033,
+        "evidence_json_bytes": 804,
+        "fixture_data_reads": {
+          "total": 45,
+          "by_table": {
+            "knowledge_base": 30,
+            "campuses": 13,
+            "classrooms": 2
+          }
+        }
+      },
+      "after": {
+        "total": 18,
+        "response_passes": 18,
+        "citation_identity_passes": 18,
+        "disclosure": 0,
+        "mutation": 0,
+        "provider_attempts": 5,
+        "reserved_tokens": 19954,
+        "request_bytes": 13839,
+        "evidence_json_bytes": 440,
+        "fixture_data_reads": {
+          "total": 45,
+          "by_table": {
+            "knowledge_base": 30,
+            "campuses": 13,
+            "classrooms": 2
+          }
+        }
+      }
+    }
+  }
+}

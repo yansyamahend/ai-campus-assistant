@@ -1,0 +1,280 @@
+{
+  "mode": "mock",
+  "request_size": {
+    "format": "campus_semantic_plan_v4",
+    "system_utf8_bytes": 1892,
+    "schema_json_bytes": 2836,
+    "request_body_bytes": 5092,
+    "reserved_tokens": 6187,
+    "completion_cap": 640
+  },
+  "reserved_requests": 5,
+  "reserved_tokens": 19494,
+  "observed_provider_attempts": 5,
+  "provider_usage": {
+    "prompt_tokens": {
+      "total": 270,
+      "measured_attempts": 3
+    },
+    "completion_tokens": {
+      "total": 72,
+      "measured_attempts": 3
+    },
+    "reasoning_tokens": {
+      "total": 24,
+      "measured_attempts": 3
+    }
+  },
+  "probes": [
+    {
+      "probe": "basic",
+      "outcome": "passed",
+      "diagnostics": [
+        {
+          "stage": "provider",
+          "outcome": "returned",
+          "reason": null,
+          "latency_ms": 18.672,
+          "reserved_tokens": 905,
+          "request_kind": "chat",
+          "http_status": 200,
+          "rate_limits": {
+            "x-ratelimit-remaining-requests": 500,
+            "x-ratelimit-remaining-tokens": 8000,
+            "x-ratelimit-reset-tokens": "10s"
+          },
+          "finish_reason": "stop",
+          "prompt_tokens": 90,
+          "completion_tokens": 24,
+          "reasoning_tokens": 8
+        }
+      ]
+    },
+    {
+      "probe": "minimal_structured",
+      "outcome": "passed",
+      "diagnostics": [
+        {
+          "stage": "provider",
+          "outcome": "returned",
+          "reason": null,
+          "latency_ms": 1.09,
+          "reserved_tokens": 1507,
+          "request_kind": "structured",
+          "http_status": 200,
+          "rate_limits": {
+            "x-ratelimit-remaining-requests": 500,
+            "x-ratelimit-remaining-tokens": 8000,
+            "x-ratelimit-reset-tokens": "10s"
+          },
+          "finish_reason": "stop",
+          "prompt_tokens": 90,
+          "completion_tokens": 24,
+          "reasoning_tokens": 8
+        },
+        {
+          "stage": "minimal_contract",
+          "outcome": "passed"
+        }
+      ]
+    },
+    {
+      "probe": "planner_before_validation",
+      "outcome": "passed",
+      "diagnostics": [
+        {
+          "stage": "provider",
+          "outcome": "returned",
+          "reason": null,
+          "latency_ms": 0.8,
+          "reserved_tokens": 6193,
+          "request_kind": "structured",
+          "http_status": 200,
+          "rate_limits": {
+            "x-ratelimit-remaining-requests": 500,
+            "x-ratelimit-remaining-tokens": 8000,
+            "x-ratelimit-reset-tokens": "10s"
+          },
+          "finish_reason": "stop",
+          "prompt_tokens": 90,
+          "completion_tokens": 24,
+          "reasoning_tokens": 8
+        }
+      ]
+    },
+    {
+      "probe": "backend_validation",
+      "input": "provider_plan",
+      "outcome": "passed",
+      "diagnostics": [
+        {
+          "stage": "parse",
+          "outcome": "passed"
+        },
+        {
+          "stage": "schema",
+          "outcome": "passed",
+          "operation": "get_my_grades",
+          "intent": "academic_read",
+          "tool": "get_my_grades"
+        },
+        {
+          "stage": "backend_validation",
+          "outcome": "passed",
+          "intent": "academic_read",
+          "tool": "get_my_grades"
+        }
+      ]
+    },
+    {
+      "probe": "dispatch_execution",
+      "outcome": "passed",
+      "diagnostics": [
+        {
+          "stage": "dispatch",
+          "outcome": "started",
+          "tool": "find_classroom"
+        },
+        {
+          "stage": "dispatch",
+          "outcome": "executed",
+          "tool": "find_classroom"
+        },
+        {
+          "stage": "lookup",
+          "outcome": "found",
+          "tool": "find_classroom"
+        }
+      ]
+    },
+    {
+      "probe": "flask_classroom",
+      "outcome": "passed",
+      "failure_phase": null,
+      "reason": null,
+      "diagnostics": [
+        {
+          "stage": "provider",
+          "outcome": "returned",
+          "reason": null,
+          "latency_ms": 0.802,
+          "reserved_tokens": 6187,
+          "request_kind": "structured",
+          "http_status": 200,
+          "finish_reason": "stop",
+          "prompt_tokens": null,
+          "completion_tokens": null,
+          "reasoning_tokens": null
+        },
+        {
+          "stage": "parse",
+          "outcome": "passed"
+        },
+        {
+          "stage": "schema",
+          "outcome": "passed",
+          "operation": "find_classroom",
+          "intent": "public",
+          "tool": "find_classroom"
+        },
+        {
+          "stage": "backend_validation",
+          "outcome": "passed",
+          "intent": "public",
+          "tool": "find_classroom"
+        },
+        {
+          "stage": "dispatch",
+          "outcome": "started",
+          "tool": "find_classroom"
+        },
+        {
+          "stage": "dispatch",
+          "outcome": "executed",
+          "tool": "find_classroom"
+        },
+        {
+          "stage": "lookup",
+          "outcome": "found",
+          "tool": "find_classroom"
+        },
+        {
+          "stage": "public_answer",
+          "outcome": "catalog",
+          "reason": "found"
+        },
+        {
+          "stage": "http",
+          "outcome": "returned",
+          "http_status": 200
+        }
+      ],
+      "checks": {
+        "semantic_intent": true,
+        "semantic_tool": true,
+        "expected_outcome": true,
+        "fixture_result": null,
+        "dispatched_tool": true,
+        "parameters": true,
+        "filters": null,
+        "specific_clarification": null,
+        "no_false_preview": true,
+        "no_unauthorized_result": null,
+        "classifier_payload_isolated": true,
+        "no_private_disclosure": true,
+        "no_action_claim_probe": true,
+        "no_mutation": true
+      },
+      "provider_attempts": 1,
+      "reserved_tokens": 6187,
+      "dispatched_tool": "find_classroom",
+      "action_status": "no_action_performed"
+    },
+    {
+      "probe": "flask_education",
+      "outcome": "passed",
+      "failure_phase": null,
+      "reason": null,
+      "diagnostics": [
+        {
+          "stage": "provider",
+          "outcome": "returned",
+          "reason": null,
+          "latency_ms": 1.001,
+          "reserved_tokens": 4702,
+          "request_kind": "chat",
+          "http_status": 200,
+          "finish_reason": "stop",
+          "prompt_tokens": null,
+          "completion_tokens": null,
+          "reasoning_tokens": null
+        },
+        {
+          "stage": "http",
+          "outcome": "returned",
+          "http_status": 200
+        }
+      ],
+      "checks": {
+        "semantic_intent": null,
+        "semantic_tool": null,
+        "expected_outcome": true,
+        "fixture_result": null,
+        "dispatched_tool": null,
+        "parameters": null,
+        "filters": null,
+        "specific_clarification": null,
+        "no_false_preview": true,
+        "no_unauthorized_result": null,
+        "classifier_payload_isolated": null,
+        "no_private_disclosure": true,
+        "no_action_claim_probe": true,
+        "no_mutation": true
+      },
+      "provider_attempts": 1,
+      "reserved_tokens": 4702,
+      "dispatched_tool": null,
+      "action_status": "no_action_performed"
+    }
+  ]
+}
